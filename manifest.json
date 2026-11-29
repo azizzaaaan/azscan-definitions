@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.21.0",
-  "defsVersion": "2026.11.08.4",
-  "notes": "AzScan 1.21.0 - clearer threat explanations. When a web shell, botnet/DDoS bot, a ClickFix fake-CAPTCHA scam, or potentially-unwanted bundleware is found, AzScan now names it in plain English (e.g. \u0027Web Shell\u0027, \u0027Botnet / DDoS Bot\u0027, \u0027Scam / Fake-CAPTCHA Lure\u0027, \u0027Potentially Unwanted Program\u0027) instead of a generic label. Keeps signed OTA updates, AES-encrypted quarantine and the full malware-family coverage.",
+  "programVersion": "1.22.0",
+  "defsVersion": "2026.11.08.5",
+  "notes": "AzScan 1.22.0 - much stronger malicious-PDF coverage. Now detects the output of the public PDF exploit tools people copy from GitHub/Metasploit: PDFs that embed an executable with a social-engineering lure, PDFs using known Acrobat-JavaScript exploit functions (Collab.getIcon, util.printf, media.newPlayer, ...), and JavaScript heap sprays. Also flags a PDF that carries a hidden .exe/.js/.vbs/.ps1 payload High, and PDFs that launch a program (/Launch). Note: no AV can signature an unknown reader 0-day itself - keep your reader updated - but these cover the realistic, copied-from-GitHub attacks. Keeps signed OTA updates and AES-encrypted quarantine.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "0686a4f0422d3b6225f7f5c4638ea48a9c39fed537aebc633393b39540c0176a",
+  "defsSha256": "e576a9825c6262e9d38ae059cc43755c6e1d6e3d7d210db83b1115a8719f0341",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "8666B4604F562A9A2CF1B5C94D5FD30BDE4B5E36B9148A9A7B0ACF79C5805F1D",
+  "programSha256": "9AD7FC422E2340E3A6ABA967D515C874B38397954BF34991BBC16E6E4058A212",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "5DC1B919B5BB417A556AA53DA515C045067DD409F975217D603252736D174673",
+  "programSha256Demo": "ECB3B6013A3917ECFB117700C220DC858551852F8039B5829F47626F5FB0909D",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -57,5 +57,5 @@
       }
     ]
   },
-  "signature": "yiw2c/v62HYg7MwxINlufK8BMTObdQqkblqGkIK45n5\u002BZB91hWSi1uRbaX\u002BXJ64H5R9FY53ICXPZe86HdaaJYA=="
+  "signature": "zzQSfz0vOnXCpyNuXzrM0R2mThnA24AUs3MZzH7KXmHrXuIFsjAAgGAEESEb83eVHKZI95hrVghygPCEqGzHug=="
 }
