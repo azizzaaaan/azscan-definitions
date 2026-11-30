@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.25.0",
-  "defsVersion": "2026.11.30.3",
-  "notes": "AzScan 1.25.0 - GATEKEEPER: a new Startup page shows everything that starts with Windows, checks the files behind it, and can switch any of it off and on again. With real-time protection on, it notices the moment something new is set to start. Signature checks are faster, and memory is given back after a scan.",
+  "programVersion": "1.26.0",
+  "defsVersion": "2026.11.30.4",
+  "notes": "AzScan 1.26.0 - GRAVEDIGGER looks into the memory of running programs, where nothing can stay packed. LASTSTAND: other programs can no longer end AzScan, add themselves to its trusted files or change its settings. WAXSEAL: definition updates and the malware database are checked against the publisher\u0027s signature every time they are used.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "736d5e2e08035f6d01b6cfc6108a6fa1925abfb1207340149d783d0cf3342673",
+  "defsSha256": "9455975e2361843e6f12c5241f3ed65c192ac6ebae6a8fb26f0a1c077654fa09",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "D3591689A2A5710B44A20BBDCC19ABAA66ECA19D913D87D66BD045B6D64D7415",
+  "programSha256": "4B464134A320D4DE2448C38A338CB0C8153C75C6927C9148DF148A547B04D193",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "54D2DBA312E26EBE17FFD6E23CE36114BFF255642E08832E885E59475C10467C",
+  "programSha256Demo": "56C54EBA71FBB0CC0AA8192EB5766874037FF50D49A1A542ADEB2EBDFB813839",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -17,22 +17,26 @@
       {
         "name": "md5.bin",
         "url": "https://github.com/azizzaaaan/azscan-definitions/releases/download/db-latest/md5.bin",
-        "bytes": 776099376
+        "bytes": 776099376,
+        "sha256": "edc9365bf9ca7274b788705b48182189a97a6c6984c653aff2701715e318624b"
       },
       {
         "name": "sha256.bin",
         "url": "https://github.com/azizzaaaan/azscan-definitions/releases/download/db-latest/sha256.bin",
-        "bytes": 204975488
+        "bytes": 204975488,
+        "sha256": "44b999f8042990996fd965d97fdcafc04e0c682c01d6b45689c7a2fbbbba652d"
       },
       {
         "name": "sha1.bin",
         "url": "https://github.com/azizzaaaan/azscan-definitions/releases/download/db-latest/sha1.bin",
-        "bytes": 23089940
+        "bytes": 23089940,
+        "sha256": "0daab6310b50227b8ea6ad336438e818d9d5d839b53d9724f362a58a882f873b"
       },
       {
         "name": "manifest.json",
         "url": "https://github.com/azizzaaaan/azscan-definitions/releases/download/db-latest/manifest.json",
-        "bytes": 207
+        "bytes": 207,
+        "sha256": "173bdcaf65fba50c79870b52826bd9009bfd11f2e727890cf12695347d060a39"
       }
     ]
   },
@@ -43,19 +47,23 @@
       {
         "name": "sha256.bin",
         "url": "https://github.com/azizzaaaan/azscan-definitions/releases/download/db-latest/sha256.bin",
-        "bytes": 204975488
+        "bytes": 204975488,
+        "sha256": "44b999f8042990996fd965d97fdcafc04e0c682c01d6b45689c7a2fbbbba652d"
       },
       {
         "name": "sha1.bin",
         "url": "https://github.com/azizzaaaan/azscan-definitions/releases/download/db-latest/sha1.bin",
-        "bytes": 23089940
+        "bytes": 23089940,
+        "sha256": "0daab6310b50227b8ea6ad336438e818d9d5d839b53d9724f362a58a882f873b"
       },
       {
         "name": "manifest.json",
         "url": "https://github.com/azizzaaaan/azscan-definitions/releases/download/db-latest/manifest.json",
-        "bytes": 207
+        "bytes": 207,
+        "sha256": "173bdcaf65fba50c79870b52826bd9009bfd11f2e727890cf12695347d060a39"
       }
     ]
   },
-  "signature": "im4NcBuX/KyXbOLoUsjd1ownQ8pcIVmNZ7H0UaxddQZNUTvGLuFPSn7oNAZQMCAfhyEUruKAlBjAOSp4ystNWQ=="
+  "signature": "Kf1q2piTBwndNFVS0lst6pMJybD3wHRvVJLTcseAKPJrgE37oKIDnhz6olC9baOpD4QI3fPxrk\u002BsFN65eR\u002BZdA==",
+  "databaseSignature": "mD16mJInX5c/aD0dCimdHmuk5MXh9dPVLW/qgaECtaiiFzcTx0\u002BvEsP7nT6k29bnncV8SD2yeQzBBi\u002BTC4DUiw=="
 }
