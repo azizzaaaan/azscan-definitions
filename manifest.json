@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.22.0",
-  "defsVersion": "2026.11.08.5",
-  "notes": "AzScan 1.22.0 - much stronger malicious-PDF coverage. Now detects the output of the public PDF exploit tools people copy from GitHub/Metasploit: PDFs that embed an executable with a social-engineering lure, PDFs using known Acrobat-JavaScript exploit functions (Collab.getIcon, util.printf, media.newPlayer, ...), and JavaScript heap sprays. Also flags a PDF that carries a hidden .exe/.js/.vbs/.ps1 payload High, and PDFs that launch a program (/Launch). Note: no AV can signature an unknown reader 0-day itself - keep your reader updated - but these cover the realistic, copied-from-GitHub attacks. Keeps signed OTA updates and AES-encrypted quarantine.",
+  "programVersion": "1.23.0",
+  "defsVersion": "2026.11.30.1",
+  "notes": "AzScan 1.23.0 - scans whole files (older versions only looked at the first megabyte), new IRONFANG pattern engine with 579 public rules, BLACKSEAL stolen-certificate list, safer quarantine, far fewer false alarms, and a rebuilt app window with real scan results.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "e576a9825c6262e9d38ae059cc43755c6e1d6e3d7d210db83b1115a8719f0341",
+  "defsSha256": "0b7b2f922e24a7a46791a7bb30cd771fdd212bb45654e2ac3c1639c1393ca71f",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "9AD7FC422E2340E3A6ABA967D515C874B38397954BF34991BBC16E6E4058A212",
+  "programSha256": "C4834C8620A10DA099393E633336AC3E97662E8C3375F4F7BC920DE51CF3AE4A",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "ECB3B6013A3917ECFB117700C220DC858551852F8039B5829F47626F5FB0909D",
+  "programSha256Demo": "C480C4B81C09CC38C3A3FEE163E44FB3F8C2AFA4CFD304A4F02209110FCEA076",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -57,5 +57,5 @@
       }
     ]
   },
-  "signature": "zzQSfz0vOnXCpyNuXzrM0R2mThnA24AUs3MZzH7KXmHrXuIFsjAAgGAEESEb83eVHKZI95hrVghygPCEqGzHug=="
+  "signature": "EFP92lyXIBso9KFJJ/8qjAZzLwtyTGWce2YtYpANXRFLDsaCXFNABFHRkg6QruIsTH34OHcaKf6CjuT7FWixwg=="
 }
