@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.24.0",
-  "defsVersion": "2026.11.30.2",
-  "notes": "AzScan 1.24.0 - BONESAW takes programs apart (Python, .NET, Nuitka, UPX, hidden and encoded code) and judges what they are built to do; new X-Ray page; CRATEBREAKER opens RAR, 7-Zip, TAR and disc images; INKBLADE reads Office macros, PDF, OneNote and web pages; UNMASKER undoes disguised scripts; IRONCLAD and WARDEN watch for ransomware and malicious program starts while real-time protection is on.",
+  "programVersion": "1.25.0",
+  "defsVersion": "2026.11.30.3",
+  "notes": "AzScan 1.25.0 - GATEKEEPER: a new Startup page shows everything that starts with Windows, checks the files behind it, and can switch any of it off and on again. With real-time protection on, it notices the moment something new is set to start. Signature checks are faster, and memory is given back after a scan.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "19769b07c6faeccb4d9e5ea7a7a1686c279fc6616522bffdb03656e1769d0360",
+  "defsSha256": "736d5e2e08035f6d01b6cfc6108a6fa1925abfb1207340149d783d0cf3342673",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "E12A1C8908EDAE0EAB35EAB54DCBCD18D0FAEB44386C921157DCC7DEDDC1D066",
+  "programSha256": "D3591689A2A5710B44A20BBDCC19ABAA66ECA19D913D87D66BD045B6D64D7415",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "8730266C385514AE61A19FCA622C4551CE7F121ABB63C364A41640FDF5ECE440",
+  "programSha256Demo": "54D2DBA312E26EBE17FFD6E23CE36114BFF255642E08832E885E59475C10467C",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -57,5 +57,5 @@
       }
     ]
   },
-  "signature": "3MQaGd0LXrxGTAaX0sMtBe68kbDSj\u002BBCg6HWP0bGzQbuY71ZFRoWZo2GWBAk4YoBNJIZqYO3FYhv/l82MZ2ORA=="
+  "signature": "im4NcBuX/KyXbOLoUsjd1ownQ8pcIVmNZ7H0UaxddQZNUTvGLuFPSn7oNAZQMCAfhyEUruKAlBjAOSp4ystNWQ=="
 }
