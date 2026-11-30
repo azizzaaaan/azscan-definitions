@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.23.0",
-  "defsVersion": "2026.11.30.1",
-  "notes": "AzScan 1.23.0 - scans whole files (older versions only looked at the first megabyte), new IRONFANG pattern engine with 579 public rules, BLACKSEAL stolen-certificate list, safer quarantine, far fewer false alarms, and a rebuilt app window with real scan results.",
+  "programVersion": "1.24.0",
+  "defsVersion": "2026.11.30.2",
+  "notes": "AzScan 1.24.0 - BONESAW takes programs apart (Python, .NET, Nuitka, UPX, hidden and encoded code) and judges what they are built to do; new X-Ray page; CRATEBREAKER opens RAR, 7-Zip, TAR and disc images; INKBLADE reads Office macros, PDF, OneNote and web pages; UNMASKER undoes disguised scripts; IRONCLAD and WARDEN watch for ransomware and malicious program starts while real-time protection is on.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "0b7b2f922e24a7a46791a7bb30cd771fdd212bb45654e2ac3c1639c1393ca71f",
+  "defsSha256": "19769b07c6faeccb4d9e5ea7a7a1686c279fc6616522bffdb03656e1769d0360",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "C4834C8620A10DA099393E633336AC3E97662E8C3375F4F7BC920DE51CF3AE4A",
+  "programSha256": "E12A1C8908EDAE0EAB35EAB54DCBCD18D0FAEB44386C921157DCC7DEDDC1D066",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "C480C4B81C09CC38C3A3FEE163E44FB3F8C2AFA4CFD304A4F02209110FCEA076",
+  "programSha256Demo": "8730266C385514AE61A19FCA622C4551CE7F121ABB63C364A41640FDF5ECE440",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -57,5 +57,5 @@
       }
     ]
   },
-  "signature": "EFP92lyXIBso9KFJJ/8qjAZzLwtyTGWce2YtYpANXRFLDsaCXFNABFHRkg6QruIsTH34OHcaKf6CjuT7FWixwg=="
+  "signature": "3MQaGd0LXrxGTAaX0sMtBe68kbDSj\u002BBCg6HWP0bGzQbuY71ZFRoWZo2GWBAk4YoBNJIZqYO3FYhv/l82MZ2ORA=="
 }
