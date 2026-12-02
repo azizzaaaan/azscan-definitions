@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.27.0",
-  "defsVersion": "2026.11.30.5",
-  "notes": "AzScan 1.27.0 - KILLCHAIN puts small things together until they tell of an attack, with TRIPWIRE watching who talks to whom. DREADHOUND knows programs built from public malware projects and the drivers attackers bring along. FORGEWATCH finds source code that runs something as soon as it is opened or built. PORTCULLIS looks through USB sticks and disc images. BULWARK lets you close doors malware likes to use. Tidier Home page.",
+  "programVersion": "1.28.0",
+  "defsVersion": "2026.12.02.1",
+  "notes": "AzScan 1.28.0 - The guard: AzScan can now run with administrator rights as a Windows service (Protection page, one permission from Windows). Windows then tells it about every program the moment it starts, so nothing slips through, it can stop malicious programs that run as administrator, and ordinary programs cannot end it.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "05db37d22ce57126f7d8595255e06344418eb093f2b1b1c6a06867457b58419e",
+  "defsSha256": "60c9bcbccbdcd9532639117c3aad2dcdcc949145c29e79337dcdda0471bff79a",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "CCC2F393E941E25BBBCB24F72D3CC473005F7FD7211EC177293681530A22F835",
+  "programSha256": "D7F0713876DBEE8393513FAE504DCD646CC3E6882303FB27505E0D4B5EC6A576",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "5CCE942067180F042ADD2103F45832E2CE6EE8CFB1BE0F4D77EB765738CA2978",
+  "programSha256Demo": "2BE869EDF7E51B806CEEC1B985ABCE281B592282A0DA55DDC18A754E02EA6C9F",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "v9nxP1Qa0ohENyPG6zW7DvJt64jwuEAutOx20UYinmev5djLM/VBUNvtLyh9goliXVMbzpjajrDgF2SrpuZqEA==",
-  "databaseSignature": "/avlTfKJ2yGO\u002BPPi5/8M7MwQ1xaxryDTGaZBJpXXbDBamlsGlJgs2lw3eGBzJ2pA6naGGCvCcQDqPdWt3HDOAw=="
+  "signature": "Ksg/7jTtTflgTgYFpf4wns3iFHCx5O\u002BWudxQpTpQPt0OvDQzDkfQaywyKimGWQk\u002BrIwvr/uzDPRmRfnyRLsQHw==",
+  "databaseSignature": "M6U5dzK16kAQg5\u002BTylBcb0viB7F3MJvYQdBkR8v7JugKo6HwE/yMo9aRnnFm96IZ63nZQ7o3ImSisukMWIRziQ=="
 }
