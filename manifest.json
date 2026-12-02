@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.30.0",
-  "defsVersion": "2026.12.03.1",
-  "notes": "CHOKEHOLD freezes new programs from your folders until checked; TRUTHSERUM reads scripts (PowerShell, VBScript, JScript, macros) as they run and stops malicious ones; REVENANT brings AzScan back if it is killed; DOOMSAYER (machine learning) now judges unsigned programs; hidden script start-ups are caught; fewer false alarms on Store apps and Program Files",
+  "programVersion": "1.31.0",
+  "defsVersion": "2026.12.03.2",
+  "notes": "Catches attacks that only live in memory: scripts that switch off Windows\u0027 script scanning (AMSI/ETW), run raw machine code, load hidden programs, record keys, unlock saved browser passwords or wipe the logs. Finds programs hidden in folders disguised as the Recycle Bin or Control Panel, and super-hidden unsigned programs. Fewer false alarms: syntax highlighters, hotkey libraries, Windows-API wrapper libraries, web code with two dots in its name, and trusted install commands (Hugging Face) are no longer flagged. Web addresses show correctly in start-up checks. The guard writes an hourly line on what it froze and for how long.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "559d31c4e848fefd2fd4323bcf7b146746aa443b12dd99b6be601863ad1c1f17",
+  "defsSha256": "e2d3a166c2be4c8ffc1d2f1ac87caff76e01c902ba607d3e7348df58e910c8fb",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "EF1D8649B9643C48D7ECD17C13471E0967408051BF722C60A5F69E43EEE9035A",
+  "programSha256": "5E9183C690A8AC383D00F3C02DB60415B69DD6C97E9877935C3C790F0F0857D6",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "30C92DFFEE5A3D6A4A74F6811DBD7E4544C99CDE09E4B896CD14E7F31A36A17D",
+  "programSha256Demo": "61A16433FB3DAC66FC6BECC19DACDCB93F2D3A636E62DF9719FACCD1E4EB1C15",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "\u002BPdy334YFipGcuS5IgT/JDn3tz/IDJy1UePSoGNKAZrvsQHmN2Eq8SitZSHqPwin/WxGldlXGVeYbGhMZTGJTA==",
-  "databaseSignature": "MxeM3fCig3Nqalo8Zc/UpHDI5YQcqcrHDAdpeupH117YD1Eil4n9sQOIyaMYMrL7SrCbf7IS9Qq/38DlbwF1lg=="
+  "signature": "zoEH3w5WQ9g3IF1ko7Ft/JLL9HLyfKcMrkDp9ZICVq2KSJkhEAMEabwpNOynmeqF\u002BXlUa0RG\u002BMVzLICafX\u002Bo2Q==",
+  "databaseSignature": "lC\u002BxZ/5bonK0M6opTOMbzlLEjvWjuyQBqS66T\u002BQtSVaxrH5XAkraKmlgXCo3FYJ9I1WOt77Y44qlYNDdSJv\u002BJw=="
 }
