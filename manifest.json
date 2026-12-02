@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.29.0",
-  "defsVersion": "2026.12.02.2",
-  "notes": "AzScan 1.29.0 - Much faster scans: pictures and data files get a light look (start and end), and files that have not changed since the last scan are not read again. Downloads with 940,000 files: 7 minutes the first time, under a minute after that. Warns when nothing protects the PC (Windows Defender and AzScan both off). Recognises tools that switch Defender off, and keyloggers that send to data-catching addresses. The guard can be updated from the Protection page.",
+  "programVersion": "1.30.0",
+  "defsVersion": "2026.12.03.1",
+  "notes": "CHOKEHOLD freezes new programs from your folders until checked; TRUTHSERUM reads scripts (PowerShell, VBScript, JScript, macros) as they run and stops malicious ones; REVENANT brings AzScan back if it is killed; DOOMSAYER (machine learning) now judges unsigned programs; hidden script start-ups are caught; fewer false alarms on Store apps and Program Files",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "46f8d25dec654ecc31728adeb650ce0b80448f5e8401ed1599af85e8ecc0b6d7",
+  "defsSha256": "559d31c4e848fefd2fd4323bcf7b146746aa443b12dd99b6be601863ad1c1f17",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "4E0BAD18648E6A3B11F4FAFED31D18B7CE0D47B6B402CE50DE66B36DB04807E3",
+  "programSha256": "EF1D8649B9643C48D7ECD17C13471E0967408051BF722C60A5F69E43EEE9035A",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "1A470946C7162092F8C9E558A36E3321D997F32A2BBB617219CFF7601F824E36",
+  "programSha256Demo": "30C92DFFEE5A3D6A4A74F6811DBD7E4544C99CDE09E4B896CD14E7F31A36A17D",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "jSmWZb/D9zlK7gZoDFYP\u002B\u002BeDsHX3JVpUai9O2al63PwMbu8nMYTQS\u002BkkGbccaeLk6UI56CUTbmPu\u002B\u002BuFECK6GQ==",
-  "databaseSignature": "ofRB2SHA3cR6d/hI20IH3SW2jrZMT5saTxcNO1WcKWxzHTt/sDOxY\u002B6euhHu9NXTNB0KXKhpYh7U4PhEq8QktQ=="
+  "signature": "\u002BPdy334YFipGcuS5IgT/JDn3tz/IDJy1UePSoGNKAZrvsQHmN2Eq8SitZSHqPwin/WxGldlXGVeYbGhMZTGJTA==",
+  "databaseSignature": "MxeM3fCig3Nqalo8Zc/UpHDI5YQcqcrHDAdpeupH117YD1Eil4n9sQOIyaMYMrL7SrCbf7IS9Qq/38DlbwF1lg=="
 }
