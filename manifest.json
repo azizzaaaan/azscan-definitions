@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.42.0",
-  "defsVersion": "2026.12.03.13",
-  "notes": "Fewer false alarms in Startup: a hidden PowerShell job that only checks a web page and starts a helper is now \u0027needs a look\u0027, not \u0027Malicious\u0027. \u0027Downloads something and runs it\u0027 now needs the download to be kept or run as code. Hidden \u002B safety-off is counted once per entry.",
+  "programVersion": "1.43.0",
+  "defsVersion": "2026.12.03.14",
+  "notes": "Three false alarms fixed: Netcat now needs a shell handed to netcat (not the words \u0027ncat\u0027 and \u0027-lvp\u0027 in a big program); the JScript dropper rule ignores the old XMLHttpRequest fallback in web bundles; HTML smuggling needs the page to actually save the archive. Programs hidden in a page are still caught as before.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "9ec81036329d5ed7bab4aea92816fc80de7356d24f25d791312b2bd3638748fe",
+  "defsSha256": "944c9aab007e9aec660a8ecf5fbf7cc8bcfd2439f5f738bdbffdeaac4a5fb1fe",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "33F34D6D13DE62644F7E43961DAF8752D15FFB5481D5C144AA26381B5B19C8D1",
+  "programSha256": "09B66019C55E8F248002790825E5F26CBC694A64D4C4EC17E0777AF96A1C8E4F",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "7A5F081E572F28BC1DFBFC7482659C1135E45BAC7444332EF4A37AFF3F7FFC7F",
+  "programSha256Demo": "FD2A4EAF57E10559EA4955456B95C68F2A2A8DA1DB984EE5CB8ED5610C4FBB4E",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "iJ8k53/jTi9liBkXAVXySWVdrvhUK2bsZsGd0H3THt98MLGLt9DsGvVqe4x8coMuFMoNm8gPgF4L0KEi76NgIw==",
-  "databaseSignature": "ggCqlDDXmtNupwiCHkHTq2Lq\u002Ba5fVjqW/Gjjxei1luIlqIuXUrw3EXTXmpx0ew1E0uU0qocYBVo7xXLo6bfrdg=="
+  "signature": "82pGq0pSbHf3couFjk70uFTSO8kufepIUU5v2gKvZWpNl1DKsOxu5nTXIFzqI4UzTw0kprYRSPlqAj8QdfD6Kg==",
+  "databaseSignature": "RxWbzq2K3jK9DKG5p6B9f7o/fHflJlquG2WH9Qf5O/6wvHSWkxgsIIs4JpKSzYnyQwbGGgm/u9\u002BBCkysYXANqg=="
 }
