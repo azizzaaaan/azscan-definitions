@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.40.0",
-  "defsVersion": "2026.12.03.11",
-  "notes": "Fixes the app window, which stayed on Starting... since 1.32 (a mistake in the page\u0027s script stopped it). The Protection page now says what the guard does for everyone on the PC, with its counts.",
+  "programVersion": "1.41.0",
+  "defsVersion": "2026.12.03.12",
+  "notes": "Stops newer paste-a-command tricks: commands fetched with finger, commands hidden in DNS records, pasted downloads that start a program, programs run from internet folders (WebDAV), and msiexec installs straight from the web.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "972d1fed2785218cf0af1eeec67b2cc856f0cfafbefa44e1321c3120e499b7ce",
+  "defsSha256": "a240999ad431b1f95eff8320ae444f9aa85c636606b5b96fa38291eb98ab2fe9",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "5325A1FD3E43BEE33BA3F2FFCF64344B7FA50756D4AA5C0518D985065F9EE2BE",
+  "programSha256": "208334529F47C27709C478043EFF2D5F8C859842281B857CCC8DC207C5C599BF",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "3BC709AD3284C4AF332110B04A5A442902FA09B657AFFF83F1CACA1D41D3A2A9",
+  "programSha256Demo": "D06DB0833003748EBEB70D5F6C9D8EBDC0239553CFEB0CA28DD0F7AD5EA73BEF",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "6zw8hlhQEFi4eVlJ\u002B1yp5zW2a2j8Tsxf3vE/HycMcbh1sIKJIKobPoWnsGq/rmbLJlLsd12RpUmsy4SHS\u002BylMw==",
-  "databaseSignature": "7PBt8Vk8fkCxgB4QxO\u002Bin8GTVbRM1/c0NeBdHrBef9\u002BoByfPEeaAiqxRV7oHsSfeVhlZj4frn2QpUmfYE7wLTQ=="
+  "signature": "8czTGJkMqJSoI\u002BlZBpN4dfxXViJNOB8TO/eliUMpXp2M8moEtSssEb5RgvaOI2dQ1nnb9es65n5X0hcvAQByYA==",
+  "databaseSignature": "egwEU6j51lGAjvgJ7ZV\u002BnE\u002Bcssp1vojRKVOnHpe2HAaOu5Jc7dbvZ9WKPTJn95\u002BYJ4jYEyV0ENhc5jFbzLSONA=="
 }
