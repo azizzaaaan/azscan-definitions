@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.71.0",
-  "defsVersion": "2026.12.03.42",
-  "notes": "NIGHTWATCH: a Timeline page that reads Windows\u0027 own event logs (30 days) for what intruders leave behind - logs wiped, services and drivers installed from writable folders, security services switched off, new accounts and administrators, Remote Desktop sign-ins, password guessing, Defender exclusions and switch-offs, permanent WMI jobs, background (BITS) downloads of programs, PowerShell scripts that act like malware, and programs letting themselves through the firewall. Serious entries show on Home, in the report, and (with real-time on) as an alert within ten minutes. Read-only.",
+  "programVersion": "1.72.0",
+  "defsVersion": "2026.12.03.43",
+  "notes": "MOLEHUNT: a rootkit check on the Running page. It asks Windows each question two ways and reports what one answer hides - processes missing from the process list, services the registry hides (and driver entries written straight into the registry, like the leftovers of driver mappers), drivers running whose file is gone or that no service loads, system calls in AzScan\u0027s own process rerouted before they reach Windows, and programs or scripts hidden in alternate data streams (which can be quarantined and restored on their own). Serious findings show on Home and in the report, and with real-time on it checks every half hour. Quarantine can now restore a stream.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "590b493b4b5965c14315c7e5bc5b1311ae79b780b49753fa55d49b985da6ffec",
+  "defsSha256": "de92569693942bf2d250dd7fa7fc757ee44ba55a1c19f3a6459c405035906245",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "2BD320EAEF9D279BDB7B8128FB3365D61C9F251C0CD2F68F70D51912FFCD9409",
+  "programSha256": "2C9BF98D0E9977273DFC93825D03E6E3D9AAC57977EC295B5F41609906C2BE19",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "3A8C7BC6BF9D75469D28B3E0410FAC8E404993E43FEED30308353DF44A17CA27",
+  "programSha256Demo": "60FA6A4FD2F7D78A583C16F3BC07A926C95EF480291327FB0D0171A0D75F7B41",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "t642EQuMtnBeb\u002B\u002BpT8CNRxNZXsF1InUS89fP0VrlNP3Hd38\u002BOpzcAmrwfdHuzk\u002B6N0S6lgv3qSXZoUrGmLjrng==",
-  "databaseSignature": "jBq4FW82PW3EO8dSVuWqh0GARS5NTvQ9yBbTp8buI1SGFxPEsgl0nAqDQbXDirGtvlUw7x1\u002BKoo63gKZGsVqdw=="
+  "signature": "/846Co\u002Bg1rRp/b0M64g5wVt2ib13X/Y\u002Bq9eHAz9wuHyXczyzDSCRo7x4dMU7CxvvfhoOTZIua0QoSZaChGo6RA==",
+  "databaseSignature": "qKoXDAdvj2t5JinmlymsQlSq67HSasTBSr\u002Beyw10MRxUHLuCxMeFRZVO75hHoK0htEqxucfyjxJG7Pi46AYXyA=="
 }
