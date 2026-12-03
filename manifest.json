@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.38.0",
-  "defsVersion": "2026.12.03.9",
-  "notes": "New: stealer behaviour. The guard sees every file opened on the PC; an untrusted program in your folders that opens a browser\u0027s saved passwords, cookies or key (Chrome, Edge, Brave, Vivaldi, Opera, Yandex, Firefox) is stopped and reported, and a script doing it is reported. Tested on a decoy: stopped 1.7 s after the open.",
+  "programVersion": "1.39.0",
+  "defsVersion": "2026.12.03.10",
+  "notes": "The stealer check now also covers Discord sign-in tokens, Telegram sessions, desktop crypto wallets (Exodus, Electrum, Atomic, Ethereum keystores) and the storage of wallet browser extensions, each with advice that fits (sign out everywhere, or move the funds).",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "5c57c24bf4549f44a78330c3df38cc23240c236fcf13ab015af000af10565440",
+  "defsSha256": "9df4e4ec1b262d5c693785ab2881d536919801e3f34364e020038b706af1a810",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "7F6B5FC8A44C846569A5F1721AB648660E11A71E4095FC34345F37CDDD1FEB1E",
+  "programSha256": "14D53EA9B0D47FEFA873555A67A421E3F61F0BC270B2C0EFEA8B0A7C80C2ADC8",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "2DDF45D6CFDA7D0BC31FC3FA523E728255443662EF6E77F532D49C1034C5B80B",
+  "programSha256Demo": "2B66699FAFCEEA99A651E96970A097056105AD59628CA01242DDB22E2BBC0D71",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "Bcqhe9u/rqRYvia\u002BlJ2iOTO4QZtHr1pQF8DCpDWbWaVhohY/j1ZgtpPTOkmNUiaoqvNdHjmWwptEGwQJaca7Wg==",
-  "databaseSignature": "08dWtvOQQCGXETr9JdBYwwXUhZ4HDOcywEnXjgav\u002B7AUF43YomOOs/F8yLCKU\u002BS1vpbt2ascjc3fXIe//MxP\u002Bw=="
+  "signature": "NwuWTVbV2YHdmA1d2upp7gTQVYe6emvW\u002BqtkNN4dMhg8PXV3iVAkopHMzlKzfsPM4yUrn9KZznL0MC\u002BKTol2OA==",
+  "databaseSignature": "Fy3vMwRmtJ7ymNsBkV3DcEcCKX0mZWhSYo4/Vt1Id\u002BOJrgbiod05jKvv7yGxWhWjdfCe7uvn7/UUsihK4Tlq2g=="
 }
