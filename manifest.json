@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.65.0",
-  "defsVersion": "2026.12.03.36",
-  "notes": "LOOKOUT: new Running page. Every running program, grouped by file, with its signer, what started it, when, its command line, and End / X-Ray / Show. It calls out processes named like Windows\u0027 own outside the Windows folder, names one letter off (svch0st, scvhost), command lines and parents WARDEN knows from malware, programs whose file vanished while running, and unsigned programs running from Temp or the Recycle Bin. High-risk ones also show on Home.",
+  "programVersion": "1.66.0",
+  "defsVersion": "2026.12.03.37",
+  "notes": "HUSH: quiet while you play. While a game, a film or a presentation fills the screen (exclusive or borderless full screen, detected the way Windows reports it plus a window exactly filling its screen), notices below High wait and come back as one summary afterwards, and scheduled scans and background checks hold off. Threats still show at once. On by default; a switch on the Protection page.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "fa96467b88b66d252808fcd177cc9fddffb7f7af8728dae02ba558936d1d25ce",
+  "defsSha256": "28d3ef5c13f3bf297ad51f66e22e130fe4820e5e9b015f4c8f4aef049797afe9",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "FF33508A8179B4499FE7C592D569AFFCFF5572CAC2B82967B9053392F5FAA712",
+  "programSha256": "3260F1AD1400A740E9B420891D818D764C1A28B13DD19E77117EDFC20994D7B7",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "7DF38FEB1BA5AEFB88999E7B6FDD2EBA400C678BAD4CAFF01E596F60872465BF",
+  "programSha256Demo": "875A7BEADFA175EB7F8364E735321FB1C8C2BB3B9F48304094E19E62957C54BE",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "kZeN35mb68aprO2c7yJed2rNeGIzzJmaIVtZwXkQIQOgrLHy\u002BJDpVZCk6BVYHlN5VHFYZ1IJbwSy3nO8yuCcgQ==",
-  "databaseSignature": "La\u002B8VgXqYeWOhVoyiHGfBsF6QOYNWsgtHCzUMb9VfusIY7xN79OWQ8U82ClJaxlwOmMW0S/ArvW6uxEL5n9gRw=="
+  "signature": "BKnpyoR8AT5M/nEGPPeIMjpOsZ0wnFtSZw/MmgcxKO4dylTYeckzdkJ8olv9j0ou/Sy3pABBOYLvFz1XMWrJRQ==",
+  "databaseSignature": "HkpBUby9iA5bTuiYXCwHHCdql/xbVF5DLLeXu4cN1kzhUKFpX5cB/aQjLGeB0yc6LdpBxUbM4vhr/lL2LkgYDw=="
 }
