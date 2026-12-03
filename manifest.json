@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.58.0",
-  "defsVersion": "2026.12.03.29",
-  "notes": "BASTION: a new Security check page finds the weak spots worms and intruders use: SMBv1, Remote Desktop without sign-in first, Windows Firewall off, passwords kept readable in memory (WDigest) or saved for automatic sign-in, Spectre/Meltdown fixes switched off, the vulnerable driver blocklist off, Secure Boot, memory integrity, LSA protection, the Guest account, Remote Registry, PowerShell 2.0, drive encryption, no real-time antivirus, Defender tamper protection, and a swapped or hijacked sign-in screen tool (the Sticky Keys backdoor). Fixes need administrator rights and every one can be undone; what only Windows or the firmware can change opens the right Windows page. With real-time protection on, it rechecks every 30 minutes and reports a new serious weak spot once.",
+  "programVersion": "1.59.0",
+  "defsVersion": "2026.12.03.30",
+  "notes": "BEDROCK: the Security check page now lists every driver that is not Windows\u0027 own (124 on a typical gaming PC) and calls out the ones that matter: unsigned drivers (a rootkit sign), drivers on public lists of ones ransomware and cheats load to switch security software off (RTCore64, gdrv, AsIO, MsIo64, WinRing0, mhyprot and more; the copy may be a fixed version, which is said), drivers loading from temporary folders, and random-named drivers with no description. Each can be X-rayed, shown, or switched off from the next start (never one Windows needs to boot), and switched back on. BASTION also checks whether Windows\u0027 driver signature checks are off (test mode).",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "36c00b593dcc457ace2678d203909e68affac8437c75e5a57b4e02181d7f571d",
+  "defsSha256": "3f6f30116ad638fa80a7a19eb672f4c19c7f7e45823a9a85256af33a76cc486e",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "63C547080E4502E054882945901462A16CB40D1BBEDE45F37BC9AA89CF98C192",
+  "programSha256": "0448A327B47677F586BD52748AA5AAE91C0A974FF6BEC5B56107940D3947AD80",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "5D1DE3C9B1D6A0BDEF8D646A8464152B47F7F00469BB9072BED3F68C79B4AC14",
+  "programSha256Demo": "C4E119E4EB7EE13BE2D6E0A8434DDF7EB409C2617D754B766AC465EB21DB3BDF",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "/vNp\u002BM4Ifsbj51VnbNhHSFg6TCYsbItmV1yjdjiHp6imo8PdH9DEWU1skhNN3VJSQ/UXSM2HfdAXvuYp0C4aBA==",
-  "databaseSignature": "p94YPDPJy3Sm9E09uCTgguMRsOOFapMWN\u002Bj1n7TkzVXLqiYvVHwBqesENkjDAyiWmKj0h7B9MykRwQSYDLQD0Q=="
+  "signature": "GtYH1tlzbbvDH0d8m8Mes57Ffrhi2PkQ9YE7\u002B\u002B3Q5CrikR65nNReFI/az/xifh5Veo8y0xP\u002BMWkjMPKUMjdy4A==",
+  "databaseSignature": "84b03fvkbCgTIe2Z/5NWXWmr7ml1FGAxdz4LdXq2SBziAY/0hesCemUQ9smCAZ6nRIVUtiIILAUbrBBLX/SpjQ=="
 }
