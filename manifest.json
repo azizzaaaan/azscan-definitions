@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.73.0",
-  "defsVersion": "2026.12.03.44",
-  "notes": "DRAWBRIDGE: Router doors on the Network page. AzScan asks your router (local network only, by UPnP\u0027s own search) which ports it forwards from the internet, names the program behind each door to this PC, and flags the dangerous ones - Remote Desktop, file sharing, VNC, SSH, Telnet, databases and remote-control tools reachable from the internet, and unsigned programs from your own folders that opened a door for themselves. A door can be closed and opened again exactly as it was. With real-time on it checks every half hour. If no router answers, programs cannot open doors on it (the safe setting).",
+  "programVersion": "1.74.0",
+  "defsVersion": "2026.12.03.45",
+  "notes": "LOCKSMITH: Sign-in secrets on the Security check page. It reads Windows\u0027 table of open handles for programs that hold LSASS (where Windows keeps the secrets that sign you in) with the right to read or change its memory - how Mimikatz-style credential stealers work - and finds copies of LSASS\u0027s memory on disk under any name by reading the dump\u0027s own module list. Copies can be quarantined. With real-time on it checks the handle table every minute (about a tenth of a second) and the folders every half hour, and tells you at once.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "59a88ac4df39414b20e500be721ed6c5ee36e070f8fc480c79a7a61a986819af",
+  "defsSha256": "369e2f8ad2922b3b730f9d8fb9123a4d5dafcdd0499ecbe441bc65bc9c65558c",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "58219AF36BA33214BD18451C8F59EE6DEA470B3E5457F91712D7E4A3AC066924",
+  "programSha256": "A69B8E3945462D315E339A65B3AE58E1E30ACBF50FFCE4BADFDE56F59AE1A87A",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "A1E3BB2830FF6C335554BD5876397FCD3BFBE7A182769B59B0086AAEF682C4D2",
+  "programSha256Demo": "3617CCBD9683E1D8067541C184D6070F679DFDE473C48DE9B9FD1DC2FEB33305",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "7CZ18yP3pBzRz49989VPcYuTs\u002BZXr6LLyzwugc15nRH05\u002BhqQGqd4Us6XzF/A8cYJr9Aip412ox2GayHv5jbBw==",
-  "databaseSignature": "VjZhdQ2uSVj/82l6beM5LUQ4ym6r9lgmgAUR\u002BNEVitwxKW/E8Ae1wGTuHaa7E/YEjGuH0tJUbmjkOjxrDTdk\u002Bg=="
+  "signature": "VMgvyaKKQMasiwy/xyGJk0eMDMVVnaVyNBiBzJFA9zs\u002BajvnJcjAyuuPwfcdxcItONZht84IAFDb3wWA0CZQ1w==",
+  "databaseSignature": "6fU2YhqDjHzb2RhSJ/19K4dXNq3e0bKmly7s52MHfcYmhHaEiU2nsuF2pG0\u002BYkLwTSp\u002BLzVkUU2LWRgvS56lhA=="
 }
