@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.49.0",
-  "defsVersion": "2026.12.03.20",
-  "notes": "Catches process hollowing even when the program looks up CreateProcess at run time, and scripts that spell their code out in dozens of character numbers before running a Windows shell object. Cheat Engine\u0027s plugin SDK is no longer called a shellcode runner. On the Startup page, the reasons for each entry now use the full width of the card.",
+  "programVersion": "1.50.0",
+  "defsVersion": "2026.12.03.21",
+  "notes": "Scheduled scan: choose Daily or Weekly on the Protection page and AzScan runs a quick scan by itself. It waits until no one has used the PC for a few minutes and skips while on battery. You hear from it only if it finds something. Off unless you switch it on.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "d865824098432582f63d04e3dabb2ee948b15153854b6e11c8df0cd5919018b9",
+  "defsSha256": "302b7f31b9ce587a93e7f773442506cd57a765af98c7562cd2d2f0282b63d464",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "CD1331EF1D4F7E1C3FA137973CEEFE5193ECD0D237B8248EEA28C4BFFC74C0F0",
+  "programSha256": "033663FF416C96124D4157AA1E0B7005D48869DCDED8125CE4745C3027046EE4",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "19AE9404FBD78C143B498B5F8319A4EC78C52637D5DB6FB8D1EC0D1C2CCF0C10",
+  "programSha256Demo": "7F2BE0DC4D6C6EC310E91CFF9C7C232FDE1DC85035B1D6AC83D1CEF0F2A1B207",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "f9e0FFr5q1XWgMIhe2X4OFVfQLl7jZM5tsH1nk\u002BTkwyMo\u002BDIuHRoBKVtrJKiPPgxNlJjoI/tcP4U03Z829zlHA==",
-  "databaseSignature": "Ng/549OPfWXAujmp17haBkT5PFa5AibuI9Jfg5n79DiF6yvSB1Tq75tXUKuwDnQVwVHdPBmqcy/bI0GukFZdww=="
+  "signature": "keS8d4ZTIbOc4Lovc4QAYh918AwljGgzog00jisvX6pSoIrbJjYd1LfuQLGNaQNjUat77ljRmzvEm7lLpWUbEA==",
+  "databaseSignature": "8ti2b3rkiVoO4YIuuKcWLIuUqyd1tR/7VkpztEIrWEIxSdosuARX35fiMaKC9YJ9c3wX12gQzWXpdE7kAPg7Lg=="
 }
