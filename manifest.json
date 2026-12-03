@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.36.0",
-  "defsVersion": "2026.12.03.7",
-  "notes": "New: browser extension check in Chrome, Edge, Brave, Vivaldi and Opera. Extensions not from any store that read every website are reported; ones hidden in AppData or Temp with cookie or request powers are treated as threats. Store extensions publicly reported for collecting AI chats (Urban VPN Proxy and its siblings) are named. Included in the quick scan.",
+  "programVersion": "1.37.0",
+  "defsVersion": "2026.12.03.8",
+  "notes": "The background guard looks at every browser profile\u0027s extensions every 5 minutes, even with the app closed: a sideloaded extension with a stealer\u0027s powers is reported at once, and any flagged extension that appears later is reported as new.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "fd2872ca8535a5170021208d2d7faafe6d9c1454d5db25616e6813f3c7f2f224",
+  "defsSha256": "8d09394eb091553909e48186f487c6070644ed9bb73ee7fde143f81f7c4b63c1",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "59C5EB73F38B33549D1225690480F90E525CAF48CD2F0C35AEB2BAA03FF85561",
+  "programSha256": "63B31F6E8C7943A2B522C3BBCCAE36F492F71F5BC9C5D30FA3DB57E9A09BB466",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "5BC060AF2A73C6C7C80FA3AEA245B61415CF7A8B6E4B0A9F8FCB8D3B0729C8A2",
+  "programSha256Demo": "1B563D74BF17B9BE082A0B180FE6A628A3E8A88F5D231BBEF6FE2CA48462C144",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "RDFN\u002BsAslXwaATAEMI5kKm/kjBik2iH55TvRhSndz7f4gCnCvz\u002BWkxoJkCXxAhU1pTDl3v/PK25I5VNbI5H74w==",
-  "databaseSignature": "toTSDOnMgJVHLKfzBDVXmSvqlfMMc0PWFKXz5wA56sNND2vKusgz7sSjPEUZtZxje1ojITeVOKU25Aus0JMSlQ=="
+  "signature": "8WPmG/Axc3zLBOCjYE8FotiFelJhTvc3ny9RSlb1kazgACqAP6kWMZM4KY8EGdeQSaRzzmqbKSAXgnOrLKeOgw==",
+  "databaseSignature": "gwAJ32F6n8PY6VCrgDeT6KMZf4pATZSf/vdl8d88ZprON0hZGn5mzo4I/0aKS7znGZEogmGOLnJPdiLKVJ8kZQ=="
 }
