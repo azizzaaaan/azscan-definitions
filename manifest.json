@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.67.0",
-  "defsVersion": "2026.12.03.38",
-  "notes": "DOSSIER: Save a report (Home, next to Needs your attention). Runs every check, reading only, and saves one page to Documents\\AzScan reports: Security check, drivers, hijack check, running programs, installed programs, network, camera/microphone/location, updates and quarantine, with totals at the top. Self-contained HTML with no scripts and nothing loaded from anywhere, to print or send to whoever helps with the PC.",
+  "programVersion": "1.68.0",
+  "defsVersion": "2026.12.03.39",
+  "notes": "PORTCULLIS: Windows Firewall rule audit on the Network page. Finds programs let in from the network that are unsigned in user folders or Temp, rules that let every program in on any port, backdoor ports, remote-control tools run from Downloads, outbound rules that stop Defender or other security software from updating, and leftover rules for programs that are gone. Close switches a rule off (never deletes it) and can be undone; leftovers can be switched off together. Also in the Home issues and the saved report.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "e15d00d1db3fd25f538939b7fe6d0f39b61b376ff5ad6f530f66f03bde94dd82",
+  "defsSha256": "26416ff950e26b276984bbfab29e185275d7bd38338055223b737b43adaeef73",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "556B6DEA5CF98DE95464471E9E8E27014A502DCB0BD51C9A250BE08DDADB7098",
+  "programSha256": "2C249B032744AF9C48B12F9466609CD720FC20C08FC5814F4D822A6D81704136",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "93542A5044E44D3EB3950099990D6C80F3E3765E9BC65EC79C5F8A3DB3B9CBEB",
+  "programSha256Demo": "059D921DA23A0DF3ADF364465C07A29BD612F75EC7D57BBFF4C8093C15BA5497",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "r4w0pMGeQPmLcGf9sGOlC3HJkTJEEQlNYtiMm\u002BCo1ZoXwQGfirYE3WRUgvJhIwq0rn0ZcCOSHnOe\u002BKEVqsMp9A==",
-  "databaseSignature": "blm9cAgTekAsgy3cAm0clnzRGeaHv3h7Er0EZ1N9i3eoKqID2Adv1z\u002ByQAFz74Csm1t9OOib9zCVMARxfIC3Dg=="
+  "signature": "O/jvJVUXGedaNm/eIJzslelURnn0sE\u002BoEXGu6H2gpi6ntqdR\u002B4HnUaLJKsX4Dt42Vv4hpnPP0FnntQbuaaKyUQ==",
+  "databaseSignature": "X11wdHP0joSQjb7gNq/kW2iG\u002Bge/tTjUXjmmon4A4y0Drqp25kpu9/pZiJNDXjy\u002Bv9Umt1V6Mtk8mEyTl4ehKA=="
 }
