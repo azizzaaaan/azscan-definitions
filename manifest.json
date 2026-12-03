@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.35.0",
-  "defsVersion": "2026.12.03.6",
-  "notes": "The background guard now scans new and changed files in everyone\u0027s Downloads, Desktop and Documents as they are saved, even when the app is closed (tested: found 1.5 s after saving). The app quarantines them when automatic quarantine is on.",
+  "programVersion": "1.36.0",
+  "defsVersion": "2026.12.03.7",
+  "notes": "New: browser extension check in Chrome, Edge, Brave, Vivaldi and Opera. Extensions not from any store that read every website are reported; ones hidden in AppData or Temp with cookie or request powers are treated as threats. Store extensions publicly reported for collecting AI chats (Urban VPN Proxy and its siblings) are named. Included in the quick scan.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "aaed228518b9fc06ead18081c740a3b36b914992dc3866368eed4a0f57d6c57f",
+  "defsSha256": "fd2872ca8535a5170021208d2d7faafe6d9c1454d5db25616e6813f3c7f2f224",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "820A9DDA4881FEC8CF3201FC67AA843D127CB5F9337BD9C53483174C4367A4F4",
+  "programSha256": "59C5EB73F38B33549D1225690480F90E525CAF48CD2F0C35AEB2BAA03FF85561",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "AFFF1A87D6E05384FD2B583A32BF0F7B498276B33DD6A08710A32533E2AA0B1C",
+  "programSha256Demo": "5BC060AF2A73C6C7C80FA3AEA245B61415CF7A8B6E4B0A9F8FCB8D3B0729C8A2",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "nx78ZQfj6H7XJpGoD71e\u002BKwuKcXH2Vyj6ccNrA3CtrGCQ\u002Bi4JAegYXV0VdU8MIJX73cqeZnaPKAAVbcNTSK8pQ==",
-  "databaseSignature": "QAFrOAhNxhk6\u002BhdiLRK7/EZlcZeix9hUXD05rWQ\u002BaBHbJRX5veFUESsH2wvUGfrGiiqurV1Lh36uf3sxHSkaXA=="
+  "signature": "RDFN\u002BsAslXwaATAEMI5kKm/kjBik2iH55TvRhSndz7f4gCnCvz\u002BWkxoJkCXxAhU1pTDl3v/PK25I5VNbI5H74w==",
+  "databaseSignature": "toTSDOnMgJVHLKfzBDVXmSvqlfMMc0PWFKXz5wA56sNND2vKusgz7sSjPEUZtZxje1ojITeVOKU25Aus0JMSlQ=="
 }
