@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.48.0",
-  "defsVersion": "2026.12.03.19",
-  "notes": "Startup: mark an entry that is worth a look as one you know. It moves to Worth knowing and the startup watch stops alerting on it; if its command changes, or it is ever judged malicious, it is shown again. Forget undoes it.",
+  "programVersion": "1.49.0",
+  "defsVersion": "2026.12.03.20",
+  "notes": "Catches process hollowing even when the program looks up CreateProcess at run time, and scripts that spell their code out in dozens of character numbers before running a Windows shell object. Cheat Engine\u0027s plugin SDK is no longer called a shellcode runner. On the Startup page, the reasons for each entry now use the full width of the card.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "58071b62c60f48133d872b41e7347658784d7ef1d46789fb65e9f1ccd387214f",
+  "defsSha256": "d865824098432582f63d04e3dabb2ee948b15153854b6e11c8df0cd5919018b9",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "E4E77FB5B0ECFAA5C487E5E4FFCCE3C97EC5A07210249281E29ADA0122BC4EBB",
+  "programSha256": "CD1331EF1D4F7E1C3FA137973CEEFE5193ECD0D237B8248EEA28C4BFFC74C0F0",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "513CA70FDB2373D109664132E1A47F735C538C842563ADDAC6300BECA55CFF23",
+  "programSha256Demo": "19AE9404FBD78C143B498B5F8319A4EC78C52637D5DB6FB8D1EC0D1C2CCF0C10",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "dNbJ/jyKcRI8ogKOUPs\u002B1\u002BjlVKhYYjxC5\u002BYtKAw2y1mquLLi5TRl9BJZIzc4nhd/RpKbanOeRUKo8Ge\u002Bc9xFHA==",
-  "databaseSignature": "X0xuEW5PTqK4IZcR3GDfDfN7o8tnDMJ3dBcQEsl2odnHAQv\u002B5UEepWw\u002BDW7/W4aSpbeAQ3FORHF\u002B5WPIvgFJeQ=="
+  "signature": "f9e0FFr5q1XWgMIhe2X4OFVfQLl7jZM5tsH1nk\u002BTkwyMo\u002BDIuHRoBKVtrJKiPPgxNlJjoI/tcP4U03Z829zlHA==",
+  "databaseSignature": "Ng/549OPfWXAujmp17haBkT5PFa5AibuI9Jfg5n79DiF6yvSB1Tq75tXUKuwDnQVwVHdPBmqcy/bI0GukFZdww=="
 }
