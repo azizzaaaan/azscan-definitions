@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.60.0",
-  "defsVersion": "2026.12.03.31",
-  "notes": "HARBOR: the Network page now checks the network itself, like a Wi-Fi inspector: whether the Wi-Fi is encrypted properly (open, WEP and old WPA are called out), whether another device answers for your router (ARP spoofing, someone in the middle), whether the router\u0027s hardware address changed, and which saved open networks Windows would join by itself (an evil twin only needs the same name). It lists the devices this PC has seen on the network. With real-time protection on, it watches every 30 seconds and tells you once when something changes.",
+  "programVersion": "1.61.0",
+  "defsVersion": "2026.12.03.32",
+  "notes": "Home now shows everything that needs your attention in one list, from every check AzScan runs: the Security check, drivers, the hijack check, Privacy (camera and microphone), the network, and known holes from the last Updates check. Each item says where it comes from and opens the page where it is fixed.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "613f4e5009e66fa7eb625805ed4b86efd419d017fd5357d579ffc7f45c8c8271",
+  "defsSha256": "fb4570e609d4de652f6961aa5d5d958c8a03a14ec693bd561973835ad5c92e35",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "CA910C54ECD22AC519CE1A8434D5556C1651D83E2F7B7613BF972DD066D8D315",
+  "programSha256": "EC71E1C1CE3B15A4AF7AD48BB7BDD1DE1367D452799F4B954F73EF3E5826595C",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "B5F0C0F82BA81448DD041A8496D157E691425F131F80A8AF8D90705E7C73AEB3",
+  "programSha256Demo": "C9BA6B7F0C77DC766B2DA502CBFBF49730E46C3F3533E43E25246357C2BCEA94",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "8Q29j\u002BVphqPzdTAOsYK6JRa1aVmKDIdkFZjEmVfatz4HXSqEiBjVoxSP2hcZyIubgI6PJ148PXB556tp3lDbmA==",
-  "databaseSignature": "Rc4w0Hno4xQkABaGuZFnR7zmehwGXQGUEWhBltHPsPYgEHKDolLkt/9naKa1lmy87C4V/LuAWkbYqt6xYAEa1g=="
+  "signature": "Uw28nTHvY6ynGnRSFe/K31KQah6txkf20/EgPzCDSzCR2fI5BolceJuNYhBBWBPX5Al7Aq76xxvB/2uDgAxZTg==",
+  "databaseSignature": "Lm8zKUa6KkUhLIWlNSRx5zy5HT58KGk5vOXqFFStEDuhNhwL7LJhD5d/B825yhUs36Ng\u002BmluoQGf7MiFmQoYPw=="
 }
