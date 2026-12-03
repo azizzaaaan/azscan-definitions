@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.62.0",
-  "defsVersion": "2026.12.03.33",
-  "notes": "SWEEPER: new Programs page finds installed adware browsers, scareware optimizers, fake antivirus, toolbars and activation cracks (rules ship as signed definitions), removes them with their own uninstaller, then checks the folder and startup entries they left behind. Checked again every 15 minutes with real-time on; unwanted programs also show on Home.",
+  "programVersion": "1.63.0",
+  "defsVersion": "2026.12.03.34",
+  "notes": "SAFEROOM: X-Ray can open the file in Windows Sandbox, a throwaway Windows wiped on close. AzScan copies just that file into a folder of its own, maps it read-only, and gives the sandbox no internet, clipboard, printer, microphone or camera; you run it yourself inside. If Sandbox is off, AzScan offers to switch it on with Windows\u0027 own tool (needs admin and a restart).",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "e093740fc97d0a26ef1bbfe5bc9b2a9b3339a7782d0b69b8873559dad31a1376",
+  "defsSha256": "1a804e58e0cfee570df8330977ce55f49100b16d7b6e65e412bb83a77d9bf484",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "DD247181549E8B3AD53ECF90DF1A0D1E39187EB70C3AC77305AF960015E1C4EF",
+  "programSha256": "EC847B4E8059CB43F431387DDE245532C0CB07487D06B3ACA8BB24A37CBCAFD4",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "C55D0273C3AC011CB838E11DC07DE6E061B6B86EC929BE36BCDF1FC671467A76",
+  "programSha256Demo": "6CCF16EC20C8BE573F93B791E023D50A84E6917247EB4046B60C93F783C89A0A",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "tFd\u002BeB/eyEQeKDVm\u002Bf3kTLQ5j7Cdw51Pc9lE1JSJb5\u002BKQWvYQSR2HqOQyiIVvIU4os7rJbLO1CA4xcRs9p5BRA==",
-  "databaseSignature": "Rcit7j6tzdMT7ohalYffMiQ8Wt5mjdAIajxVLb0n9IDtK7DsYH8v2R2VSJwFhwj1QhUfJwOj19oNFjh1rHSAhg=="
+  "signature": "h8WhJPsOE8i4/DLkxFlRrBpra2ZjsWAXh3Xp8sus0oMFx6ZJ0sNi4ebdDLAkLOBhgIz\u002BLjw9ggxjzLZEssVDdA==",
+  "databaseSignature": "1x484LuOFylQloVLcsSPrsmpevDnRHqGSsxtlcY6ques\u002B0TxvxwBqRVDd1fMcZP35Gc3MB4dcbmE9139nIbsaA=="
 }
