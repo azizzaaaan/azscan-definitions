@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.76.0",
-  "defsVersion": "2026.12.03.47",
-  "notes": "AFTERIMAGE: reads the records Windows keeps of what ran (BAM, UserAssist, the Program Compatibility Assistant\u0027s logs and the compatibility cache), including programs that deleted themselves, and calls out the runs that look like malware: names of random letters, the .com ending, two endings, the Recycle Bin, Windows\u0027 names in other folders, cracks, cheats and loaders. Files still there that are not signed go through the scanner. On the Timeline page, with Quarantine, X-Ray and Show; tells you when a new serious one appears; says when Windows\u0027 records are switched off.",
+  "programVersion": "1.77.0",
+  "defsVersion": "2026.12.03.48",
+  "notes": "WRAITH: finds code running with no program file behind it. It asks Windows where every thread started and which program files each process has loaded (never reading any program\u0027s memory), and reports threads that start in memory a process made itself (injected code, programs loaded straight from memory), processes whose own program file is not in them (hollowing), program files deleted while they run, and Windows\u0027 own processes running unsigned code from a folder anyone can write to. Programs that make code as they run (.NET, Java, browsers) are allowed to; anti-tamper games are a note. On the Running page with End and X-Ray; checks every five minutes and tells you of a serious one.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "edb9cda54bf7b0e6946a2f23457f50b7a0fda72515939b696ef3caf89062e167",
+  "defsSha256": "e42b38678eb3461f455c8eb830c87757f20b231af35dd6bd97f5126e8fd147cb",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "D1537959E98BCDFDC547809E8503E01C8F76DDF7DAD45DF6B52507185A4B954C",
+  "programSha256": "3F797381D0928A7A276DA90BA45375B8BF7EC1B3A11DF8C9D6C2CBF2FE70B090",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "824C6A58675EF83077C50123EE50D970B19D042D5892B596CEB94D4C5534CF0F",
+  "programSha256Demo": "44DA618FD50A4C0D73C5287B8968819D41FBB18A7CCA20D4706E14A6EB1F70BD",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "IfnZuFjo1zFVbMBjoKgI7cs9AKAuoENHPU8zfsZGddYcbz\u002BDWT8qJn9s8JAfF4vhdW34jlyEz04H3vWrcoQuPA==",
-  "databaseSignature": "RLdt2POyPzk99wHhl9vrPDL272FEzJFnacc45Mc8fyZxa25oEqNP\u002Bcd2REax6am1O8bMUn/I/ei/Nd8cNgfCIg=="
+  "signature": "6sdwsYkoto/lpgj3uRG\u002BWFDckuZj0\u002B4i9UUW4DVDCSV2pFVh5oUq\u002B2XH1r3TOw3u\u002BwUTzM0VtMPHsCMan14rTQ==",
+  "databaseSignature": "ka2N18ztC/c7iGKN\u002BHTewAIOykQ43M6gPA4RfNLM/XU\u002BAAOTa0s0sgRWj/6w3YhgpB6e7fOyh0yNAKgAIW7M8A=="
 }
