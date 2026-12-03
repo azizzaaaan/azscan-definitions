@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.80.0",
-  "defsVersion": "2026.12.03.51",
-  "notes": "POSTERN: the ways back in attackers leave. Hidden, new or password-less administrator accounts; the sticky-keys and accessibility programs swapped for a command prompt; remote desktop that watches or controls without asking, NLA off, SSH and WinRM servers; a password stored in plain text for automatic sign-in (never read); Office test key, Excel and Word startup add-ins; print monitors and processors and Winsock providers that are not signed.",
+  "programVersion": "1.81.0",
+  "defsVersion": "2026.12.04.52",
+  "notes": "TEARDOWN: AzScan now opens MSI installers and CAB files. It reads what an installer runs while installing (scripts, command lines, programs it carries, and whether they run as SYSTEM) and the files it installs, and scans each one. X-Ray shows an installer\u0027s publisher, actions and contents.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "cb95b87c6be6dec04cdb6b6d80da1a32b9aeaf7ba2d42aeb2c9f8bd6d6a5a366",
+  "defsSha256": "daa18feb7de47e060525810a3a4867c1138d1acfc9812edf3d1e29fc078fee91",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "724B22336E0703512100827325A4774354A470D8EFC889B49037A854A9CFEC21",
+  "programSha256": "4CC01AD8DAFC2E83A5EA0E6493A885497B5493E44F26E75D7834DCDEC6158F60",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "1CB20B8B48D19DD6E86FE9CF3940978FCEBF975583E51E3D291948EA988F56E0",
+  "programSha256Demo": "52C34E902C6E9D3C01B940C4C6F6FEB256EA7C95CC928FB4B8BC6B353BEB8C9F",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "QwF57HgbmYN9g\u002BRUkGLsKS4\u002BUfABVaU/QFTe2IFUeb4FfsOhbEMrQkmDeESqdi\u002BxcqxBrKB8C5M7DC6fAMs0Zg==",
-  "databaseSignature": "Cuu84ZZ84EjGdxay8oxTjrswfEgHvU0xcr6XA1ngaMP/iRiWH8LLdfw5zQv/67sCorwT5PcJarUXE\u002BM5F/6v3g=="
+  "signature": "dyyrEbEhHHB4ZUNew4rKtCrlJMfOcMuBKRZkAZBYG3xddRjIbLHuC\u002B8nrMR/mbUJVefPr9C0XoMA5DO\u002BMf/v3A==",
+  "databaseSignature": "Rz9EeKiFKzmH8WIoIClGpQ3NoSgXQQlMUEjXpFPIoHhY6ZaqlbwZ3w5y3c\u002BiYTJODcEW2uCvHZjzKNR89rP4Kg=="
 }
