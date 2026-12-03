@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.44.0",
-  "defsVersion": "2026.12.03.15",
-  "notes": "Security-testing tools installed with pip (routersploit, sqlmap, impacket and others) are now named as hacking tools at Medium instead of backdoors; other libraries keep their full verdict. The Startup-folder rule now needs the Startup folder (it fired on SQLite\u0027s build file).",
+  "programVersion": "1.45.0",
+  "defsVersion": "2026.12.03.16",
+  "notes": "Far fewer false alarms in app caches and editor extensions: word rules in big text files now need their words close together; the JScript dropper rule no longer counts one ActiveX object twice (755 cached ad-player scripts cleared); Register-WmiEvent alone is no longer called WMI persistence.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "185596c3983dcf61a14512be2a05fd78f2ac70e0a039a112569cae85579a4a9f",
+  "defsSha256": "906fae89bff59e08b011ac1d8e4eb277dc788ad703a9d345a9a9bbcae10fba2d",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "696F413228365FC9CA2386B2325A4794958D93A0643BA3B3D510E35EB21CDB04",
+  "programSha256": "5D30AA40FC84633B4B11435D46A2E73F4A8B8BE461D145CCCC53E8617DEA2931",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "A8FC7EE3EE2E55CD3229C527B2B53BD42286C6B6CDCC61990DF2F7DECBEE07B1",
+  "programSha256Demo": "635CB650AE59F7D7DCAC01F7D734B49F3EDEB775E453FA2649C4155BC3231A8C",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "JqxAfl3cMIGx31RLDEZaQEZh78raeolsL9Coiz96a24OfYI1rHqcxquYkK/T4\u002B8slNe2m8gNjXS71pzR4f34QQ==",
-  "databaseSignature": "rHeYwwx/G0clu20ojG73EebswNQgl8c4AllRYNDOZtmhfV3iPWZOhF7gst1A9D5QrCR6D4hUX8UGFq9gY9ds8Q=="
+  "signature": "R1AqmyBdhJQULYG605zm2swRAb5Kx5rbMfSKn32J8j3X2XNREYQb8koNagK5JLN\u002BSIU\u002Bzc/6D3a/hN\u002BK7VlWTg==",
+  "databaseSignature": "48RU\u002BoZfu9FP7PGMRZMq2tQlHNAQTdJTJcCg4NeC0Q2P7q1qr4rWmF0lqhn5GzZUwhk/9NyRe3\u002BF56ZQEsUxEQ=="
 }
