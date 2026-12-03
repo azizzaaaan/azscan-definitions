@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.52.0",
-  "defsVersion": "2026.12.03.23",
-  "notes": "Ransomware rollback (STRONGBOX): copies of your documents and photos are kept where other programs cannot reach them, and the files ransomware changed are put back once it is stopped. Network shield (BLACKWALL): 2,317 malware sites and 1,758 criminal address ranges blocked for every program, with the program that asked named. Electron app archives are now looked inside.",
+  "programVersion": "1.53.0",
+  "defsVersion": "2026.12.03.24",
+  "notes": "TRAPDOOR, the hijack check: AzScan now looks at what decides where your connection goes and whom your PC believes. Fake root certificates that wear a real company\u0027s name (and known spying ones such as Superfish), unknown roots trusted for every website, a proxy or proxy script you did not set, DNS servers that point at criminal ranges, hosts-file lines that block security sites or send PayPal, Discord, banks and others to another address, browser policies that force a search engine, home page or proxy or switch off safe browsing, and Windows\u0027 own protections switched off by policy (Defender, UAC, Task Manager, Registry Editor, SmartScreen). Each finding says what it means and can be removed in one click (asking for administrator rights when it needs them); what is removed is saved first so it can be put back. Findings you know can be kept. With real-time protection on, a new serious finding is told once.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "4cb9d62e076ae49d4e0f837ac33fc187e33985c690829020efff5c3a5fceab47",
+  "defsSha256": "f5685d4bfc0e250946f26c841c2f614b9be53a6ad65bcabb8bf9a3b5cd089c54",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "45AA3CA2FFF59C7C56062E9014181EA6A5B39F1171838A0DE84641ACCDB62528",
+  "programSha256": "F23CF99F0966992FA71E2FDCC57441F67EA57567D8DB366881BDE60A9CE89124",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "A2149F7D5BDB7ECF0A7478747633AC57B5AF54E567EA5F03E12DB41EBE22EBDA",
+  "programSha256Demo": "3D4AB40023E75AFEE7EE923791D27DD6FB13A0BEC7A60EC8BE584E9A68A4E3B1",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "elKh9m/fnOXV2YEyjE8YLpm42286v4qkls6Tr\u002BrOaV6ET2ZlqUpVFDVrw4GP7C0fAtLCqRt2xW7cNbyWS3cvEg==",
-  "databaseSignature": "24PXRyE8ADPtsigtjPDh1/SJJyvhjFeZ1qes3w8M2siTchKTvD3xSDzprFH4QcBSCNgaKJErCSrmlry1PXEVxQ=="
+  "signature": "KOv6XaRJi827lp0ByZa6pTgKux3Q3R0el6NsbuTtbIzfGsEoeM2qY/nzCRfejzVBZCn/ueu6q20kNOVyLR4i4g==",
+  "databaseSignature": "wBRe8DDLyb/0Zfq4iBysxUgr4FbG60zze\u002BcVxvxcG1mxS/Uqkr2J8XVY1KOOGp9jG4F2LsBdb86tCo4hj8lUZA=="
 }
