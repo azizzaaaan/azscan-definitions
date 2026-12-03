@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.41.0",
-  "defsVersion": "2026.12.03.12",
-  "notes": "Stops newer paste-a-command tricks: commands fetched with finger, commands hidden in DNS records, pasted downloads that start a program, programs run from internet folders (WebDAV), and msiexec installs straight from the web.",
+  "programVersion": "1.42.0",
+  "defsVersion": "2026.12.03.13",
+  "notes": "Fewer false alarms in Startup: a hidden PowerShell job that only checks a web page and starts a helper is now \u0027needs a look\u0027, not \u0027Malicious\u0027. \u0027Downloads something and runs it\u0027 now needs the download to be kept or run as code. Hidden \u002B safety-off is counted once per entry.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "a240999ad431b1f95eff8320ae444f9aa85c636606b5b96fa38291eb98ab2fe9",
+  "defsSha256": "9ec81036329d5ed7bab4aea92816fc80de7356d24f25d791312b2bd3638748fe",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "208334529F47C27709C478043EFF2D5F8C859842281B857CCC8DC207C5C599BF",
+  "programSha256": "33F34D6D13DE62644F7E43961DAF8752D15FFB5481D5C144AA26381B5B19C8D1",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "D06DB0833003748EBEB70D5F6C9D8EBDC0239553CFEB0CA28DD0F7AD5EA73BEF",
+  "programSha256Demo": "7A5F081E572F28BC1DFBFC7482659C1135E45BAC7444332EF4A37AFF3F7FFC7F",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "8czTGJkMqJSoI\u002BlZBpN4dfxXViJNOB8TO/eliUMpXp2M8moEtSssEb5RgvaOI2dQ1nnb9es65n5X0hcvAQByYA==",
-  "databaseSignature": "egwEU6j51lGAjvgJ7ZV\u002BnE\u002Bcssp1vojRKVOnHpe2HAaOu5Jc7dbvZ9WKPTJn95\u002BYJ4jYEyV0ENhc5jFbzLSONA=="
+  "signature": "iJ8k53/jTi9liBkXAVXySWVdrvhUK2bsZsGd0H3THt98MLGLt9DsGvVqe4x8coMuFMoNm8gPgF4L0KEi76NgIw==",
+  "databaseSignature": "ggCqlDDXmtNupwiCHkHTq2Lq\u002Ba5fVjqW/Gjjxei1luIlqIuXUrw3EXTXmpx0ew1E0uU0qocYBVo7xXLo6bfrdg=="
 }
