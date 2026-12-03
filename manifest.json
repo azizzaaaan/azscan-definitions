@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.75.0",
-  "defsVersion": "2026.12.03.46",
-  "notes": "TETHER: shows programs that hold another program open with the power to write into its memory and start code inside it (how code is injected). A program\u0027s own helpers, a parent and the children it started, Windows\u0027 own, Microsoft and security software are left out; what remains is one program reaching into an unrelated one, ranked by signature, folder and target (browsers, Explorer, password managers count more). End the holder or X-Ray it from the Running page; alerts when a new one appears.",
+  "programVersion": "1.76.0",
+  "defsVersion": "2026.12.03.47",
+  "notes": "AFTERIMAGE: reads the records Windows keeps of what ran (BAM, UserAssist, the Program Compatibility Assistant\u0027s logs and the compatibility cache), including programs that deleted themselves, and calls out the runs that look like malware: names of random letters, the .com ending, two endings, the Recycle Bin, Windows\u0027 names in other folders, cracks, cheats and loaders. Files still there that are not signed go through the scanner. On the Timeline page, with Quarantine, X-Ray and Show; tells you when a new serious one appears; says when Windows\u0027 records are switched off.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "5a635e66266d5b2b74512b1cd2de4a52bb960cefee17947ffa60cf69ca14381d",
+  "defsSha256": "edb9cda54bf7b0e6946a2f23457f50b7a0fda72515939b696ef3caf89062e167",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "C3E90F4186A20281F10AE326DE725CAB1585236184A95CC51D3CB4F0603A8C55",
+  "programSha256": "D1537959E98BCDFDC547809E8503E01C8F76DDF7DAD45DF6B52507185A4B954C",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "AEECF6FA9ABCA10BECE03E259BA82CC29E032D2C6C13B5E4B30C6E2813E822B7",
+  "programSha256Demo": "824C6A58675EF83077C50123EE50D970B19D042D5892B596CEB94D4C5534CF0F",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "GKwwxeKyPJYZ/LoBvNpkItNvbOtKo2z6I3o/f0XxOQ8G10Znp6ICHyIaOriBrySrwMshZ5UFjRh/oOMIXky6Ig==",
-  "databaseSignature": "VlN0gfPRGmDeTYKQCUnSq8fSqJ5HGkVwHtY1cBo/H1f7CfPplmsVFJNXWkf79gPyuXuvKOp7/tRl5jgmtHdOZg=="
+  "signature": "IfnZuFjo1zFVbMBjoKgI7cs9AKAuoENHPU8zfsZGddYcbz\u002BDWT8qJn9s8JAfF4vhdW34jlyEz04H3vWrcoQuPA==",
+  "databaseSignature": "RLdt2POyPzk99wHhl9vrPDL272FEzJFnacc45Mc8fyZxa25oEqNP\u002Bcd2REax6am1O8bMUn/I/ei/Nd8cNgfCIg=="
 }
