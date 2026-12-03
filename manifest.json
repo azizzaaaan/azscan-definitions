@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.82.0",
-  "defsVersion": "2026.12.04.53",
-  "notes": "DUCKBLIND: catches BadUSB keyboards (new keyboard \u002B shell at once, keyboard that is also a drive/network card, programmable boards). STOWAWAY: looks at USB sticks when plugged in for shortcut worms, hidden-folder tricks, autorun.inf and hidden programs; one-click Clean this drive (quarantine, never delete).",
+  "programVersion": "1.83.0",
+  "defsVersion": "2026.12.04.54",
+  "notes": "NUTCRACKER: NSIS installers are opened (LZMA/zlib, solid or not, NSIS 2/3, ANSI/Unicode, 64-bit), their files scanned and install script read; shellcode-loader rule; byte-identical with 7-Zip on 28 installers. X-Ray publisher fixes.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "927eb17cae89bed71b9581ff928edb31986c320426a14e77bf1f8c45322d63c8",
+  "defsSha256": "fe4222cdd7bde588942f3b8d203c59526b1530adec1127f7fa8a48b2516e268e",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "C5AB2FF1128EE1DEB02FF9253B3A85A61DB4285DE47C64FD255DFFAC89F6D78D",
+  "programSha256": "562F7448068D78AB80221E125EED45180450AE5F71BA06943FF92330B3FC13A2",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "1CE3990438BB6E477F67FC5D761F91DAAB21A49F4CB020439A2C70CA58F9998F",
+  "programSha256Demo": "20E0668D3DCD05017BEED3114CC3DF7888B71E082F5A9CD84F58B35DD1A0D4CD",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "bDqJoqPhZaFj7tQ0Zj5/9btlhMxMl6IorfXF1IJ84vHUmJY0bXS8qWWx9kfMb\u002BFRPtLv2CnpAJyKQaUSzcmcmw==",
-  "databaseSignature": "TcRJe7PjkiPOpfNlruRIMhZ1jmGBxM9Bg4tVHppOIdtf9GOqNmKb1yD4UCeRpa2tB32Woix\u002BuLz83Zgedk5/LA=="
+  "signature": "ygyhFeecLWw61JzLut5KgZ1V4ni0aEKXIHexKSVdkj2\u002BPFwmTQilfIXjkoVEZOSO1IhGio/gEsAf9q78FsBxag==",
+  "databaseSignature": "KciQDA9Sz6sj41ctLH0IEQz/YMfESynj6qDohcAhGip8xDueR4BAtQUOWGOLE7PY2E5o2hQLHJI4eTl76ogcYA=="
 }
