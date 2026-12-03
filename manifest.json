@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.81.0",
-  "defsVersion": "2026.12.04.52",
-  "notes": "TEARDOWN: AzScan now opens MSI installers and CAB files. It reads what an installer runs while installing (scripts, command lines, programs it carries, and whether they run as SYSTEM) and the files it installs, and scans each one. X-Ray shows an installer\u0027s publisher, actions and contents.",
+  "programVersion": "1.82.0",
+  "defsVersion": "2026.12.04.53",
+  "notes": "DUCKBLIND: catches BadUSB keyboards (new keyboard \u002B shell at once, keyboard that is also a drive/network card, programmable boards). STOWAWAY: looks at USB sticks when plugged in for shortcut worms, hidden-folder tricks, autorun.inf and hidden programs; one-click Clean this drive (quarantine, never delete).",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "daa18feb7de47e060525810a3a4867c1138d1acfc9812edf3d1e29fc078fee91",
+  "defsSha256": "927eb17cae89bed71b9581ff928edb31986c320426a14e77bf1f8c45322d63c8",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "4CC01AD8DAFC2E83A5EA0E6493A885497B5493E44F26E75D7834DCDEC6158F60",
+  "programSha256": "C5AB2FF1128EE1DEB02FF9253B3A85A61DB4285DE47C64FD255DFFAC89F6D78D",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "52C34E902C6E9D3C01B940C4C6F6FEB256EA7C95CC928FB4B8BC6B353BEB8C9F",
+  "programSha256Demo": "1CE3990438BB6E477F67FC5D761F91DAAB21A49F4CB020439A2C70CA58F9998F",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "dyyrEbEhHHB4ZUNew4rKtCrlJMfOcMuBKRZkAZBYG3xddRjIbLHuC\u002B8nrMR/mbUJVefPr9C0XoMA5DO\u002BMf/v3A==",
-  "databaseSignature": "Rz9EeKiFKzmH8WIoIClGpQ3NoSgXQQlMUEjXpFPIoHhY6ZaqlbwZ3w5y3c\u002BiYTJODcEW2uCvHZjzKNR89rP4Kg=="
+  "signature": "bDqJoqPhZaFj7tQ0Zj5/9btlhMxMl6IorfXF1IJ84vHUmJY0bXS8qWWx9kfMb\u002BFRPtLv2CnpAJyKQaUSzcmcmw==",
+  "databaseSignature": "TcRJe7PjkiPOpfNlruRIMhZ1jmGBxM9Bg4tVHppOIdtf9GOqNmKb1yD4UCeRpa2tB32Woix\u002BuLz83Zgedk5/LA=="
 }
