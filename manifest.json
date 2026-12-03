@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.79.0",
-  "defsVersion": "2026.12.03.50",
-  "notes": "KEYSTONE: what runs before Windows. The EFI partition\u0027s boot programs are checked for who signed them and for files Windows\u0027 boot folder should not hold (bootkits such as BlackLotus), and Windows\u0027 boot settings for what ransomware and rootkits change: repair switched off, failures ignored, Safe Mode on the next start, unsigned drivers allowed, early-launch protection off. The guard checks every six hours.",
+  "programVersion": "1.80.0",
+  "defsVersion": "2026.12.03.51",
+  "notes": "POSTERN: the ways back in attackers leave. Hidden, new or password-less administrator accounts; the sticky-keys and accessibility programs swapped for a command prompt; remote desktop that watches or controls without asking, NLA off, SSH and WinRM servers; a password stored in plain text for automatic sign-in (never read); Office test key, Excel and Word startup add-ins; print monitors and processors and Winsock providers that are not signed.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "e53bda485e473109cb671085904077adead2e8bddf527fc4221a6842e4db60dc",
+  "defsSha256": "cb95b87c6be6dec04cdb6b6d80da1a32b9aeaf7ba2d42aeb2c9f8bd6d6a5a366",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "C5152FBBDC6534631DC69FFE04DBE2F249A5BE7B49FB1D2367F787813134A1EE",
+  "programSha256": "724B22336E0703512100827325A4774354A470D8EFC889B49037A854A9CFEC21",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "FC307911227AA7CBAAC0676D24B7A6682212140451C77F22F1BCDD7C693CE8B8",
+  "programSha256Demo": "1CB20B8B48D19DD6E86FE9CF3940978FCEBF975583E51E3D291948EA988F56E0",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "CqZnWfr9kY45Z768uJLOJxUyxgBTUYqx3FJel9z8O9Hx/GogdU5vjYfPlp/Kwo/5v1Kz/n5DNkKMG6BAlnp1Ig==",
-  "databaseSignature": "3EqUmEsMgsb2a5BzxOQNVxMB4dtX7GslMKRwUrzT\u002B1iW1ENl6zBUnzeCdOxGtMWfuiYXRZaF2R/mndxSbuE30A=="
+  "signature": "QwF57HgbmYN9g\u002BRUkGLsKS4\u002BUfABVaU/QFTe2IFUeb4FfsOhbEMrQkmDeESqdi\u002BxcqxBrKB8C5M7DC6fAMs0Zg==",
+  "databaseSignature": "Cuu84ZZ84EjGdxay8oxTjrswfEgHvU0xcr6XA1ngaMP/iRiWH8LLdfw5zQv/67sCorwT5PcJarUXE\u002BM5F/6v3g=="
 }
