@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.33.0",
-  "defsVersion": "2026.12.03.4",
-  "notes": "The background guard now watches everyone\u0027s Documents, Desktop, Pictures, Videos, Music, Downloads and OneDrive for ransomware even when the app is closed, and uses Windows\u0027 kernel events to know exactly which program opened the files. Tested on 40 decoy documents: stopped after 6.",
+  "programVersion": "1.34.0",
+  "defsVersion": "2026.12.03.5",
+  "notes": "The Stop ransomware switch now works on its own (it was ignored when automatic quarantine was off). Attack-chain alerts name and quarantine the script behind cmd.exe or PowerShell instead of the Windows program. Scripts that drive Metasploit are reported as a hacking tool, not a backdoor.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "00ac9534f427f8e8a9264950357653334d971e6e1f8361125ca864d5b10d93fd",
+  "defsSha256": "e176bb0987b3372d8c58374ee99cc0bb08cc7327ad73d3999e158167ae2bfacf",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "324E224B694529769D2EC7B379EEEFE9350276C46F6FDC9BB385851DBE85A182",
+  "programSha256": "9CEDAEB5FBC9A59FF51867DE18C42C8F6ADA798ECE4C70B7A7113FA603018ADA",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "C72E30C1AA9A0D1885C202CB12198D403830A2C70A26DF616A960C87A63FED64",
+  "programSha256Demo": "D2316B9319DD5CED003DF05517B9D47117B2A084FE3783ECADA9754A48F4B1E7",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "\u002BDFXXgfkLhGXA4TTHwp\u002BUbfbllpwZb8MT3r8h69lF/Ms5OXf8\u002B8Aumaxt0JhmjtCLR3gPNJhkLbRmeBIP/bIzA==",
-  "databaseSignature": "beheFylCl5aXZhA85kXnnZO9L1xRAZrbBlTrMqt1NAOW/fi22NkiqY0W0d5zmvYzaHCuLeFuP1D9k/BbJPxAPw=="
+  "signature": "wcX297nZy3nsrhNK6S7CPt5SdHrMknKs59548ohPZQEJQ4w7xeHbdUgcasJBjAeGGAzuwI4L/EKvfbcVAZhc/w==",
+  "databaseSignature": "Qn25o85N1amRXLdZwmFatM0d17Up/Rx/pys2Vcm7f/S4IcrDKFgrpb87XXViPilkU\u002Bzi7u9Jo\u002BQjjUlovt8v7A=="
 }
