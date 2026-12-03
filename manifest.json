@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.70.0",
-  "defsVersion": "2026.12.03.41",
-  "notes": "BAITBREAKER: a phishing and scam link checker on the X-Ray page. Paste a link and AzScan reads it without opening it: fake look-alike sites (steamcommunlty, dlscord, rnicrosoft, letters from other alphabets), a known site\u0027s name used as decoration in front of someone else\u0027s domain, the user@host trick, bare addresses, link shorteners, .zip/.mov domains, direct program downloads, scam-bait names, and sites on AzScan\u0027s malicious list. With real-time protection on, copying a link that is a trap warns you at once.",
+  "programVersion": "1.71.0",
+  "defsVersion": "2026.12.03.42",
+  "notes": "NIGHTWATCH: a Timeline page that reads Windows\u0027 own event logs (30 days) for what intruders leave behind - logs wiped, services and drivers installed from writable folders, security services switched off, new accounts and administrators, Remote Desktop sign-ins, password guessing, Defender exclusions and switch-offs, permanent WMI jobs, background (BITS) downloads of programs, PowerShell scripts that act like malware, and programs letting themselves through the firewall. Serious entries show on Home, in the report, and (with real-time on) as an alert within ten minutes. Read-only.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "8d0ba35e28cff5f87bd5e5b0256d3f825ca97c4e588cc6f0e133e5e80b83d9c5",
+  "defsSha256": "590b493b4b5965c14315c7e5bc5b1311ae79b780b49753fa55d49b985da6ffec",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "0F7BEE12307EDB8052D2A49DD6978F4461F52F61B560FA365E51CCC25B17933E",
+  "programSha256": "2BD320EAEF9D279BDB7B8128FB3365D61C9F251C0CD2F68F70D51912FFCD9409",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "2BCE0C97A5741112CFBE8F329A3B58B588CF631CCA9683C507BA4F367AED84C9",
+  "programSha256Demo": "3A8C7BC6BF9D75469D28B3E0410FAC8E404993E43FEED30308353DF44A17CA27",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "/rqYTYMfI\u002B67mxOzcwI24Ku7CnVHTaBj2I6FCP3ClcG0m4iH2zmL8jt1W5OxLps7sbEllF5SeuOfMPhwN2uXrQ==",
-  "databaseSignature": "4tLtKKIDE9Al3R7JXy7H1fXz5sfxoKW8gZ8fkguiiIjtV9JekikAMgmJDU1wrr\u002Bvt4NDCJEPrGn6fAPyNPcsXA=="
+  "signature": "t642EQuMtnBeb\u002B\u002BpT8CNRxNZXsF1InUS89fP0VrlNP3Hd38\u002BOpzcAmrwfdHuzk\u002B6N0S6lgv3qSXZoUrGmLjrng==",
+  "databaseSignature": "jBq4FW82PW3EO8dSVuWqh0GARS5NTvQ9yBbTp8buI1SGFxPEsgl0nAqDQbXDirGtvlUw7x1\u002BKoo63gKZGsVqdw=="
 }
