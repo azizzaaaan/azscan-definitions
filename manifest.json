@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.46.0",
-  "defsVersion": "2026.12.03.17",
-  "notes": "Catches UAC-bypass scripts (a hijacked ms-settings/mscfile key plus the auto-elevating program that reads it) at High. A match inside a Windows event log is now a note, not malware. The test corpus now has well-formed RTF and shortcut samples.",
+  "programVersion": "1.47.0",
+  "defsVersion": "2026.12.03.18",
+  "notes": "Faster scans of big solid archives: a 3.7 GB VM image in 7z went from 30 s to under 1 s. Inside an archive the time limit is now checked before each entry, and a solid archive stops after 512 MB of entries it would have to unpack to go on.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "1232eea58e7759ab153a282663b90d567aefc98e20dc4204d4372cf3aef17d94",
+  "defsSha256": "f37a3e2d05e60151284f312a887f49c704d7b419ac95bacb7cbb977885855c04",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "7367F8A21F790023C21612618E8149B0829E76ECA5AEB6B51E780AEC8D67A832",
+  "programSha256": "8CA6794FFA8A22F49156F4E45DA25FF62368745A2097F39A090C04B05516F7EA",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "495508E0F251E1EA6286391B11794930FA9400C98D1BECE53210C993AE404875",
+  "programSha256Demo": "BC0798F1749405082EA700B44C97190234C8896AFA0DAFF1FDBF24307B77071E",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "F5cB3XR28FAjkRVoWsXkKiPKEy1vtsXGdCJUWmJQ2BwaZmRLga0lv7Eo0BftvAFszTp1p0Cez4iXjfSzzabJiA==",
-  "databaseSignature": "O7GV5yu6N2NreGdBPoPz\u002BeDY88GvvzoJdB7TD695URrgZPBs0ne1RMdbdRsFPnrOJpaiAX0Pns26g03KCeHoDA=="
+  "signature": "CFovq/CpC6QqC3X3hii1CtObWxS\u002BXE6ptcYzowGn/g4PYG\u002Bb/TxZ3He8z7uQcYte1n0K2/e/KiZltx/OmtQMtw==",
+  "databaseSignature": "OsT6R68wUlvscYWLsn9X3ZR6\u002BBlmMZpMPokteVGuZ29c1P\u002BccMKAnEpldGL2LOoayoQP/d4Ca9IFtP4H9m0Wcg=="
 }
