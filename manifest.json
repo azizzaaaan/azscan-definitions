@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.56.0",
-  "defsVersion": "2026.12.03.27",
-  "notes": "NETWATCH, a new Network page: every program that is talking to the network right now, with how many connections it has to the internet and to this PC or network, the addresses and ports it talks to, and the ports where it waits for other computers. A program connected to an address in a range run by criminals (BLACKWALL\u0027s Spamhaus and abuse.ch lists) is called out at once, whoever signed it; so is an unsigned program from your own folders that waits for connections from other computers, as remote-control malware does. Any program can be blocked from the network in one click (Windows Firewall rules for that program, in and out) and let back just as easily; Windows\u0027 own programs and AzScan are never blocked from here. The page refreshes itself every few seconds while it is open.",
+  "programVersion": "1.57.0",
+  "defsVersion": "2026.12.03.28",
+  "notes": "SPYGLASS: a new Privacy page shows which programs use your camera, microphone and location right now and lately, from Windows\u0027 own record. An unsigned program from your own folders that turns on the camera or microphone is flagged and can be ended in one click; while real-time protection is on, AzScan alerts within seconds when one does (and once, the first time, for any other desktop program). Includes Windows\u0027 own switches for letting desktop programs use each one.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "bf5dc035391c08736d13fb95dfeaf631bb1692332f950a5feecfeb7e83488e8a",
+  "defsSha256": "756fdfc26e4c616310773bbe9fc8e35bfb9c46182c4fbf31dede29e101662e95",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "B59CBF681C246C8BD95BEFF817FDACB1731799598F8CC417E83D64B2A9CB2ABE",
+  "programSha256": "4ECFBCF83A913CF95C351E58C4760BA289D3A5B0424A75793B3F1499816663FF",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "C37A96F83E95476932D323A6A8767D24D901209CD4164DD7BBA925929FE8E40F",
+  "programSha256Demo": "1B2ACD3BF1300F7CDECBD1963147EC10657CD0CEE9A4CF7B94CA39C1E9DFDA40",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "pMtQeamfXcGmydQtGa7CLe0hkuus7QVeX8OVIeBaINCFP\u002Bn9OJN9RHRQdf4AXXK\u002BV\u002Bleb4Y\u002BHrtHohnz2qqrTw==",
-  "databaseSignature": "46M0Pi/6cmvPwz5GUKHJJ2rRIo/oosCXmcDxuDywcj0FVhiTiJ/Ql1vKBJgFC4vANRzx5Yq9vt\u002B\u002BoqDhQ\u002BC4fw=="
+  "signature": "MMZ1ROT6YaOUbSlt29Dl9GwwpZEn24VFHWQE3P8ZCjyAZ21mo7/UZzJTH/YqtLZ78qiWl1Frf/QvAbK8dIE20g==",
+  "databaseSignature": "CMBejXBtJuQz9bGUz\u002B/OrIYaIf\u002Bp1EzaCA5DEG8CHvsfuJaV4Z9k4AkSZnwsFwhwAwFZDLx\u002BAdaq/TMPQdO8sQ=="
 }
