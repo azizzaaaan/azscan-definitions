@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.64.0",
-  "defsVersion": "2026.12.03.35",
-  "notes": "Security check: 8 new checks. Exploit protection switched off for every program (DEP, SEHOP, ASLR, heap checks, CFG; read the way Windows Security shows it) with a one-click, undoable reset to Windows\u0027 defaults; DEP off at boot; SEHOP off; the built-in Administrator account switched on; an SSH server starting with Windows; folders shared on the network; Remote Assistance invitations; LLMNR name lookups.",
+  "programVersion": "1.65.0",
+  "defsVersion": "2026.12.03.36",
+  "notes": "LOOKOUT: new Running page. Every running program, grouped by file, with its signer, what started it, when, its command line, and End / X-Ray / Show. It calls out processes named like Windows\u0027 own outside the Windows folder, names one letter off (svch0st, scvhost), command lines and parents WARDEN knows from malware, programs whose file vanished while running, and unsigned programs running from Temp or the Recycle Bin. High-risk ones also show on Home.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "e1a48c2705875cbd87845ac37cade40b362bdb247954ed62fbb549bd31f5aa64",
+  "defsSha256": "fa96467b88b66d252808fcd177cc9fddffb7f7af8728dae02ba558936d1d25ce",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "D66955CE35646677D3D8EA80E7B95FF5FDCA98AB7F381FF0B854887E2DA5CE0D",
+  "programSha256": "FF33508A8179B4499FE7C592D569AFFCFF5572CAC2B82967B9053392F5FAA712",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "4277A59215A2349A17A76EC161594AE4E0D58691E9A360001A6428CF43BD0AD1",
+  "programSha256Demo": "7DF38FEB1BA5AEFB88999E7B6FDD2EBA400C678BAD4CAFF01E596F60872465BF",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "4OztHVE5g7Nf3BpU\u002BsYoOwoS5OsyPSIFcJ0HUVY6lg1q2CPpO1nAudORKVX6WllruIRk0GVpK3E0TUr/hQJ5cg==",
-  "databaseSignature": "sjOqUVxS3BJbZd2UmA5JZhf1XRARBgXjXh4JsCJjOnQRvn6GkPMD0/0yCrYRA9hRAuY\u002B3qtejdJZiS63LAGJEA=="
+  "signature": "kZeN35mb68aprO2c7yJed2rNeGIzzJmaIVtZwXkQIQOgrLHy\u002BJDpVZCk6BVYHlN5VHFYZ1IJbwSy3nO8yuCcgQ==",
+  "databaseSignature": "La\u002B8VgXqYeWOhVoyiHGfBsF6QOYNWsgtHCzUMb9VfusIY7xN79OWQ8U82ClJaxlwOmMW0S/ArvW6uxEL5n9gRw=="
 }
