@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.43.0",
-  "defsVersion": "2026.12.03.14",
-  "notes": "Three false alarms fixed: Netcat now needs a shell handed to netcat (not the words \u0027ncat\u0027 and \u0027-lvp\u0027 in a big program); the JScript dropper rule ignores the old XMLHttpRequest fallback in web bundles; HTML smuggling needs the page to actually save the archive. Programs hidden in a page are still caught as before.",
+  "programVersion": "1.44.0",
+  "defsVersion": "2026.12.03.15",
+  "notes": "Security-testing tools installed with pip (routersploit, sqlmap, impacket and others) are now named as hacking tools at Medium instead of backdoors; other libraries keep their full verdict. The Startup-folder rule now needs the Startup folder (it fired on SQLite\u0027s build file).",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "944c9aab007e9aec660a8ecf5fbf7cc8bcfd2439f5f738bdbffdeaac4a5fb1fe",
+  "defsSha256": "185596c3983dcf61a14512be2a05fd78f2ac70e0a039a112569cae85579a4a9f",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "09B66019C55E8F248002790825E5F26CBC694A64D4C4EC17E0777AF96A1C8E4F",
+  "programSha256": "696F413228365FC9CA2386B2325A4794958D93A0643BA3B3D510E35EB21CDB04",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "FD2A4EAF57E10559EA4955456B95C68F2A2A8DA1DB984EE5CB8ED5610C4FBB4E",
+  "programSha256Demo": "A8FC7EE3EE2E55CD3229C527B2B53BD42286C6B6CDCC61990DF2F7DECBEE07B1",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "82pGq0pSbHf3couFjk70uFTSO8kufepIUU5v2gKvZWpNl1DKsOxu5nTXIFzqI4UzTw0kprYRSPlqAj8QdfD6Kg==",
-  "databaseSignature": "RxWbzq2K3jK9DKG5p6B9f7o/fHflJlquG2WH9Qf5O/6wvHSWkxgsIIs4JpKSzYnyQwbGGgm/u9\u002BBCkysYXANqg=="
+  "signature": "JqxAfl3cMIGx31RLDEZaQEZh78raeolsL9Coiz96a24OfYI1rHqcxquYkK/T4\u002B8slNe2m8gNjXS71pzR4f34QQ==",
+  "databaseSignature": "rHeYwwx/G0clu20ojG73EebswNQgl8c4AllRYNDOZtmhfV3iPWZOhF7gst1A9D5QrCR6D4hUX8UGFq9gY9ds8Q=="
 }
