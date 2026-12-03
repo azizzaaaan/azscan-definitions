@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.53.0",
-  "defsVersion": "2026.12.03.24",
-  "notes": "TRAPDOOR, the hijack check: AzScan now looks at what decides where your connection goes and whom your PC believes. Fake root certificates that wear a real company\u0027s name (and known spying ones such as Superfish), unknown roots trusted for every website, a proxy or proxy script you did not set, DNS servers that point at criminal ranges, hosts-file lines that block security sites or send PayPal, Discord, banks and others to another address, browser policies that force a search engine, home page or proxy or switch off safe browsing, and Windows\u0027 own protections switched off by policy (Defender, UAC, Task Manager, Registry Editor, SmartScreen). Each finding says what it means and can be removed in one click (asking for administrator rights when it needs them); what is removed is saved first so it can be put back. Findings you know can be kept. With real-time protection on, a new serious finding is told once.",
+  "programVersion": "1.54.0",
+  "defsVersion": "2026.12.03.25",
+  "notes": "UPDATE RADAR, a new Updates page: AzScan finds installed programs with security holes that already have a fix. Known, exploited holes come first (WinRAR CVE-2025-8088 and CVE-2023-38831, 7-Zip CVE-2025-0411, and others), then programs that open what strangers send (browsers, Java, .NET, archivers, media players, remote access, chat) with an update waiting, then versions that get no more security fixes (.NET before 10, old Python). It also checks Windows itself: whether this version still gets fixes, how long since the last update, whether Windows Update keeps failing, and whether a restart is waiting. One click updates a program (or all security ones) through winget, in a window you can watch. The rules come with the signed definitions, so new holes arrive without a new AzScan. With real-time protection on, a high-risk hole is told once a day.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "f5685d4bfc0e250946f26c841c2f614b9be53a6ad65bcabb8bf9a3b5cd089c54",
+  "defsSha256": "0cc3c1bdfa948dfe1fc20e0ea98c4228c5d9a63ec02b999f47b70775cd859171",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "F23CF99F0966992FA71E2FDCC57441F67EA57567D8DB366881BDE60A9CE89124",
+  "programSha256": "8B73777207E46EC9AA6FEAF09CAA11029152A75E29A42FBA4B5E86C81FB0489C",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "3D4AB40023E75AFEE7EE923791D27DD6FB13A0BEC7A60EC8BE584E9A68A4E3B1",
+  "programSha256Demo": "DFA1B8BD74556B8E0995B8054C5E6A62721537D548E40229330A46492EE50081",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "KOv6XaRJi827lp0ByZa6pTgKux3Q3R0el6NsbuTtbIzfGsEoeM2qY/nzCRfejzVBZCn/ueu6q20kNOVyLR4i4g==",
-  "databaseSignature": "wBRe8DDLyb/0Zfq4iBysxUgr4FbG60zze\u002BcVxvxcG1mxS/Uqkr2J8XVY1KOOGp9jG4F2LsBdb86tCo4hj8lUZA=="
+  "signature": "\u002BdG7Z3kn3aWhApKcDyxVr6RVqyc\u002B18dL3bkyu4WtQ\u002BeW22L47vMT8JSTDFzWLn1Xa8sFwF/69iuuAf3HrRw9tw==",
+  "databaseSignature": "ihpf8V\u002BpWXxIuU6LSmH00tOyWggL97/7rBhk7AFML5JpBYuNBXOT\u002BiAgwfQcBGhUldIUupoTwdpOryuF\u002B8FrlQ=="
 }
