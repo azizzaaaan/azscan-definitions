@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.83.0",
-  "defsVersion": "2026.12.04.54",
-  "notes": "NUTCRACKER: NSIS installers are opened (LZMA/zlib, solid or not, NSIS 2/3, ANSI/Unicode, 64-bit), their files scanned and install script read; shellcode-loader rule; byte-identical with 7-Zip on 28 installers. X-Ray publisher fixes.",
+  "programVersion": "1.84.0",
+  "defsVersion": "2026.12.04.55",
+  "notes": "PAGETURNER: compiled help files (.chm) are opened (LZX with resets), byte-identical with hh.exe on 30 real help files (18,128 files); new rule for help pages that start a program through the HTML Help ShortCut control; X-Ray shows CHM contents.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "fe4222cdd7bde588942f3b8d203c59526b1530adec1127f7fa8a48b2516e268e",
+  "defsSha256": "8917c196227335c5671e4fb47098b32f839f27f927352d6e1f23379f4f47e705",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "562F7448068D78AB80221E125EED45180450AE5F71BA06943FF92330B3FC13A2",
+  "programSha256": "AF0D4DA9541F7B96DCFB75F2F5E4AEA1376F64310A2A4B7A670D4F6E93060061",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "20E0668D3DCD05017BEED3114CC3DF7888B71E082F5A9CD84F58B35DD1A0D4CD",
+  "programSha256Demo": "7CBAB05754070C175C9EA8B0CE9AC3E036DA5D5EB22C3BE979CD1954EF9FC198",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "ygyhFeecLWw61JzLut5KgZ1V4ni0aEKXIHexKSVdkj2\u002BPFwmTQilfIXjkoVEZOSO1IhGio/gEsAf9q78FsBxag==",
-  "databaseSignature": "KciQDA9Sz6sj41ctLH0IEQz/YMfESynj6qDohcAhGip8xDueR4BAtQUOWGOLE7PY2E5o2hQLHJI4eTl76ogcYA=="
+  "signature": "m/L3xeQ0lq7xPIkRMFpb5gTJeaaJ4ma6BbC1Il1X\u002BBNCvcTsDCweWcK0rDO4AcJlHf4R/bJqL6bwk673\u002BB4mmA==",
+  "databaseSignature": "DQP7qwp5mB3/TsMno7MGPTeb2v3LiM\u002BZJK2BjIOdthwcbqjM3n3kB2rtlV5aQx4Pn9sAo/\u002B5zDXflE2\u002B\u002B/pBpQ=="
 }
