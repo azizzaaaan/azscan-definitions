@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.51.0",
-  "defsVersion": "2026.12.03.22",
-  "notes": "Finds two newer kinds of phishing attachment: management console files (.msc) that run script when opened (GrimResource), and SVG images that send you to a hidden address or ask for a password. Nmap\u0027s own scripts are now named as parts of a security tool (riskware) instead of malware.",
+  "programVersion": "1.52.0",
+  "defsVersion": "2026.12.03.23",
+  "notes": "Ransomware rollback (STRONGBOX): copies of your documents and photos are kept where other programs cannot reach them, and the files ransomware changed are put back once it is stopped. Network shield (BLACKWALL): 2,317 malware sites and 1,758 criminal address ranges blocked for every program, with the program that asked named. Electron app archives are now looked inside.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "8996803a5e98259b9a63222b51b6e7ebdc05d1e8cde765c8143fb05d4d49f54d",
+  "defsSha256": "4cb9d62e076ae49d4e0f837ac33fc187e33985c690829020efff5c3a5fceab47",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "7493F5C2B1DED031F09A8B78342FFEAD7E05C228E93D16D1464540935E576A02",
+  "programSha256": "45AA3CA2FFF59C7C56062E9014181EA6A5B39F1171838A0DE84641ACCDB62528",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "A58C1F40CCFB5B3F3E4AC92E1E2DD2FCF9368A3F8784FAB5E0898211AB0DC49E",
+  "programSha256Demo": "A2149F7D5BDB7ECF0A7478747633AC57B5AF54E567EA5F03E12DB41EBE22EBDA",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "YBAlCE/gJPg7yx4iTSkz6umqE9uPQ5eSkwpbec9aIJoAYFPOD5bhw8LzU0EHEMxPcuGvJ0ZpziRFmPTmmynCiQ==",
-  "databaseSignature": "qnYPdgIjt53rfvYqxnuKB0Ls0BzasCoivn8jq0HmiLBLUvxJbtPNQA613X1hO40X6FG51OwpyFPE3hZb7GRQxQ=="
+  "signature": "elKh9m/fnOXV2YEyjE8YLpm42286v4qkls6Tr\u002BrOaV6ET2ZlqUpVFDVrw4GP7C0fAtLCqRt2xW7cNbyWS3cvEg==",
+  "databaseSignature": "24PXRyE8ADPtsigtjPDh1/SJJyvhjFeZ1qes3w8M2siTchKTvD3xSDzprFH4QcBSCNgaKJErCSrmlry1PXEVxQ=="
 }
