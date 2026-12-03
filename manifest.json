@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.69.0",
-  "defsVersion": "2026.12.03.40",
-  "notes": "CLIPGUARD: catches clipboard-stealing malware (clippers). When a crypto address you copied (Bitcoin, Ethereum/0x, Tron, Litecoin, Dogecoin, Monero, XRP, Solana) is replaced by another of the same coin a moment later, with no key pressed in between or by a program in the background, AzScan puts your address back, warns at once naming the program, marks it on the Running page and in the Home issues. Runs with real-time protection. Also: the firewall rule audit from 1.68 is renamed IRONGATE (PORTCULLIS is the drive scanner).",
+  "programVersion": "1.70.0",
+  "defsVersion": "2026.12.03.41",
+  "notes": "BAITBREAKER: a phishing and scam link checker on the X-Ray page. Paste a link and AzScan reads it without opening it: fake look-alike sites (steamcommunlty, dlscord, rnicrosoft, letters from other alphabets), a known site\u0027s name used as decoration in front of someone else\u0027s domain, the user@host trick, bare addresses, link shorteners, .zip/.mov domains, direct program downloads, scam-bait names, and sites on AzScan\u0027s malicious list. With real-time protection on, copying a link that is a trap warns you at once.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "2bc0567bb9e4a80aecf1db9c2b0ca01a605d98a219994d081ce91c5248bb07c7",
+  "defsSha256": "8d0ba35e28cff5f87bd5e5b0256d3f825ca97c4e588cc6f0e133e5e80b83d9c5",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "58D4D906DDB00ED15D95672E191EAF973DCA5E6814C4FFC052EF179583F473C3",
+  "programSha256": "0F7BEE12307EDB8052D2A49DD6978F4461F52F61B560FA365E51CCC25B17933E",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "EAE768F7E6E5C6166B74468BFBB0C633EC7BB2A0AFD52E6FB88C3E60F37101BF",
+  "programSha256Demo": "2BCE0C97A5741112CFBE8F329A3B58B588CF631CCA9683C507BA4F367AED84C9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "rcugY0FdhAIfcW8hfpQS891nnECDP5lavkQW/En6ikYDtlgroQrqx1IzniUWPgFEWbhuww8YFStpzgWj5ResnA==",
-  "databaseSignature": "U3\u002BsNMQhYPhuHlOMY0sUw/PpBgwXf57y8P7yuJrXV/18wtoSgOdcIK7EZS0h7E7sARO4vP/LlVJz830wthPUWw=="
+  "signature": "/rqYTYMfI\u002B67mxOzcwI24Ku7CnVHTaBj2I6FCP3ClcG0m4iH2zmL8jt1W5OxLps7sbEllF5SeuOfMPhwN2uXrQ==",
+  "databaseSignature": "4tLtKKIDE9Al3R7JXy7H1fXz5sfxoKW8gZ8fkguiiIjtV9JekikAMgmJDU1wrr\u002Bvt4NDCJEPrGn6fAPyNPcsXA=="
 }
