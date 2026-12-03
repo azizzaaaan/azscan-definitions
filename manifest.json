@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.32.0",
-  "defsVersion": "2026.12.03.3",
-  "notes": "The guard service now keeps itself up to date: every six hours it checks AzScan\u0027s signed release, downloads the new version, and installs it only if the signature, the SHA-256 and AzScan\u0027s seal all check out. Before, the guard only updated when you pressed the button, so it could stay old for good.",
+  "programVersion": "1.33.0",
+  "defsVersion": "2026.12.03.4",
+  "notes": "The background guard now watches everyone\u0027s Documents, Desktop, Pictures, Videos, Music, Downloads and OneDrive for ransomware even when the app is closed, and uses Windows\u0027 kernel events to know exactly which program opened the files. Tested on 40 decoy documents: stopped after 6.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "528d1c16a4a1cea954a24a21352254dbdfda9d527ddc9210a2560a7c112345de",
+  "defsSha256": "00ac9534f427f8e8a9264950357653334d971e6e1f8361125ca864d5b10d93fd",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "DA6C3414CA4D3C6FD84880C4E51F7E1750AE0943BC75C7C794ACB0664DB4D428",
+  "programSha256": "324E224B694529769D2EC7B379EEEFE9350276C46F6FDC9BB385851DBE85A182",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "EA73465CA25C0500E034AAA4E24E42C88C4507178C71D6E738657C20E3067E8E",
+  "programSha256Demo": "C72E30C1AA9A0D1885C202CB12198D403830A2C70A26DF616A960C87A63FED64",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "EZFKkqULeGphKpga\u002BRr4MWnuKyi4BW3dnle1hexoJoX7VCG59oqBCXYFJxyXG9f9vhTXU3i3bhzx2mIThf27Xg==",
-  "databaseSignature": "kwOqvMFIeYgkJFqjdda64\u002BbB4QP3PmTwAFD7vpYoEMpPfo/pGg\u002BEuEWFOznG086QlMBnCBgYpVI2MUY2nU/1fg=="
+  "signature": "\u002BDFXXgfkLhGXA4TTHwp\u002BUbfbllpwZb8MT3r8h69lF/Ms5OXf8\u002B8Aumaxt0JhmjtCLR3gPNJhkLbRmeBIP/bIzA==",
+  "databaseSignature": "beheFylCl5aXZhA85kXnnZO9L1xRAZrbBlTrMqt1NAOW/fi22NkiqY0W0d5zmvYzaHCuLeFuP1D9k/BbJPxAPw=="
 }
