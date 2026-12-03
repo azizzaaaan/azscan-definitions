@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.61.0",
-  "defsVersion": "2026.12.03.32",
-  "notes": "Home now shows everything that needs your attention in one list, from every check AzScan runs: the Security check, drivers, the hijack check, Privacy (camera and microphone), the network, and known holes from the last Updates check. Each item says where it comes from and opens the page where it is fixed.",
+  "programVersion": "1.62.0",
+  "defsVersion": "2026.12.03.33",
+  "notes": "SWEEPER: new Programs page finds installed adware browsers, scareware optimizers, fake antivirus, toolbars and activation cracks (rules ship as signed definitions), removes them with their own uninstaller, then checks the folder and startup entries they left behind. Checked again every 15 minutes with real-time on; unwanted programs also show on Home.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "fb4570e609d4de652f6961aa5d5d958c8a03a14ec693bd561973835ad5c92e35",
+  "defsSha256": "e093740fc97d0a26ef1bbfe5bc9b2a9b3339a7782d0b69b8873559dad31a1376",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "EC71E1C1CE3B15A4AF7AD48BB7BDD1DE1367D452799F4B954F73EF3E5826595C",
+  "programSha256": "DD247181549E8B3AD53ECF90DF1A0D1E39187EB70C3AC77305AF960015E1C4EF",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "C9BA6B7F0C77DC766B2DA502CBFBF49730E46C3F3533E43E25246357C2BCEA94",
+  "programSha256Demo": "C55D0273C3AC011CB838E11DC07DE6E061B6B86EC929BE36BCDF1FC671467A76",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "Uw28nTHvY6ynGnRSFe/K31KQah6txkf20/EgPzCDSzCR2fI5BolceJuNYhBBWBPX5Al7Aq76xxvB/2uDgAxZTg==",
-  "databaseSignature": "Lm8zKUa6KkUhLIWlNSRx5zy5HT58KGk5vOXqFFStEDuhNhwL7LJhD5d/B825yhUs36Ng\u002BmluoQGf7MiFmQoYPw=="
+  "signature": "tFd\u002BeB/eyEQeKDVm\u002Bf3kTLQ5j7Cdw51Pc9lE1JSJb5\u002BKQWvYQSR2HqOQyiIVvIU4os7rJbLO1CA4xcRs9p5BRA==",
+  "databaseSignature": "Rcit7j6tzdMT7ohalYffMiQ8Wt5mjdAIajxVLb0n9IDtK7DsYH8v2R2VSJwFhwj1QhUfJwOj19oNFjh1rHSAhg=="
 }
