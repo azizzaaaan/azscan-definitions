@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.74.0",
-  "defsVersion": "2026.12.03.45",
-  "notes": "LOCKSMITH: Sign-in secrets on the Security check page. It reads Windows\u0027 table of open handles for programs that hold LSASS (where Windows keeps the secrets that sign you in) with the right to read or change its memory - how Mimikatz-style credential stealers work - and finds copies of LSASS\u0027s memory on disk under any name by reading the dump\u0027s own module list. Copies can be quarantined. With real-time on it checks the handle table every minute (about a tenth of a second) and the folders every half hour, and tells you at once.",
+  "programVersion": "1.75.0",
+  "defsVersion": "2026.12.03.46",
+  "notes": "TETHER: shows programs that hold another program open with the power to write into its memory and start code inside it (how code is injected). A program\u0027s own helpers, a parent and the children it started, Windows\u0027 own, Microsoft and security software are left out; what remains is one program reaching into an unrelated one, ranked by signature, folder and target (browsers, Explorer, password managers count more). End the holder or X-Ray it from the Running page; alerts when a new one appears.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "369e2f8ad2922b3b730f9d8fb9123a4d5dafcdd0499ecbe441bc65bc9c65558c",
+  "defsSha256": "5a635e66266d5b2b74512b1cd2de4a52bb960cefee17947ffa60cf69ca14381d",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "A69B8E3945462D315E339A65B3AE58E1E30ACBF50FFCE4BADFDE56F59AE1A87A",
+  "programSha256": "C3E90F4186A20281F10AE326DE725CAB1585236184A95CC51D3CB4F0603A8C55",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "3617CCBD9683E1D8067541C184D6070F679DFDE473C48DE9B9FD1DC2FEB33305",
+  "programSha256Demo": "AEECF6FA9ABCA10BECE03E259BA82CC29E032D2C6C13B5E4B30C6E2813E822B7",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "VMgvyaKKQMasiwy/xyGJk0eMDMVVnaVyNBiBzJFA9zs\u002BajvnJcjAyuuPwfcdxcItONZht84IAFDb3wWA0CZQ1w==",
-  "databaseSignature": "6fU2YhqDjHzb2RhSJ/19K4dXNq3e0bKmly7s52MHfcYmhHaEiU2nsuF2pG0\u002BYkLwTSp\u002BLzVkUU2LWRgvS56lhA=="
+  "signature": "GKwwxeKyPJYZ/LoBvNpkItNvbOtKo2z6I3o/f0XxOQ8G10Znp6ICHyIaOriBrySrwMshZ5UFjRh/oOMIXky6Ig==",
+  "databaseSignature": "VlN0gfPRGmDeTYKQCUnSq8fSqJ5HGkVwHtY1cBo/H1f7CfPplmsVFJNXWkf79gPyuXuvKOp7/tRl5jgmtHdOZg=="
 }
