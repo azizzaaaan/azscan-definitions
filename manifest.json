@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.39.0",
-  "defsVersion": "2026.12.03.10",
-  "notes": "The stealer check now also covers Discord sign-in tokens, Telegram sessions, desktop crypto wallets (Exodus, Electrum, Atomic, Ethereum keystores) and the storage of wallet browser extensions, each with advice that fits (sign out everywhere, or move the funds).",
+  "programVersion": "1.40.0",
+  "defsVersion": "2026.12.03.11",
+  "notes": "Fixes the app window, which stayed on Starting... since 1.32 (a mistake in the page\u0027s script stopped it). The Protection page now says what the guard does for everyone on the PC, with its counts.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "9df4e4ec1b262d5c693785ab2881d536919801e3f34364e020038b706af1a810",
+  "defsSha256": "972d1fed2785218cf0af1eeec67b2cc856f0cfafbefa44e1321c3120e499b7ce",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "14D53EA9B0D47FEFA873555A67A421E3F61F0BC270B2C0EFEA8B0A7C80C2ADC8",
+  "programSha256": "5325A1FD3E43BEE33BA3F2FFCF64344B7FA50756D4AA5C0518D985065F9EE2BE",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "2B66699FAFCEEA99A651E96970A097056105AD59628CA01242DDB22E2BBC0D71",
+  "programSha256Demo": "3BC709AD3284C4AF332110B04A5A442902FA09B657AFFF83F1CACA1D41D3A2A9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "NwuWTVbV2YHdmA1d2upp7gTQVYe6emvW\u002BqtkNN4dMhg8PXV3iVAkopHMzlKzfsPM4yUrn9KZznL0MC\u002BKTol2OA==",
-  "databaseSignature": "Fy3vMwRmtJ7ymNsBkV3DcEcCKX0mZWhSYo4/Vt1Id\u002BOJrgbiod05jKvv7yGxWhWjdfCe7uvn7/UUsihK4Tlq2g=="
+  "signature": "6zw8hlhQEFi4eVlJ\u002B1yp5zW2a2j8Tsxf3vE/HycMcbh1sIKJIKobPoWnsGq/rmbLJlLsd12RpUmsy4SHS\u002BylMw==",
+  "databaseSignature": "7PBt8Vk8fkCxgB4QxO\u002Bin8GTVbRM1/c0NeBdHrBef9\u002BoByfPEeaAiqxRV7oHsSfeVhlZj4frn2QpUmfYE7wLTQ=="
 }
