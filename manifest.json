@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.54.0",
-  "defsVersion": "2026.12.03.25",
-  "notes": "UPDATE RADAR, a new Updates page: AzScan finds installed programs with security holes that already have a fix. Known, exploited holes come first (WinRAR CVE-2025-8088 and CVE-2023-38831, 7-Zip CVE-2025-0411, and others), then programs that open what strangers send (browsers, Java, .NET, archivers, media players, remote access, chat) with an update waiting, then versions that get no more security fixes (.NET before 10, old Python). It also checks Windows itself: whether this version still gets fixes, how long since the last update, whether Windows Update keeps failing, and whether a restart is waiting. One click updates a program (or all security ones) through winget, in a window you can watch. The rules come with the signed definitions, so new holes arrive without a new AzScan. With real-time protection on, a high-risk hole is told once a day.",
+  "programVersion": "1.55.0",
+  "defsVersion": "2026.12.03.26",
+  "notes": "The hijack check now covers browsers: every extension in Chrome, Edge, Brave, Vivaldi, Opera and Firefox (all profiles) is judged by how it got there and what it may do. Extensions loaded by a command line (how ChromeLoader runs), forced by a policy from outside any store, or installed by another program from outside a store are called out; so are unsigned Firefox add-ons and extensions loaded from a folder with access to every site plus cookies or traffic. Registry entries that make a browser install an extension, and forced-install policies, can be removed in one click. Browser shortcuts changed to load an extension or open a site on every start are found and cleaned in one click, keeping everything else in the shortcut and a copy of the old one.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "0cc3c1bdfa948dfe1fc20e0ea98c4228c5d9a63ec02b999f47b70775cd859171",
+  "defsSha256": "b6330fd0c9324d93f027c9c0b9f80a619ea614ed61edc74ef79f53b921bd837a",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "8B73777207E46EC9AA6FEAF09CAA11029152A75E29A42FBA4B5E86C81FB0489C",
+  "programSha256": "5B44C9EC9FEB1D1C45E02FBAC0245A4BA646ABBB69D294868F76AFF16A979B55",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "DFA1B8BD74556B8E0995B8054C5E6A62721537D548E40229330A46492EE50081",
+  "programSha256Demo": "F8C29AF376AF69ECF7B22ECB8F1C343A20F36765976CA3DA6307BEEBCB84A825",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "\u002BdG7Z3kn3aWhApKcDyxVr6RVqyc\u002B18dL3bkyu4WtQ\u002BeW22L47vMT8JSTDFzWLn1Xa8sFwF/69iuuAf3HrRw9tw==",
-  "databaseSignature": "ihpf8V\u002BpWXxIuU6LSmH00tOyWggL97/7rBhk7AFML5JpBYuNBXOT\u002BiAgwfQcBGhUldIUupoTwdpOryuF\u002B8FrlQ=="
+  "signature": "4Rl60lliM15M4q4odFFoKCa6WKxe56pktyP9LK1XwWrcrhFcw\u002BDN9t94JdTyCBfH\u002B8uBLA9WesK/wbs0gBWK/g==",
+  "databaseSignature": "8Rcq\u002BvsNb\u002BCI5SwmmHmf2FJZde6\u002BT3YO4EmCHO3Vao35oEjjTJH9VnZdVw8VwGnBA3XGbHYf92YpXw1k1gsPTg=="
 }
