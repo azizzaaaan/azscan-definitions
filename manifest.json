@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.77.0",
-  "defsVersion": "2026.12.03.48",
-  "notes": "WRAITH: finds code running with no program file behind it. It asks Windows where every thread started and which program files each process has loaded (never reading any program\u0027s memory), and reports threads that start in memory a process made itself (injected code, programs loaded straight from memory), processes whose own program file is not in them (hollowing), program files deleted while they run, and Windows\u0027 own processes running unsigned code from a folder anyone can write to. Programs that make code as they run (.NET, Java, browsers) are allowed to; anti-tamper games are a note. On the Running page with End and X-Ray; checks every five minutes and tells you of a serious one.",
+  "programVersion": "1.78.0",
+  "defsVersion": "2026.12.03.49",
+  "notes": "COUNTERFEIT: programs and loaded program files that name Microsoft, Google, NVIDIA or 29 other big makers are checked against who really signed them (not signed, signed by someone else, broken signature). TETHER and LOCKSMITH now trust the real signer, not the company a file names.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "e42b38678eb3461f455c8eb830c87757f20b231af35dd6bd97f5126e8fd147cb",
+  "defsSha256": "8f8ac9725d064c4a5e7d091f3930d94f06d0e28ff9b59c36662bc810ad9efc8d",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "3F797381D0928A7A276DA90BA45375B8BF7EC1B3A11DF8C9D6C2CBF2FE70B090",
+  "programSha256": "8F179662EFDD57F7FB2BA7EB152E7DD804E72A3FDEF4084EAF16F73028E9C59F",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "44DA618FD50A4C0D73C5287B8968819D41FBB18A7CCA20D4706E14A6EB1F70BD",
+  "programSha256Demo": "A8220336E21624352CD4B84EDAE3C0FF37D7C932689F043FBF081AAB9C4CA6BE",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "6sdwsYkoto/lpgj3uRG\u002BWFDckuZj0\u002B4i9UUW4DVDCSV2pFVh5oUq\u002B2XH1r3TOw3u\u002BwUTzM0VtMPHsCMan14rTQ==",
-  "databaseSignature": "ka2N18ztC/c7iGKN\u002BHTewAIOykQ43M6gPA4RfNLM/XU\u002BAAOTa0s0sgRWj/6w3YhgpB6e7fOyh0yNAKgAIW7M8A=="
+  "signature": "RiiXghsk0icoh\u002B\u002BS9BrHWSC8ot9nHc939escrL0N572lEnq4m4d0sBiE5P23bywF8JY6W9KGB5m\u002BwJYHFp9wlA==",
+  "databaseSignature": "42Ovhc3/nmM51ZzHcIjAAwoVbjfAmNV3m2V3/BmAkgaYLdThEIpgbZbp\u002BzbFm2l5lWJe\u002BHbQbUqe3ieQJ5CS4A=="
 }
