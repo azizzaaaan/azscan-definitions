@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.31.0",
-  "defsVersion": "2026.12.03.2",
-  "notes": "Catches attacks that only live in memory: scripts that switch off Windows\u0027 script scanning (AMSI/ETW), run raw machine code, load hidden programs, record keys, unlock saved browser passwords or wipe the logs. Finds programs hidden in folders disguised as the Recycle Bin or Control Panel, and super-hidden unsigned programs. Fewer false alarms: syntax highlighters, hotkey libraries, Windows-API wrapper libraries, web code with two dots in its name, and trusted install commands (Hugging Face) are no longer flagged. Web addresses show correctly in start-up checks. The guard writes an hourly line on what it froze and for how long.",
+  "programVersion": "1.32.0",
+  "defsVersion": "2026.12.03.3",
+  "notes": "The guard service now keeps itself up to date: every six hours it checks AzScan\u0027s signed release, downloads the new version, and installs it only if the signature, the SHA-256 and AzScan\u0027s seal all check out. Before, the guard only updated when you pressed the button, so it could stay old for good.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "e2d3a166c2be4c8ffc1d2f1ac87caff76e01c902ba607d3e7348df58e910c8fb",
+  "defsSha256": "528d1c16a4a1cea954a24a21352254dbdfda9d527ddc9210a2560a7c112345de",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "5E9183C690A8AC383D00F3C02DB60415B69DD6C97E9877935C3C790F0F0857D6",
+  "programSha256": "DA6C3414CA4D3C6FD84880C4E51F7E1750AE0943BC75C7C794ACB0664DB4D428",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "61A16433FB3DAC66FC6BECC19DACDCB93F2D3A636E62DF9719FACCD1E4EB1C15",
+  "programSha256Demo": "EA73465CA25C0500E034AAA4E24E42C88C4507178C71D6E738657C20E3067E8E",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "zoEH3w5WQ9g3IF1ko7Ft/JLL9HLyfKcMrkDp9ZICVq2KSJkhEAMEabwpNOynmeqF\u002BXlUa0RG\u002BMVzLICafX\u002Bo2Q==",
-  "databaseSignature": "lC\u002BxZ/5bonK0M6opTOMbzlLEjvWjuyQBqS66T\u002BQtSVaxrH5XAkraKmlgXCo3FYJ9I1WOt77Y44qlYNDdSJv\u002BJw=="
+  "signature": "EZFKkqULeGphKpga\u002BRr4MWnuKyi4BW3dnle1hexoJoX7VCG59oqBCXYFJxyXG9f9vhTXU3i3bhzx2mIThf27Xg==",
+  "databaseSignature": "kwOqvMFIeYgkJFqjdda64\u002BbB4QP3PmTwAFD7vpYoEMpPfo/pGg\u002BEuEWFOznG086QlMBnCBgYpVI2MUY2nU/1fg=="
 }
