@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.47.0",
-  "defsVersion": "2026.12.03.18",
-  "notes": "Faster scans of big solid archives: a 3.7 GB VM image in 7z went from 30 s to under 1 s. Inside an archive the time limit is now checked before each entry, and a solid archive stops after 512 MB of entries it would have to unpack to go on.",
+  "programVersion": "1.48.0",
+  "defsVersion": "2026.12.03.19",
+  "notes": "Startup: mark an entry that is worth a look as one you know. It moves to Worth knowing and the startup watch stops alerting on it; if its command changes, or it is ever judged malicious, it is shown again. Forget undoes it.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "f37a3e2d05e60151284f312a887f49c704d7b419ac95bacb7cbb977885855c04",
+  "defsSha256": "58071b62c60f48133d872b41e7347658784d7ef1d46789fb65e9f1ccd387214f",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "8CA6794FFA8A22F49156F4E45DA25FF62368745A2097F39A090C04B05516F7EA",
+  "programSha256": "E4E77FB5B0ECFAA5C487E5E4FFCCE3C97EC5A07210249281E29ADA0122BC4EBB",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "BC0798F1749405082EA700B44C97190234C8896AFA0DAFF1FDBF24307B77071E",
+  "programSha256Demo": "513CA70FDB2373D109664132E1A47F735C538C842563ADDAC6300BECA55CFF23",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "CFovq/CpC6QqC3X3hii1CtObWxS\u002BXE6ptcYzowGn/g4PYG\u002Bb/TxZ3He8z7uQcYte1n0K2/e/KiZltx/OmtQMtw==",
-  "databaseSignature": "OsT6R68wUlvscYWLsn9X3ZR6\u002BBlmMZpMPokteVGuZ29c1P\u002BccMKAnEpldGL2LOoayoQP/d4Ca9IFtP4H9m0Wcg=="
+  "signature": "dNbJ/jyKcRI8ogKOUPs\u002B1\u002BjlVKhYYjxC5\u002BYtKAw2y1mquLLi5TRl9BJZIzc4nhd/RpKbanOeRUKo8Ge\u002Bc9xFHA==",
+  "databaseSignature": "X0xuEW5PTqK4IZcR3GDfDfN7o8tnDMJ3dBcQEsl2odnHAQv\u002B5UEepWw\u002BDW7/W4aSpbeAQ3FORHF\u002B5WPIvgFJeQ=="
 }
