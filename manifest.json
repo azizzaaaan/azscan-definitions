@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.92.0",
-  "defsVersion": "2026.12.05.63",
-  "notes": "PARCEL reads MSIX/AppX packages and App Installer files (hidden launch scripts, brand impersonation). SLEIGHT finds archives that show different files to different programs (glued ZIPs, name mismatches, the WinRAR CVE-2023-38831 layout, path traversal). STOMP finds VBA stomping (macros hidden in compiled code). MOORING finds rogue Remote Desktop files and ClickOnce apps or Office add-ins installed from the web.",
+  "programVersion": "1.93.0",
+  "defsVersion": "2026.12.05.64",
+  "notes": "VIPER: Python code that runs by itself. A .pth file in site-packages whose import lines run at every Python start, sitecustomize.py/usercustomize.py, and setup.py run by pip, are judged by what the code does: hidden code decoded and run, downloads that are run, browser secrets or webhooks, a foothold in Windows start-up. X-Ray shows a .pth file as the lines Python runs from it. Measured: 132 real Python start-up and setup files on this PC, none flagged.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "6accd7392fb2e06c9a340041f81d57db5e02841476e4c4f653b0898e48b2212c",
+  "defsSha256": "45ce70ae6295a2d9f9889e988245b0781c8765da23d124f95d4634be393eb14a",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "DF85BE8E4FE2A3C006F4B9C94381120FB287AB8B3EB31A92A071DBC1F50A3EC2",
+  "programSha256": "94C446355DED19C0CF67C94819D30A5C7424AD5D859497E242EEC24640316F7B",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "EDCACB16E011D0BE27BC0AA71A02916F61AC4D56474E4F09CF1C6CB7D7EB851F",
+  "programSha256Demo": "6D165AB7E388A6090645F140611F57A9AD95B83C95E528AA7DC7F2EB4DF6E748",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "NEbsG4GQ1wQ1GPnj0/gRV9znZKNIB6RIm\u002BmAPiB/Q3FIO7ftPsHlS5y4VCyVmeVKVDXjODbJrHwh/q9e4jnuvw==",
-  "databaseSignature": "7dJAmdrcFnZsdd4056eXS\u002Bcz6NbWNqZlMLgKqeKcsVimAFaFa9/2xZS6J7XpaEj2ZJJb2BBofzDdL33t6HGh/g=="
+  "signature": "gUgX/\u002BGweICODmkuTnrWh\u002BB41ecgSO5d0237Zv6LQzDBErb2XfkF\u002BUPX2j7/1Z6w/eeTh7Yxxkbxo4rfa5HKcw==",
+  "databaseSignature": "0alvDrUg4B\u002BzjejzQdVSYhXwLswROfxPepQjqQBP0pwS8s9K2lKDMP0lw06P7q3MKJIekx9DhVLEdwDffkv9Cw=="
 }
