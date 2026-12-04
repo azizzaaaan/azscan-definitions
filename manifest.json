@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.86.0",
-  "defsVersion": "2026.12.04.57",
-  "notes": "TWOFACE: AzScan now reads the UDF file system on disc images: UDF-only ISOs, which were never opened before, and the UDF side of dual-format discs, which is the side Windows shows. It catches discs whose UDF and ISO 9660 views carry different programs, a trick for getting past scanners. An install disc\u0027s autorun.inf is now a note, unless it starts a hidden file.",
+  "programVersion": "1.87.0",
+  "defsVersion": "2026.12.04.58",
+  "notes": "JAVELIN: Java programs and game mods. The compiled classes in a jar are now read (checked against the JDK\u0027s javap) and judged: code loaded from the internet (Fractureiser\u0027s shape), stealers with webhooks, encrypted code unpacked into memory, downloaders and hidden PowerShell. 0 false alarms over the 2,956 jars on the test PC.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "61faa5b7797f9690ce09b5703b559fc3bed345c8d2a4f347935f52209600b374",
+  "defsSha256": "41ac4e4b81f11682b8be6ef0886e87be3709c2accd8ee26707b1064f23db65cc",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "12AF8C59F2D8B9BA1499A46214246DE0853BD3F43AA25D7EABDCF32EC64119F5",
+  "programSha256": "4A87421A766BED98871A25C6B0480605E0A5A834B4859E2E8C6F7AC4DF508D01",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "F6DB7F522374E03D9CF5A7A19A7BE4A81A5EB67DE7174AB999D41EA526889C7F",
+  "programSha256Demo": "8688987E2EA29126C28C73964A79237D0644F17B022892B24BA386FDE508EBB9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "FFDK2nFBGh092S4/bsFWhWw35TihAQ0NUwsBAL44QLHSPWN0BO/MFAzs\u002BTw7Tqqgp1WE0IdnZto15RcNV2nZZA==",
-  "databaseSignature": "eT\u002ByAi6d7lRmJFbfgxvlkeALiZDg0lIXNdeM6MHBaUCNf4CEdlmXebp4a3V9/Hb7UNu1Qa6rsZtDxdhgrf9Azw=="
+  "signature": "2dAbDEy3JpYzgr01Ar3uoLQ5n312eYQufXc7cOanvH2yI4N2WEMP2E76M8KM21p7CFr1bFtbnkoVnyANTaKj8A==",
+  "databaseSignature": "Y3\u002BORP6PiAtvU2yCmgaqxeQLC8BOfEljqExoxYnLYvZTdwcyuBAOauq0gv6rHVXAED08M8EJvHIkJ2fHbQhNtA=="
 }
