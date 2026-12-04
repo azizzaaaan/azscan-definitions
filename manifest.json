@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.91.0",
-  "defsVersion": "2026.12.05.62",
-  "notes": "LEDGER: Excel 4 macros in old workbooks are read in full. Macro formulas are turned back into text (CHAR codes and joined pieces worked out), workbooks scrambled with Excel\u0027s built-in password are opened, and SYLK (.slk) macro files and Excel web queries (.iqy) are checked. X-Ray shows the macros.",
+  "programVersion": "1.92.0",
+  "defsVersion": "2026.12.05.63",
+  "notes": "PARCEL reads MSIX/AppX packages and App Installer files (hidden launch scripts, brand impersonation). SLEIGHT finds archives that show different files to different programs (glued ZIPs, name mismatches, the WinRAR CVE-2023-38831 layout, path traversal). STOMP finds VBA stomping (macros hidden in compiled code). MOORING finds rogue Remote Desktop files and ClickOnce apps or Office add-ins installed from the web.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "1960bb19e7c595c66bcc33ee5b8e03818e9c82f4458a3f484d30d481728a6628",
+  "defsSha256": "6accd7392fb2e06c9a340041f81d57db5e02841476e4c4f653b0898e48b2212c",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "1E0684A9C5B57EABA852E8A8B59353AC43DB9CE51D9CB54D79ACC52AE6320927",
+  "programSha256": "DF85BE8E4FE2A3C006F4B9C94381120FB287AB8B3EB31A92A071DBC1F50A3EC2",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "2447FCB9D7AD5C7A1F7AE74B73946B111100E211590011F8660BD95F1F3B2B7C",
+  "programSha256Demo": "EDCACB16E011D0BE27BC0AA71A02916F61AC4D56474E4F09CF1C6CB7D7EB851F",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "vjvIqTlwqXkumEopLpbvqQcikfW1cSGINUG4zl53aKGz0tNql0nrE86PHv0wKS6GAcjz/n\u002B9wGm/TgyVd4jLgQ==",
-  "databaseSignature": "5D3Qfh8MEpISWt0hci2ovh1qVNGX0qWi3hN1X0QRLNUNjBeTUxWyLhTTn2JolLORmfoYsPhz25LxOMgxEj/bcg=="
+  "signature": "NEbsG4GQ1wQ1GPnj0/gRV9znZKNIB6RIm\u002BmAPiB/Q3FIO7ftPsHlS5y4VCyVmeVKVDXjODbJrHwh/q9e4jnuvw==",
+  "databaseSignature": "7dJAmdrcFnZsdd4056eXS\u002Bcz6NbWNqZlMLgKqeKcsVimAFaFa9/2xZS6J7XpaEj2ZJJb2BBofzDdL33t6HGh/g=="
 }
