@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.89.0",
-  "defsVersion": "2026.12.04.60",
-  "notes": "AUTOPSY: reads the script inside compiled AutoIt programs and .a3x scripts (the decryption, compression and tokens checked on a real program, 5,499 lines read back exactly in 30 ms). Strings an obfuscator hid (hex, hex lists split into arrays, pieces joined in variables, Chr chains, reversed text) are read back and put into the calls that use them, so DllCall(\u0022kernel32.dll\u0022, ..., \u0022VirtualAlloc\u0022) is seen however it was written; programs hidden as hex are scanned too. New rules for AutoIt scripts that run code from memory or inside another program; hiding the strings of such a script makes it malicious. X-Ray shows the script: lines, where it was compiled, Windows functions it calls, hidden strings, installed files. A real obfuscated AutoIt program: 906 hidden strings read back, still clean. 1,247 tests.",
+  "programVersion": "1.90.0",
+  "defsVersion": "2026.12.04.61",
+  "notes": "INNKEEPER: reads Inno Setup installers (5.5 to 6.6) without running them: the setup script\u0027s texts, the Windows functions its [Code] calls, and every file it carries, checked against the installer\u0027s own hashes. New LZMA2 decoding. X-Ray shows the files an installer would put on the PC.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "18e6b0720d451ffb1314e82ff4f00bfc6d41d0e403ff17d67db27b59789e53df",
+  "defsSha256": "744e886dcb18bbfcea260ced3c717046c6a769b57a5d81926e7735dca7591092",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "E7F90DD7A92ECAFBB2E18B554A6D9BC4A2837971E85B1349C56D6FB212F949F0",
+  "programSha256": "9F0519B642C0188E7E7B3775C6083B406310D84BDACCC5BB61747E8E9B2BDB86",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "A1A50FA6F9F45EC91D5B7D2BC6B01D2627DB6D5B9864D6A4F14C5FF6D0FDAE6F",
+  "programSha256Demo": "A2BAB77C4E04E759A71B0757BAEE68DAA374D8E4A81523029D09FD49BAE105EB",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "UTM/EgCaEcHvneKoIE5zL9dDbHH4Gt0gLgEhFOtcFDym6Zu\u002BrydxAi52Vrglop45VuRXN9pcLZonDuQRTzUtvQ==",
-  "databaseSignature": "u\u002Bnhh2GNiw/w/Mm2BIJa1BNujZdu5wqo\u002BLgBgo73zfNE\u002BC5SEgmpU3/wQmFBJ8Mv5SC8Q8y7ayggGhhJuH20OQ=="
+  "signature": "XHu/Z/aMjgo53JbKG/zpiyWo/PIaQMWfbmUcdbLQeIxxavbj2APPX1/eV32FlD05kf1\u002BdGJm0VJvjKBj5wfyYA==",
+  "databaseSignature": "fXmo4u8qywtkb5r9gAnWUjuWlVUVZB6SYZ\u002BM96EVPGvyHrhmop18TCCJ7JA6/rmFMH4H4U6ctKuZ6\u002B6Hmtoqlw=="
 }
