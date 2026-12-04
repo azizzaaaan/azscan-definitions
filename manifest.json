@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.84.0",
-  "defsVersion": "2026.12.04.55",
-  "notes": "PAGETURNER: compiled help files (.chm) are opened (LZX with resets), byte-identical with hh.exe on 30 real help files (18,128 files); new rule for help pages that start a program through the HTML Help ShortCut control; X-Ray shows CHM contents.",
+  "programVersion": "1.85.0",
+  "defsVersion": "2026.12.04.56",
+  "notes": "SPELUNKER: AzScan now opens disk images (VHD, VHDX, IMG/IMA, and ISO hidden flags) and reads NTFS, FAT12/16/32 and exFAT volumes on MBR or GPT disks. It catches the mailed-disk trick, where a visible shortcut starts a program the disk keeps hidden. X-Ray shows the drive with hidden files first.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "8917c196227335c5671e4fb47098b32f839f27f927352d6e1f23379f4f47e705",
+  "defsSha256": "9a120527ebdd158918f4cbe58b6b369a5d03862685523ce96c79d84f60dad5a9",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "AF0D4DA9541F7B96DCFB75F2F5E4AEA1376F64310A2A4B7A670D4F6E93060061",
+  "programSha256": "D73660745B7240BBFE13C8619928BD1665465DA3FA7D0697B5A796F55BF29774",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "7CBAB05754070C175C9EA8B0CE9AC3E036DA5D5EB22C3BE979CD1954EF9FC198",
+  "programSha256Demo": "C7A7840DCDED275D179476D9EDAD80C2B2E0F3A0D2D305E350E4BD4106F80FB2",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "m/L3xeQ0lq7xPIkRMFpb5gTJeaaJ4ma6BbC1Il1X\u002BBNCvcTsDCweWcK0rDO4AcJlHf4R/bJqL6bwk673\u002BB4mmA==",
-  "databaseSignature": "DQP7qwp5mB3/TsMno7MGPTeb2v3LiM\u002BZJK2BjIOdthwcbqjM3n3kB2rtlV5aQx4Pn9sAo/\u002B5zDXflE2\u002B\u002B/pBpQ=="
+  "signature": "u0tK9Xt6ICWXGqufzF/4aZYeQzuWMkI53JFb54Kx6lggT\u002BAQun2qnRr8V7s4oIfnxB3hQIcP\u002BfHFTG7pBhwjKQ==",
+  "databaseSignature": "xzXAgkqQv4eXkxqQ\u002B4DSLHSBPZ9sUKqyY0lYykkVn\u002BMuEzDAD75BZ7HJtmtlcRPzbiy7B0RlFofMpLH8KpSygA=="
 }
