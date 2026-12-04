@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.85.0",
-  "defsVersion": "2026.12.04.56",
-  "notes": "SPELUNKER: AzScan now opens disk images (VHD, VHDX, IMG/IMA, and ISO hidden flags) and reads NTFS, FAT12/16/32 and exFAT volumes on MBR or GPT disks. It catches the mailed-disk trick, where a visible shortcut starts a program the disk keeps hidden. X-Ray shows the drive with hidden files first.",
+  "programVersion": "1.86.0",
+  "defsVersion": "2026.12.04.57",
+  "notes": "TWOFACE: AzScan now reads the UDF file system on disc images: UDF-only ISOs, which were never opened before, and the UDF side of dual-format discs, which is the side Windows shows. It catches discs whose UDF and ISO 9660 views carry different programs, a trick for getting past scanners. An install disc\u0027s autorun.inf is now a note, unless it starts a hidden file.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "9a120527ebdd158918f4cbe58b6b369a5d03862685523ce96c79d84f60dad5a9",
+  "defsSha256": "61faa5b7797f9690ce09b5703b559fc3bed345c8d2a4f347935f52209600b374",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "D73660745B7240BBFE13C8619928BD1665465DA3FA7D0697B5A796F55BF29774",
+  "programSha256": "12AF8C59F2D8B9BA1499A46214246DE0853BD3F43AA25D7EABDCF32EC64119F5",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "C7A7840DCDED275D179476D9EDAD80C2B2E0F3A0D2D305E350E4BD4106F80FB2",
+  "programSha256Demo": "F6DB7F522374E03D9CF5A7A19A7BE4A81A5EB67DE7174AB999D41EA526889C7F",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "u0tK9Xt6ICWXGqufzF/4aZYeQzuWMkI53JFb54Kx6lggT\u002BAQun2qnRr8V7s4oIfnxB3hQIcP\u002BfHFTG7pBhwjKQ==",
-  "databaseSignature": "xzXAgkqQv4eXkxqQ\u002B4DSLHSBPZ9sUKqyY0lYykkVn\u002BMuEzDAD75BZ7HJtmtlcRPzbiy7B0RlFofMpLH8KpSygA=="
+  "signature": "FFDK2nFBGh092S4/bsFWhWw35TihAQ0NUwsBAL44QLHSPWN0BO/MFAzs\u002BTw7Tqqgp1WE0IdnZto15RcNV2nZZA==",
+  "databaseSignature": "eT\u002ByAi6d7lRmJFbfgxvlkeALiZDg0lIXNdeM6MHBaUCNf4CEdlmXebp4a3V9/Hb7UNu1Qa6rsZtDxdhgrf9Azw=="
 }
