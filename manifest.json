@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.21.0",
-  "defsVersion": "2026.12.05.92",
-  "notes": "UNDERTOW: settings that make every Node.js, Java or Electron program run other code first (NODE_OPTIONS and Java agents from writable folders, a .NET start hook for the whole PC, ELECTRON_RUN_AS_NODE for everyone) are now in the Startup list. Fixed: a program directly in C:\\Users made the Startup page show an error instead of the list.",
+  "programVersion": "2.22.0",
+  "defsVersion": "2026.12.05.93",
+  "notes": "CHANGELING: finds signed .NET programs made to load someone else\u0027s library first: a program\u0027s .exe.config or machine.config that names an AppDomainManager or switches .NET event tracing off, a runtimeconfig.json start hook kept where anyone can write, and the same done with variables for the account or the PC. Startup entries are judged on the config of the program they start.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "f2cd7afaf56aae871ee8f5d17c213d86f111e75b34c4224b877df6d583483fd9",
+  "defsSha256": "322c93e210e4ffd31c411fe369f4bc2c46e4fa217f30a10bd8e9e61609128482",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "25488F80AD9A30859077AE9ADC016F1AAC1729BE0CCB8612E681E06DEDD5CB99",
+  "programSha256": "3FBCA35CF5260B60D79FE3238E1522566293F2E4A6DA279E8FA6CB40822A4059",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "B012AD9B3EA7BA34C88FBA67BADBC2A9C25AD192EFB4B83515FE0263E4F1A890",
+  "programSha256Demo": "EB25843B17580D65F3C81C0324C8C3F4475D4365540C3BDD2C03CCAF0006EC33",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "uUmwL9DXNgKtkIBnFmT/4H7/uqCI0ABJNLk\u002BCefsjGnru8uK6FxXM55lHcYQXTaXKubxtACHjQR7\u002BYMyhbYcMg==",
-  "databaseSignature": "YTNj7UKmOH\u002B90nu0Xloily323xc6q7Pm3pKNstAwVdyDZ2bvCbKZxzJ2A0nclw9S4iliLUuQJRkLtxcDDCFHmQ=="
+  "signature": "iDjaPyuM4gSQh37ypg86tqJy0CgKNDVDBDKeh2h9a9ZTNrfzLYsu8DkisS9l065ezpCgKnkKIa4XRNp77Mf\u002Bpg==",
+  "databaseSignature": "FbGPvb/4ym/C00LUajiYpHMAeBuG4PIjvXzBbE/6wPym6qw3lPlMLmX8YwQASiXBDnOluLkk4TTa9rHR1HY06w=="
 }
