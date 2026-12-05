@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.0.0",
-  "defsVersion": "2026.12.05.71",
-  "notes": "FOREMAN: what Inno Setup and NSIS installers start while installing ([Run], [UninstallRun], Exec, nsExec) is read without running them and judged by WARDEN\u0027s rules",
+  "programVersion": "2.1.0",
+  "defsVersion": "2026.12.05.72",
+  "notes": "FOREMAN reads Windows Installer packages too: the command lines in an MSI\u0027s CustomAction table are judged by WARDEN\u0027s rules, with system rights named",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "c53123659bbf2b965067fc2ffec70c08d81935cfdac06f0d88fb6cfd6ea4c8be",
+  "defsSha256": "d6082b2bf3e044119564be3a29dedc43aadc3f49bdee35ac0b896d2c672a9f25",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "6AF139E967760E48C82EBC17D9853339DEF9E91E5C409C98C393D95D52A9F069",
+  "programSha256": "1B280D9F8B6DD0E668A668A6AB6DDED526DBB381A22A138E53B0DDF180420BAC",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "EBE7E889707A2E5C2BC43D8BDCED3D09EFC5CD2B900ECD411F618859BCD68FA0",
+  "programSha256Demo": "1EB26A2C655B146F3B0484A651AB8B7074BE31F991A6C34879FC0C12AD74BB47",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "Mq71CsMBBInYUlGL89zoCbyZax62xoiDRle4sMVbc/hzQR3ijwRuUhVWBdScbDW940a7G\u002BWUMPgWFoFGpiOqDw==",
-  "databaseSignature": "iOXmSXdb5wSPXxeTqkXILgaqmwMLpOc1IMAYsodEVmVC63GMbYgafG6RGMMvYWBt9ygIh9kZ68W//uZkGDCTPA=="
+  "signature": "QE9Dudif90eDVT9R0OyJ\u002BtL9fAhJzX5B65vNaczfSNq4PJK81kPoudgDaDC0VTJZpAXvQ8PrN2dTSHPDUsZYjQ==",
+  "databaseSignature": "qD\u002BA7MEOys0PADETr\u002BZptTCgnK8sU2ZtqlmeDJOWLbg9bdhbUcoWD8tGWxAPjmIRQ8MQuNs/Mu81/Wt7CPRP9w=="
 }
