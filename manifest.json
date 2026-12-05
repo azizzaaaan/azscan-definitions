@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.17.0",
-  "defsVersion": "2026.12.05.88",
-  "notes": "PASTEBAIT finds ClickFix pages (fake human checks that copy a command and tell you to paste it into Win\u002BR, the address bar or a terminal) before anything is pasted",
+  "programVersion": "2.18.0",
+  "defsVersion": "2026.12.05.89",
+  "notes": "EARWIG finds password stealers written into Discord\u0027s start files (index.js, app.asar), leaves the stock line and mod loaders like Vencord and BetterDiscord alone, and quick scans now check those files",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "454f7666a9c8cf1c8007a773e05bc572c01bf807331dde94fe2970d6f7d1c566",
+  "defsSha256": "78ac1cc497cc94c40fd8ecbde765dc87b69df61ec46552a86b0dc446212b0af3",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "EA2BDB66F812897E124EC921FC275AEADC0FFFFD1B9BD25515D1C11A199B20E4",
+  "programSha256": "D611BEDF5FE5A1F2B061267222B86A7350DBFA6B8E5CFC9B8F9C8C18A9812410",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "0211A9FE27C39B903C8D649801E00A24ABA0F0CCCE91E25A340B9EE34E5B30CF",
+  "programSha256Demo": "9436F064E0E52CCB0AE323D9B2B9575D0C8C2DE58E74339A30527779F764E221",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "p3GEtvtGtD93loEL2Et7TNdZohKTL/RZk6UKKY5qMMGPSFdNtfiZTiRxPNQWNq2HHoGE2EhYl/UgpG4Aik3UCg==",
-  "databaseSignature": "5sOsknUXRAz3RRzJ82lEZeazndtV7Oiv9whGkV399DnHFeLNDx6YtYXe8pasb4M1siuOI/6is0RmXU5k\u002BsD/4g=="
+  "signature": "l\u002BigaWtaI8JZetBb/GJOLbLxHDEiHRSdIlMtFgy7XT2fiWjYJOCA0oN2b6/burFrfOVgdh5t\u002Bf9BU/rpiBFUIQ==",
+  "databaseSignature": "0GFfXgFkKDS5RRv7SpUHIsT2HvxddZtxregrs6o3NB8Mhq\u002BtwzO7nphI9lUD9UfSbHttAq91n\u002BvO/lv/ziVOfw=="
 }
