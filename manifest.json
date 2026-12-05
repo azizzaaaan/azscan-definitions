@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.96.0",
-  "defsVersion": "2026.12.05.67",
-  "notes": "npm supply-chain attacks. New SANDWORM engine for JavaScript: finds address swappers (browser code that carries checksum-valid crypto addresses for three or more coins and takes over the page\u0027s requests and wallet, as in the chalk and debug packages hijacked in September 2025) and self-publishing npm worms (code that takes the npm token, publishes packages and creates GitHub repositories, adds workflows or runs TruffleHog, as Shai-Hulud did). Install scripts in package.json are now followed into the file they start (node setup.js), which is judged too, including one that downloads a program and runs it. FORGEWATCH now reads GitHub Actions workflows and finds the two a worm plants: one that sends every repository secret to an outside address, and a discussion-triggered backdoor on a self-hosted runner. Also runs on .tgz and .vsix contents. On a test PC: 280,951 JavaScript files, 15,216 package.json and 349 workflows read, 0 flagged; no ordinary file carried valid addresses of even two coins.",
+  "programVersion": "1.97.0",
+  "defsVersion": "2026.12.05.68",
+  "notes": "MOONSHINE: Lua loader kits (renamed LuaJIT on Readme.txt) and LuaJIT FFI loaders. STAGEHAND: Godot games whose GDScript adds Defender exclusions or downloads and runs programs (GodLoader); Godot packs shown in X-Ray.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "26ebfc90196c5ba25763fb29881cbc0b9669f6afe4be45163c92027cf2cb1532",
+  "defsSha256": "98b139c02eefa897501e46622e55849e7f8f7df5e9f4b476be6656c70d4dcee5",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "BB0551A0FA8C6A87F7BD9F75748FE30248FDD0250B4AD8324DACB541E204733C",
+  "programSha256": "8B4DC064D904FE23C2F1CA051D83614246080EEB7878DB985713480BEFF972D0",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "26E75E06A3F526B48F0462FC5CEA6464B1D5773A3E47504C23FDB1CBB1FEF164",
+  "programSha256Demo": "6EA7202C743D64E2741B96BBF15510357618578B2A01DF09B4C158970D98882A",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "2hWhXHoBNpeG\u002BTEX4yTcvJmx7qo4/bBO6Ma0CUVyUitfLSM7YgNNVQCCYfQKeTdTMf3fc\u002BthUvDc8OQG6nD1pA==",
-  "databaseSignature": "y\u002B80b/9kLg8KvprQafeMHRz1Fwya9anxi0PyY8SH\u002BqHXY8lqngN7VSw7DKtxqNpQJi7YIBPh/2nSQzos9S7JhA=="
+  "signature": "CTKunec39JCclQ8q9jNiMxD6/g6SbfZ31bEYscXVDgKueOOQl2zkmaHALC5NgtrhPphKLsEHYDjfaxU7aVIWug==",
+  "databaseSignature": "CK7hfFg2BP6SVe7FHzN7ri4NwM1XhE88dPodWdispaSOIVo06jl4b/qo93wLMRyDa54o1DKR/fKByf//M0DoGg=="
 }
