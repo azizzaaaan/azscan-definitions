@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.6.0",
-  "defsVersion": "2026.12.05.77",
-  "notes": "2.6 POSTMARK: e-mail read as a mail program shows it. Quoted-printable, uuencode, RFC 2047/2231 names, forwarded messages, winmail.dat (TNEF) and .mbox mailboxes; the message\u0027s HTML body judged as a page; disguised attachment names and types flagged; an encrypted archive opened with the password the message gives. Archives carried by documents and e-mails are now opened, not just hashed. 12 of 12 test mails found (2.5: 5).",
+  "programVersion": "2.7.0",
+  "defsVersion": "2026.12.05.78",
+  "notes": "GILLNET: phishing pages sent as attachments. Web pages that ask for a password and send it elsewhere (forms, scripts, Telegram/Discord/webhook collectors), unwrapped from base64/hex/percent/char-code layers; hidden redirect pages. 16 of 16 test pages flagged (2.6: 0); 0 false alarms across 110,778 pages on the test PC.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "253d77986e9ca65f7927e2789523e413601647947f6ad866b42d53a532d0ae1f",
+  "defsSha256": "89105edc8285f10609f866ca950cf94eec5436e7fd1fe71f690a3f598a349988",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "DFA10911B1AF507A2625450E9B41B46E99FAD30A2AAF71A08EE15DF8CB5CECA8",
+  "programSha256": "E993E73B73BC98F9EFEAA09A7863196DA7C592D2CCB9BE8C6A50CF4FA501945B",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "1A73723920BC9683242A189FC3E41A7C579A715EC0BF45F9BC74BEB4A3CCF4FA",
+  "programSha256Demo": "465327393B7B3105C80ABB8C7E5DBC8C838CF0CD31668C829041A15C1B697D8B",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "ukzCqAWB1qaifhbreMN0pbL46yTk6thL72ra6t6oCupaSbVCgrWxXELpJQ6ipthhlJmxu9FVoeIKXLN///qEyw==",
-  "databaseSignature": "z5HD1Ft6r\u002BH7o80qWARYCCfQ1/jizBcOlsW6uvyBH\u002BjJlYuQb09OAp/ednG6lGUXGUyMUQtbJEjAGOlv8\u002BHZ5w=="
+  "signature": "pgTBJ4orrz18moPLOXxh5zbWso1LlsXcPiVpXcmj3zq4ty3K4w6W4bu16HUN2XSbjRUKYwXYQYeRodapICEtqQ==",
+  "databaseSignature": "\u002Bv64iXAC4ixjDG3tVO2lGKKkyZ\u002ByUZtCC/kbJZRTIBBYMUApaigpv3vq0UgWGM8KgJ2EkzeostcvFE3dKzpjaA=="
 }
