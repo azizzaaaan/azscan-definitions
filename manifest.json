@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.2.0",
-  "defsVersion": "2026.12.05.73",
-  "notes": "TRAPDOOR checks the sites each browser lets show notifications (where fake virus warnings come from)",
+  "programVersion": "2.3.0",
+  "defsVersion": "2026.12.05.74",
+  "notes": "VMware disks read file by file; pieces of VM disks and VM memory no longer matched as one blob; certutil dropper rule and long-script idioms tightened",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "063fea2169ca71e9f0a028af1bc6ee56db2cf930b5d4dd4bfabb172df025f2e4",
+  "defsSha256": "92a69293e72fcd60fd69f5021253bade06b0fc0a0df2948f85df65d071500844",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "61B539816FF0503D4CFEEDBC185D435F33C37E97D22021B2DF62ADD3D91A8473",
+  "programSha256": "C88262FFD785C5788076F98C8B45A7841B26FB00A886B73F08823A9100180BD3",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "FEB37A6139CDE0A6625E77E7E83C8170447938DF988283F60537DCF4EAD0E14B",
+  "programSha256Demo": "516787CEC29699D1F604F516C9E68FD8F87F87281EE6978290A9B5DEFF4697C2",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "tQL3ts97QJbnQbBsZLr6NXd8bSps1EBz\u002BpDubMjho89mK6uQy2nRe02o72RqETpkvAR6O\u002Bxn6nsK2fnTq5MA5w==",
-  "databaseSignature": "8dvhgVCyuf0ENdGtxRDcAoo\u002BYTwkAsaq4e5SimG1LBk52My/rs7xhmpPpn3CVZ2qMBEdSYfzfb5WwO8/peX6wg=="
+  "signature": "WzOqQ26lO3R1Jlja0Q5dAC8CKdMB84iX/\u002ByeqQygShJqNi9pQh07Cnf7KxPHwEDX0feK/wjIvcTDDpeCvbBneQ==",
+  "databaseSignature": "JQZIqzb03ThP4CIXGzJLPofseZatcRb4KFQml0RoVN1jpDiP99qLaZj9EckAvcrxwubxR0yzwePIesC34WCxdw=="
 }
