@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.18.0",
-  "defsVersion": "2026.12.05.89",
-  "notes": "EARWIG finds password stealers written into Discord\u0027s start files (index.js, app.asar), leaves the stock line and mod loaders like Vencord and BetterDiscord alone, and quick scans now check those files",
+  "programVersion": "2.19.0",
+  "defsVersion": "2026.12.05.90",
+  "notes": "HALLMARK: Electron apps (chat apps, wallets, password managers) whose resources\\app.asar no longer matches the fingerprint their program carries are found in scans and in the Security check; wallets and password managers are High.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "78ac1cc497cc94c40fd8ecbde765dc87b69df61ec46552a86b0dc446212b0af3",
+  "defsSha256": "e029e26743220f1931fc4f2d9b87bb7d6319ada5a9b2866c3f606cda90a2b39e",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "D611BEDF5FE5A1F2B061267222B86A7350DBFA6B8E5CFC9B8F9C8C18A9812410",
+  "programSha256": "AA8D9258EFB11B87E5A0089080EBFED76F5064B8D0DA96D6B64E29BE1F338C26",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "9436F064E0E52CCB0AE323D9B2B9575D0C8C2DE58E74339A30527779F764E221",
+  "programSha256Demo": "77D845748229B987FDF5EF5C803C39E7F629E5408E751143BD8C5811FE85C203",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "l\u002BigaWtaI8JZetBb/GJOLbLxHDEiHRSdIlMtFgy7XT2fiWjYJOCA0oN2b6/burFrfOVgdh5t\u002Bf9BU/rpiBFUIQ==",
-  "databaseSignature": "0GFfXgFkKDS5RRv7SpUHIsT2HvxddZtxregrs6o3NB8Mhq\u002BtwzO7nphI9lUD9UfSbHttAq91n\u002BvO/lv/ziVOfw=="
+  "signature": "j9RBh/m/bMP46b2lSap4upZuwl8S796CXqAbYrl6cA7WcCT8zHQS63GNNxFr7izNmgG8LuAPo3yp1L34IwEETA==",
+  "databaseSignature": "No15tYaQoTVZqEGAHOekEb5zaKYK6Mt28w7fepVpxaCaYJaNgv/daE6MmZNO\u002BX7wCgbL2OcZaPPyZs0aZ79Kfg=="
 }
