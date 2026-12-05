@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.1.0",
-  "defsVersion": "2026.12.05.72",
-  "notes": "FOREMAN reads Windows Installer packages too: the command lines in an MSI\u0027s CustomAction table are judged by WARDEN\u0027s rules, with system rights named",
+  "programVersion": "2.2.0",
+  "defsVersion": "2026.12.05.73",
+  "notes": "TRAPDOOR checks the sites each browser lets show notifications (where fake virus warnings come from)",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "d6082b2bf3e044119564be3a29dedc43aadc3f49bdee35ac0b896d2c672a9f25",
+  "defsSha256": "063fea2169ca71e9f0a028af1bc6ee56db2cf930b5d4dd4bfabb172df025f2e4",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "1B280D9F8B6DD0E668A668A6AB6DDED526DBB381A22A138E53B0DDF180420BAC",
+  "programSha256": "61B539816FF0503D4CFEEDBC185D435F33C37E97D22021B2DF62ADD3D91A8473",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "1EB26A2C655B146F3B0484A651AB8B7074BE31F991A6C34879FC0C12AD74BB47",
+  "programSha256Demo": "FEB37A6139CDE0A6625E77E7E83C8170447938DF988283F60537DCF4EAD0E14B",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "QE9Dudif90eDVT9R0OyJ\u002BtL9fAhJzX5B65vNaczfSNq4PJK81kPoudgDaDC0VTJZpAXvQ8PrN2dTSHPDUsZYjQ==",
-  "databaseSignature": "qD\u002BA7MEOys0PADETr\u002BZptTCgnK8sU2ZtqlmeDJOWLbg9bdhbUcoWD8tGWxAPjmIRQ8MQuNs/Mu81/Wt7CPRP9w=="
+  "signature": "tQL3ts97QJbnQbBsZLr6NXd8bSps1EBz\u002BpDubMjho89mK6uQy2nRe02o72RqETpkvAR6O\u002Bxn6nsK2fnTq5MA5w==",
+  "databaseSignature": "8dvhgVCyuf0ENdGtxRDcAoo\u002BYTwkAsaq4e5SimG1LBk52My/rs7xhmpPpn3CVZ2qMBEdSYfzfb5WwO8/peX6wg=="
 }
