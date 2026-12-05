@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.16.0",
-  "defsVersion": "2026.12.05.87",
-  "notes": "Archives read the same on a busy computer: the archive time limit counts unpacking only, solid 7-Zip archives are read in one pass, and the XOR hidden-program search takes one pass instead of 255.",
+  "programVersion": "2.17.0",
+  "defsVersion": "2026.12.05.88",
+  "notes": "PASTEBAIT finds ClickFix pages (fake human checks that copy a command and tell you to paste it into Win\u002BR, the address bar or a terminal) before anything is pasted",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "d0efd2ca1f29eace8a1e37035a2c97582ae54b7b1be85f923796fa30101c9967",
+  "defsSha256": "454f7666a9c8cf1c8007a773e05bc572c01bf807331dde94fe2970d6f7d1c566",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "3A2DA39DCAEDD8F6EC03E165258264051F019C4761EA55664ABBCF74F0081003",
+  "programSha256": "EA2BDB66F812897E124EC921FC275AEADC0FFFFD1B9BD25515D1C11A199B20E4",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "4867229B76403C7E9B9F7F300C1CE824D0ECA5925310C7E4F547E8CA7FC0635A",
+  "programSha256Demo": "0211A9FE27C39B903C8D649801E00A24ABA0F0CCCE91E25A340B9EE34E5B30CF",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "\u002B0HVSB5Bo5bX8nMfYYciNQnCM1hDaZttZawtuqSMfeuIFJ4PqihtnU1rI617oqyYIY20WTiFiCc7HNPwGdqGyQ==",
-  "databaseSignature": "7VpvF6f0oeZqN4oGgZGmeM4qJDtBSjTs\u002BjLrUEZeU1Kz89usQyjbTYiAyAZyRyd1xtUqJoSk\u002BcQEq5JOrlMb2g=="
+  "signature": "p3GEtvtGtD93loEL2Et7TNdZohKTL/RZk6UKKY5qMMGPSFdNtfiZTiRxPNQWNq2HHoGE2EhYl/UgpG4Aik3UCg==",
+  "databaseSignature": "5sOsknUXRAz3RRzJ82lEZeazndtV7Oiv9whGkV399DnHFeLNDx6YtYXe8pasb4M1siuOI/6is0RmXU5k\u002BsD/4g=="
 }
