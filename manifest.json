@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.13.0",
-  "defsVersion": "2026.12.05.84",
-  "notes": "KLAXON: tech-support scam pages (fake virus alerts that lock the browser and give a number to call) are now caught, also when written from base64, entities or character codes. 12 of 12 test traps caught, 0 of 8 honest look-alikes flagged, no change on 1.16 million files here.",
+  "programVersion": "2.14.0",
+  "defsVersion": "2026.12.05.85",
+  "notes": "A faster scan: same findings in about half the time on a large folder (rule patterns compiled and guarded, script gates, file reading without a per-file buffer).",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "e3dc337904ee48c1db40a9c6fbd4da571137372ba5e6ed4b6d7c1fa038316d06",
+  "defsSha256": "4911ea98f5810850027f8c1b6dbdfb7a43bcbc668227579bcd741760ac4b07e7",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "5CE7C132E3F0AD253CE926F29937B2CBC5C9F8EA850F3B51B3DB84837507DAFD",
+  "programSha256": "091FC9A8D1369587359564FDD5BBE4286ADC3956BACD4A5AFA401DDEEF455765",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "ECAFDDFD1E8E9D9F74080E18160DDD4BFD33627D67FEC403E7702988F1BFDD97",
+  "programSha256Demo": "AA2975087098625D4793E57CED0FD689BEDFA86ACA45CBC6A479B8BE4276C7B2",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "2cQ4USSDaZU1SI3ywFEa\u002B0BICPJXMzEKcMmSZkFItuGdpys/BGrfuPHZmaJV1bWvKNcDpBDU5BmO39iMrthOLQ==",
-  "databaseSignature": "UOOO3niobhmqo7L5CmgW4ezNS5kNBbJEGrQ2AEEnuw2wiyM3kfP\u002BmAY4A7l8s8hcflFYHagD26uaDWTt3sakSA=="
+  "signature": "GVlnsQyVSNSmhpvnSaOyeV5Qg8\u002BLtl\u002BeVl63xcWhlPVBmvXS\u002BCjujrHXJaGCgszCZmyRBqip2nohrAX0RbIA1A==",
+  "databaseSignature": "8sJekmuUqDemtNMJO1DxGw9ZQKQMfG4DYa8t7sDzS5n/Hm2k2nVxO9p5Uq9ujWMzWmdEK5KSE3CHx9pTY6fwew=="
 }
