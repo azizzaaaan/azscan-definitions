@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.98.0",
-  "defsVersion": "2026.12.05.69",
-  "notes": "TURNCOAT: renamed Python/AutoIt/AutoHotkey/Lua interpreters started on scripts named like pictures or notes (PXA Stealer\u0027s svchost.exe on images.png; AutoIt kits\u0027 Pharmacy.pif on L), from batch/VBS/JS/shortcuts, archives, Run keys and start-up scripts. Archives keep small notes and pictures aside for launchers to be followed to.",
+  "programVersion": "1.99.0",
+  "defsVersion": "2026.12.05.70",
+  "notes": "ALIAS: Windows\u0027 own tools copied under another name are named for what they are (start-up entries, running programs, scans, X-Ray); TURNCOAT now knows Node.js by its version information",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "2efdaa8a64108ee7d95e93762e7e4941eefa16d4516c261e09d8e37462ceeb9d",
+  "defsSha256": "b732d5622e9e6b3771e3885a4ea419a6e0c78a8d8b3108ffa1fe76257d623492",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "C02E3FDC58FF9C453277604222E4746B386B7C92D9CD33E61B41E90939CEA718",
+  "programSha256": "332FD6B65FDF556F8A8BBD39BB616A6CDB8943036408597C5CF340C775C0AB84",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "092F6AC44E2A766014B3189013A0ABCE1CFA66A41F4F2FBC2F347BF3434808A7",
+  "programSha256Demo": "4C01EB6423FC86388BB2242137B4572022D5FDCD795C29D7504D76153EDF0C21",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "AFAV56Stq\u002B8YSmMuiFGF0qvJLxhK\u002Bl7HZG2c2IWXqG8fj5AYfmSJvRjLNevD/u9xiJ0G/4c6AOCg0n/Pw7fdLQ==",
-  "databaseSignature": "JHJFrZoLBA9byus6HFCmbM99tGu0zcxr2i98uX\u002BXVl01wvOh/SxZz1C/IcjH/HEr8WWvHn7cMbzB7EF8x3Xjuw=="
+  "signature": "RRC3yxOs3y4Ae3ljGJVvHO1DvBHDSwdL6a06SOp9d1ZdiDnCcTHxUrtJ985amsGiBeoKxWsUNGERpXD98gmq\u002Bw==",
+  "databaseSignature": "DH5T0eJjXK5DabZ3CWaUQnsGGD98LduvKVU1F8BSc3MEoLWcD1DLdZsqJp59mWlTPF4LdmDwEKqji5MXPyT0lg=="
 }
