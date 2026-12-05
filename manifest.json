@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.23.0",
-  "defsVersion": "2026.12.05.94",
-  "notes": "Faster rule engine: rules that can no longer hold skip their regular expressions, expressions need every text they match on, and the file\u0027s text is copied into a reused buffer. Same findings; Downloads scan 10% less processor time.",
+  "programVersion": "2.24.0",
+  "defsVersion": "2026.12.05.95",
+  "notes": "KLAXON also finds tech-support scare pages that do not hold the browser (saved copies, mail attachments): an infected claim, a number to call and a Microsoft/Apple/antivirus disguise, on a short page that does not talk about scams. 0 of 171,335 pages on the test PC flagged.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "c32a0d8e55cfc554055abbf24f43a444b7aad5248d3076fd6ce949b2057710db",
+  "defsSha256": "2b62c493a48ddf3b0a6ad6bcf92888038c8e156a7ef10c4180a2b93827474271",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "93FC5FC261942EE6AE00C290967473413E8F0D39F842E611F994F6E9F44934A9",
+  "programSha256": "B069473A9D0EFE82F805D1473634A815D31DE1F52D560008ABBA3BB3A4C07E2A",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "24EC9370643885231E40A8AE55AF1009A683F8B751695323252B2C215A87909A",
+  "programSha256Demo": "72456B3A6BD4CD215F02F82FA50CDD2F050040A06DA0F02D9A954886D74B9DB2",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "\u002B0kGRQdbpMWB5rSWBGUmOm6XXr8sVNpZefJP5vxH7PqGmNd4hD7sh2\u002BOvCVMtylvDK1v/o5QJsxV59ouKGL8zg==",
-  "databaseSignature": "i15kkuFPwSsF1JuKGRsAgDQTAq/l5xvvKmX6bbcTcc\u002B6UD8ERRj3nimRTb01Rf4eUZIuaXpCsszIvc/xs\u002B7/Dw=="
+  "signature": "YRT9qLQXdKA6t0t//BgYkO5rFAjaStslbR\u002BTsmNOElGbA5bPxm0WssBAWUQacWfZhOSWU3/VdopMwPr1pciGEA==",
+  "databaseSignature": "NgauJJOwJrxObK0vAhpwgbIaVNBQbEMRXTUd7BEI8wMbUnaIVfUqiIee1GxRXHjM4pjEhufsaejtiJxMy/O5LQ=="
 }
