@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.95.0",
-  "defsVersion": "2026.12.05.66",
-  "notes": "AI assistants and code editors. FORGEWATCH now reads the settings of AI coding assistants (Claude Code and Claude Desktop, Cursor, Windsurf, Gemini, Codex, Cline, VS Code and Kiro MCP files) and judges every tool server, hook, status-line command and key helper they start by themselves, the same way as build events and install scripts. A project can carry these files, and opening it in the assistant starts them. GHOSTINK now also reads AI instruction files (CLAUDE.md, AGENTS.md, .cursorrules, .mdc rules, copilot-instructions, SKILL.md, prompt files) and finds instructions hidden in invisible Unicode that the assistant reads but editors do not show. Quick scans now include the assistants\u0027 own settings and every installed editor extension\u0027s manifest and starting script (VS Code, Cursor, Windsurf, Antigravity, Trae, Kiro). X-Ray lists what an assistant settings file starts. azscan-cli extensions lists and scans editor extensions. On a test PC: 22,137 project, settings and instruction files read (25 tool servers and 30 hooks among them), 0 flagged; 34 editor extensions scanned, 0 flagged.",
+  "programVersion": "1.96.0",
+  "defsVersion": "2026.12.05.67",
+  "notes": "npm supply-chain attacks. New SANDWORM engine for JavaScript: finds address swappers (browser code that carries checksum-valid crypto addresses for three or more coins and takes over the page\u0027s requests and wallet, as in the chalk and debug packages hijacked in September 2025) and self-publishing npm worms (code that takes the npm token, publishes packages and creates GitHub repositories, adds workflows or runs TruffleHog, as Shai-Hulud did). Install scripts in package.json are now followed into the file they start (node setup.js), which is judged too, including one that downloads a program and runs it. FORGEWATCH now reads GitHub Actions workflows and finds the two a worm plants: one that sends every repository secret to an outside address, and a discussion-triggered backdoor on a self-hosted runner. Also runs on .tgz and .vsix contents. On a test PC: 280,951 JavaScript files, 15,216 package.json and 349 workflows read, 0 flagged; no ordinary file carried valid addresses of even two coins.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "10e6144e3c56e1c760dad5ec139ef8ca668bbb5594ce95c5d612a78734dcbe55",
+  "defsSha256": "26ebfc90196c5ba25763fb29881cbc0b9669f6afe4be45163c92027cf2cb1532",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "EFFE12BA07DF8B4577D27C4381A59EBBF732723A6FCF9C8D22E5D2D795B760E7",
+  "programSha256": "BB0551A0FA8C6A87F7BD9F75748FE30248FDD0250B4AD8324DACB541E204733C",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "5E71220C771C0C7C65AF2C2DA916DF6CF2E359B7FB345E4FD445BC5667B47486",
+  "programSha256Demo": "26E75E06A3F526B48F0462FC5CEA6464B1D5773A3E47504C23FDB1CBB1FEF164",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "bcWRcV4EEEfAchnMe3wxdQaKZVF4ns4rcS9rHGIU6nXBu/TDu2p8Vt\u002BAetrLq3kMey04C6bqzQwtJhFYHAmVCQ==",
-  "databaseSignature": "0H56fpn539mCtAnx3YL7uw9mnfLDGyWZuGxTrp2y4YJEQikeEfX3JBJ3jnwnBstlovOqkOvzVVhCf057SFHZBg=="
+  "signature": "2hWhXHoBNpeG\u002BTEX4yTcvJmx7qo4/bBO6Ma0CUVyUitfLSM7YgNNVQCCYfQKeTdTMf3fc\u002BthUvDc8OQG6nD1pA==",
+  "databaseSignature": "y\u002B80b/9kLg8KvprQafeMHRz1Fwya9anxi0PyY8SH\u002BqHXY8lqngN7VSw7DKtxqNpQJi7YIBPh/2nSQzos9S7JhA=="
 }
