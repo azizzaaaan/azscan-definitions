@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.99.0",
-  "defsVersion": "2026.12.05.70",
-  "notes": "ALIAS: Windows\u0027 own tools copied under another name are named for what they are (start-up entries, running programs, scans, X-Ray); TURNCOAT now knows Node.js by its version information",
+  "programVersion": "2.0.0",
+  "defsVersion": "2026.12.05.71",
+  "notes": "FOREMAN: what Inno Setup and NSIS installers start while installing ([Run], [UninstallRun], Exec, nsExec) is read without running them and judged by WARDEN\u0027s rules",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "b732d5622e9e6b3771e3885a4ea419a6e0c78a8d8b3108ffa1fe76257d623492",
+  "defsSha256": "c53123659bbf2b965067fc2ffec70c08d81935cfdac06f0d88fb6cfd6ea4c8be",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "332FD6B65FDF556F8A8BBD39BB616A6CDB8943036408597C5CF340C775C0AB84",
+  "programSha256": "6AF139E967760E48C82EBC17D9853339DEF9E91E5C409C98C393D95D52A9F069",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "4C01EB6423FC86388BB2242137B4572022D5FDCD795C29D7504D76153EDF0C21",
+  "programSha256Demo": "EBE7E889707A2E5C2BC43D8BDCED3D09EFC5CD2B900ECD411F618859BCD68FA0",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "RRC3yxOs3y4Ae3ljGJVvHO1DvBHDSwdL6a06SOp9d1ZdiDnCcTHxUrtJ985amsGiBeoKxWsUNGERpXD98gmq\u002Bw==",
-  "databaseSignature": "DH5T0eJjXK5DabZ3CWaUQnsGGD98LduvKVU1F8BSc3MEoLWcD1DLdZsqJp59mWlTPF4LdmDwEKqji5MXPyT0lg=="
+  "signature": "Mq71CsMBBInYUlGL89zoCbyZax62xoiDRle4sMVbc/hzQR3ijwRuUhVWBdScbDW940a7G\u002BWUMPgWFoFGpiOqDw==",
+  "databaseSignature": "iOXmSXdb5wSPXxeTqkXILgaqmwMLpOc1IMAYsodEVmVC63GMbYgafG6RGMMvYWBt9ygIh9kZ68W//uZkGDCTPA=="
 }
