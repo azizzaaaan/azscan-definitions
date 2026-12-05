@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.20.0",
-  "defsVersion": "2026.12.05.91",
-  "notes": "MARIONETTE: scripts and commands that set ELECTRON_RUN_AS_NODE and start an Electron app (Discord, Slack, VS Code...) on a script from a writable folder or on inline code are found in scans, startup entries and running commands; editors\u0027 own launchers are left alone.",
+  "programVersion": "2.21.0",
+  "defsVersion": "2026.12.05.92",
+  "notes": "UNDERTOW: settings that make every Node.js, Java or Electron program run other code first (NODE_OPTIONS and Java agents from writable folders, a .NET start hook for the whole PC, ELECTRON_RUN_AS_NODE for everyone) are now in the Startup list. Fixed: a program directly in C:\\Users made the Startup page show an error instead of the list.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "8b484cbd3445941f96bad82307853cdc7c34e6e4d6a2bfac47e6d7f0c820087e",
+  "defsSha256": "f2cd7afaf56aae871ee8f5d17c213d86f111e75b34c4224b877df6d583483fd9",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "158D376F71A4838A4F1804C0943C324DB23776134D1078114AB7C0A14A579CDE",
+  "programSha256": "25488F80AD9A30859077AE9ADC016F1AAC1729BE0CCB8612E681E06DEDD5CB99",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "6A30377A2A4D4F40D9B39ADDC8F89C52C31652949811CDB8074CA509FAAE2848",
+  "programSha256Demo": "B012AD9B3EA7BA34C88FBA67BADBC2A9C25AD192EFB4B83515FE0263E4F1A890",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "8gaH0h929Ws1d6bZVBXbC9A4fcib7lMS7DTL/ig7GEjeHPBcsw07utw6eARK5K2Sq0RBylSjx\u002BR0\u002BL7XlIpwGQ==",
-  "databaseSignature": "U1oJMXgE6S62xGoSqiKF9l5HWd6yYmN4FS80XxpPC65reEaTVS/QZRPbraalRDYzU8RnwWyqxNN9nQDJjMeg1g=="
+  "signature": "uUmwL9DXNgKtkIBnFmT/4H7/uqCI0ABJNLk\u002BCefsjGnru8uK6FxXM55lHcYQXTaXKubxtACHjQR7\u002BYMyhbYcMg==",
+  "databaseSignature": "YTNj7UKmOH\u002B90nu0Xloily323xc6q7Pm3pKNstAwVdyDZ2bvCbKZxzJ2A0nclw9S4iliLUuQJRkLtxcDDCFHmQ=="
 }
