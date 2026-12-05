@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.5.0",
-  "defsVersion": "2026.12.05.76",
-  "notes": "2.5: scanner hardened by fuzzing (5 runs, 5.7 million damaged files). Damaged ZIP64 records no longer cost up to 164 GB or hide a ZIP\u0027s contents; LZMA dictionaries bounded; cut-off .xz no longer spins; damaged discs bounded; archive entries named like System32 files no longer judged by the real file; each heuristic check isolated.",
+  "programVersion": "2.6.0",
+  "defsVersion": "2026.12.05.77",
+  "notes": "2.6 POSTMARK: e-mail read as a mail program shows it. Quoted-printable, uuencode, RFC 2047/2231 names, forwarded messages, winmail.dat (TNEF) and .mbox mailboxes; the message\u0027s HTML body judged as a page; disguised attachment names and types flagged; an encrypted archive opened with the password the message gives. Archives carried by documents and e-mails are now opened, not just hashed. 12 of 12 test mails found (2.5: 5).",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "cf333380a4d954c7ad462e0fd3e2d0c12753b939ddc458bf7f07d492915fc4f5",
+  "defsSha256": "253d77986e9ca65f7927e2789523e413601647947f6ad866b42d53a532d0ae1f",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "53A94B7C5CD95BE1DAFE7170C41EBDB5EB92D2E73739FC3499C487AB800E35E9",
+  "programSha256": "DFA10911B1AF507A2625450E9B41B46E99FAD30A2AAF71A08EE15DF8CB5CECA8",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "629120253BE4543C59046F78C804FEF17675C32ADD49B773B03FDFA2B51635B8",
+  "programSha256Demo": "1A73723920BC9683242A189FC3E41A7C579A715EC0BF45F9BC74BEB4A3CCF4FA",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "ZHnOgTSa6TS7IZxXjAiMIGZJThTSLcGqduKQE61/5n7fmklzs7gTyoppA61yZiU6\u002B8FVGT88TbkwDWi92oNOFQ==",
-  "databaseSignature": "HkSkZvU1o5oeEZnX05VUe9COyxDmp3Qo7iyo4H\u002Bj7TaPkNxWQNTyGV0uMP9cgkG1LaZUIldBYsenlnyjRKwf\u002BQ=="
+  "signature": "ukzCqAWB1qaifhbreMN0pbL46yTk6thL72ra6t6oCupaSbVCgrWxXELpJQ6ipthhlJmxu9FVoeIKXLN///qEyw==",
+  "databaseSignature": "z5HD1Ft6r\u002BH7o80qWARYCCfQ1/jizBcOlsW6uvyBH\u002BjJlYuQb09OAp/ednG6lGUXGUyMUQtbJEjAGOlv8\u002BHZ5w=="
 }
