@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.8.0",
-  "defsVersion": "2026.12.05.79",
-  "notes": "TRIPLINE: links inside mail, PDF and Office files judged by the link checker (look-alikes, brand decoration, @-tricks, blocklisted sites, pages in links, shown-vs-real mismatch; Safe Links and Google redirects unwrapped). 13 of 13 trap files flagged (2.7: 0); 0 High across 686,969 real links. Link checker fix: dropbox.com no longer read as x.com.",
+  "programVersion": "2.9.0",
+  "defsVersion": "2026.12.05.80",
+  "notes": "LETTERBOX: Outlook .msg files read like Outlook shows them (text, page and compressed RTF bodies, attachments, forwarded items); Exploit.Outlook.ReminderLeak (CVE-2023-23397); share links incl. the ! trick (CVE-2024-21413); Windows link handlers (ms-msdt, search-ms, ms-officecmd, ms-appinstaller, mhtml).",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "c97f66f78c5222a8b4619078d773a9c01cf6fc1ed7ef6699eb90467b546c5092",
+  "defsSha256": "481a0afadbec218d7666e54b9bb586bb08d09175fcc21e7034ea586056b1bd67",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "2377510E27BC336CD550CFCF2C38CD19C1FF57D691E18A563EF6AB9006FE95BE",
+  "programSha256": "E53F642D2C73D58270426545F2B3450F3D9C8E4170A810A7EFB50E64FA59EBA0",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "3C12E1CD316D62C9F71C371411C5AE42F07D29E709983FD1959F83B44A797B6D",
+  "programSha256Demo": "F8E2D2119F5DECF8D2F5E025E84CCF242A9FF1C812A77D7F3BA718C81737BBBA",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "aOPikkCPTnvH5s2630L1C0nI35MOvAZlVeHbvXiDr25Q7nJURC1xp/4KRP1yGHQn3T9N9N1bbv51y9P691VXOQ==",
-  "databaseSignature": "8FaWKpM\u002Bm2dkNTDMWSj\u002BhzgDFKzkHTSSJSZyz4FBwf5bxXo2Lp0Gv5ajN9QunsHj4I62U87LbMhGt7MQ7X/I1w=="
+  "signature": "BVkDG70BzGb6ub59uh2JVouGJYwkQdq98RXKEldg0HlXAAKlFHXYsVYvFvKHIhdKVYq0QM5bGkeEwsPlPtbEEw==",
+  "databaseSignature": "qTDBiX38bgBHe4jkpG1GbPOhM85piHWlWx0UbpVazQ9Z41fi6nQOM0zj4d\u002B3gd1v5DnkDZMcCtzhWSa9MK5pjg=="
 }
