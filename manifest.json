@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.93.0",
-  "defsVersion": "2026.12.05.64",
-  "notes": "VIPER: Python code that runs by itself. A .pth file in site-packages whose import lines run at every Python start, sitecustomize.py/usercustomize.py, and setup.py run by pip, are judged by what the code does: hidden code decoded and run, downloads that are run, browser secrets or webhooks, a foothold in Windows start-up. X-Ray shows a .pth file as the lines Python runs from it. Measured: 132 real Python start-up and setup files on this PC, none flagged.",
+  "programVersion": "1.94.0",
+  "defsVersion": "2026.12.05.65",
+  "notes": "Four new readers. LEDGER now reads Excel binary workbooks (.xlsb) and their Excel 4.0 macro sheets. BRINE reads Python pickles in machine-learning models (PyTorch, joblib, NumPy, scikit-learn) and flags ones that run programs, connect out or touch files when loaded; 1,643 real pickles on a test PC, 0 flagged. DOGTAG reads the build information Go and Rust programs carry (toolchain, every library and version) and flags programs built with known password-stealing or code-injection libraries; X-Ray shows it, including for Go programs over 32 MB; 65,634 programs read (66 Go, 581 Rust), 0 flagged. GHOSTINK finds code hidden in invisible Unicode (variation selectors as in GlassWorm, tag characters, Hangul fillers, zero-width bits) and decodes it; 498,036 code files read, 0 flagged. Also fixes an old Go marker test that never matched.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "45ce70ae6295a2d9f9889e988245b0781c8765da23d124f95d4634be393eb14a",
+  "defsSha256": "eb05332e3ba9f4790717ec61f64927cef01f38cd58f8839cd37340bcb18c143c",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "94C446355DED19C0CF67C94819D30A5C7424AD5D859497E242EEC24640316F7B",
+  "programSha256": "C786E04BA5FEECA98B0F6ADFB10B7309A65197E01FF38565F3209E3CE930948D",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "6D165AB7E388A6090645F140611F57A9AD95B83C95E528AA7DC7F2EB4DF6E748",
+  "programSha256Demo": "F477A5EFDB47C24604EB58A5AB9354D953BA1E0DF87C8DB1716BA3DC020334DD",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "gUgX/\u002BGweICODmkuTnrWh\u002BB41ecgSO5d0237Zv6LQzDBErb2XfkF\u002BUPX2j7/1Z6w/eeTh7Yxxkbxo4rfa5HKcw==",
-  "databaseSignature": "0alvDrUg4B\u002BzjejzQdVSYhXwLswROfxPepQjqQBP0pwS8s9K2lKDMP0lw06P7q3MKJIekx9DhVLEdwDffkv9Cw=="
+  "signature": "xBr75PsaC\u002B1wXdPTsf2kSnkLKQEboDFTsj/fA8rI6bQSgR6VYlbZGGrtOjg8DpOHnC1KonTPQsea/9jzpIeKSg==",
+  "databaseSignature": "aeTwgjnvqfbGdE5hgHftymMZkPAsDj536qdem9/YT4jIxmm5xCaqNmdrLWAsVrYOPRybYemRi4uJPQ5f5eHQgg=="
 }
