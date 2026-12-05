@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.12.0",
-  "defsVersion": "2026.12.05.83",
-  "notes": "HOTLINE: callback phishing (call this number to cancel the charge) in mail, Outlook files, PDFs and Office files, including disguised phone numbers",
+  "programVersion": "2.13.0",
+  "defsVersion": "2026.12.05.84",
+  "notes": "KLAXON: tech-support scam pages (fake virus alerts that lock the browser and give a number to call) are now caught, also when written from base64, entities or character codes. 12 of 12 test traps caught, 0 of 8 honest look-alikes flagged, no change on 1.16 million files here.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "d121e95c873331ee4314e5c2f4a5d087b52662168c60c06fe71758aadc9c846d",
+  "defsSha256": "e3dc337904ee48c1db40a9c6fbd4da571137372ba5e6ed4b6d7c1fa038316d06",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "ED6C685735EE69CBD326BC8BD25466C14F1D7B9112FAB9850767F39AE1DB05B7",
+  "programSha256": "5CE7C132E3F0AD253CE926F29937B2CBC5C9F8EA850F3B51B3DB84837507DAFD",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "4198393F7861C3BE545815681FDD5825316C934B70960B6A4F0CB6C74BED6537",
+  "programSha256Demo": "ECAFDDFD1E8E9D9F74080E18160DDD4BFD33627D67FEC403E7702988F1BFDD97",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "kmA6YJhG7ycvYWgLi9CgolLnP2\u002BLUUmoqNO7P/YI1w9zYOFXp3XLR8Xe9QlaYrpc/mRnkbgx2kk0yK7GDIieKQ==",
-  "databaseSignature": "visfqZuE460avaH2YUHQtm4UPMqW0Ts1q4p77WMzLDasCOGm5wLySD2qGIuOqNEmbu4QDVw2\u002Bo9O6RsI10HQow=="
+  "signature": "2cQ4USSDaZU1SI3ywFEa\u002B0BICPJXMzEKcMmSZkFItuGdpys/BGrfuPHZmaJV1bWvKNcDpBDU5BmO39iMrthOLQ==",
+  "databaseSignature": "UOOO3niobhmqo7L5CmgW4ezNS5kNBbJEGrQ2AEEnuw2wiyM3kfP\u002BmAY4A7l8s8hcflFYHagD26uaDWTt3sakSA=="
 }
