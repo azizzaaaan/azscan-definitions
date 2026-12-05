@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.94.0",
-  "defsVersion": "2026.12.05.65",
-  "notes": "Four new readers. LEDGER now reads Excel binary workbooks (.xlsb) and their Excel 4.0 macro sheets. BRINE reads Python pickles in machine-learning models (PyTorch, joblib, NumPy, scikit-learn) and flags ones that run programs, connect out or touch files when loaded; 1,643 real pickles on a test PC, 0 flagged. DOGTAG reads the build information Go and Rust programs carry (toolchain, every library and version) and flags programs built with known password-stealing or code-injection libraries; X-Ray shows it, including for Go programs over 32 MB; 65,634 programs read (66 Go, 581 Rust), 0 flagged. GHOSTINK finds code hidden in invisible Unicode (variation selectors as in GlassWorm, tag characters, Hangul fillers, zero-width bits) and decodes it; 498,036 code files read, 0 flagged. Also fixes an old Go marker test that never matched.",
+  "programVersion": "1.95.0",
+  "defsVersion": "2026.12.05.66",
+  "notes": "AI assistants and code editors. FORGEWATCH now reads the settings of AI coding assistants (Claude Code and Claude Desktop, Cursor, Windsurf, Gemini, Codex, Cline, VS Code and Kiro MCP files) and judges every tool server, hook, status-line command and key helper they start by themselves, the same way as build events and install scripts. A project can carry these files, and opening it in the assistant starts them. GHOSTINK now also reads AI instruction files (CLAUDE.md, AGENTS.md, .cursorrules, .mdc rules, copilot-instructions, SKILL.md, prompt files) and finds instructions hidden in invisible Unicode that the assistant reads but editors do not show. Quick scans now include the assistants\u0027 own settings and every installed editor extension\u0027s manifest and starting script (VS Code, Cursor, Windsurf, Antigravity, Trae, Kiro). X-Ray lists what an assistant settings file starts. azscan-cli extensions lists and scans editor extensions. On a test PC: 22,137 project, settings and instruction files read (25 tool servers and 30 hooks among them), 0 flagged; 34 editor extensions scanned, 0 flagged.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "eb05332e3ba9f4790717ec61f64927cef01f38cd58f8839cd37340bcb18c143c",
+  "defsSha256": "10e6144e3c56e1c760dad5ec139ef8ca668bbb5594ce95c5d612a78734dcbe55",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "C786E04BA5FEECA98B0F6ADFB10B7309A65197E01FF38565F3209E3CE930948D",
+  "programSha256": "EFFE12BA07DF8B4577D27C4381A59EBBF732723A6FCF9C8D22E5D2D795B760E7",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "F477A5EFDB47C24604EB58A5AB9354D953BA1E0DF87C8DB1716BA3DC020334DD",
+  "programSha256Demo": "5E71220C771C0C7C65AF2C2DA916DF6CF2E359B7FB345E4FD445BC5667B47486",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "xBr75PsaC\u002B1wXdPTsf2kSnkLKQEboDFTsj/fA8rI6bQSgR6VYlbZGGrtOjg8DpOHnC1KonTPQsea/9jzpIeKSg==",
-  "databaseSignature": "aeTwgjnvqfbGdE5hgHftymMZkPAsDj536qdem9/YT4jIxmm5xCaqNmdrLWAsVrYOPRybYemRi4uJPQ5f5eHQgg=="
+  "signature": "bcWRcV4EEEfAchnMe3wxdQaKZVF4ns4rcS9rHGIU6nXBu/TDu2p8Vt\u002BAetrLq3kMey04C6bqzQwtJhFYHAmVCQ==",
+  "databaseSignature": "0H56fpn539mCtAnx3YL7uw9mnfLDGyWZuGxTrp2y4YJEQikeEfX3JBJ3jnwnBstlovOqkOvzVVhCf057SFHZBg=="
 }
