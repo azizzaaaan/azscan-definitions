@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.22.0",
-  "defsVersion": "2026.12.05.93",
-  "notes": "CHANGELING: finds signed .NET programs made to load someone else\u0027s library first: a program\u0027s .exe.config or machine.config that names an AppDomainManager or switches .NET event tracing off, a runtimeconfig.json start hook kept where anyone can write, and the same done with variables for the account or the PC. Startup entries are judged on the config of the program they start.",
+  "programVersion": "2.23.0",
+  "defsVersion": "2026.12.05.94",
+  "notes": "Faster rule engine: rules that can no longer hold skip their regular expressions, expressions need every text they match on, and the file\u0027s text is copied into a reused buffer. Same findings; Downloads scan 10% less processor time.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "322c93e210e4ffd31c411fe369f4bc2c46e4fa217f30a10bd8e9e61609128482",
+  "defsSha256": "c32a0d8e55cfc554055abbf24f43a444b7aad5248d3076fd6ce949b2057710db",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "3FBCA35CF5260B60D79FE3238E1522566293F2E4A6DA279E8FA6CB40822A4059",
+  "programSha256": "93FC5FC261942EE6AE00C290967473413E8F0D39F842E611F994F6E9F44934A9",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "EB25843B17580D65F3C81C0324C8C3F4475D4365540C3BDD2C03CCAF0006EC33",
+  "programSha256Demo": "24EC9370643885231E40A8AE55AF1009A683F8B751695323252B2C215A87909A",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "iDjaPyuM4gSQh37ypg86tqJy0CgKNDVDBDKeh2h9a9ZTNrfzLYsu8DkisS9l065ezpCgKnkKIa4XRNp77Mf\u002Bpg==",
-  "databaseSignature": "FbGPvb/4ym/C00LUajiYpHMAeBuG4PIjvXzBbE/6wPym6qw3lPlMLmX8YwQASiXBDnOluLkk4TTa9rHR1HY06w=="
+  "signature": "\u002B0kGRQdbpMWB5rSWBGUmOm6XXr8sVNpZefJP5vxH7PqGmNd4hD7sh2\u002BOvCVMtylvDK1v/o5QJsxV59ouKGL8zg==",
+  "databaseSignature": "i15kkuFPwSsF1JuKGRsAgDQTAq/l5xvvKmX6bbcTcc\u002B6UD8ERRj3nimRTb01Rf4eUZIuaXpCsszIvc/xs\u002B7/Dw=="
 }
