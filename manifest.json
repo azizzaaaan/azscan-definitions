@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.11.0",
-  "defsVersion": "2026.12.05.82",
-  "notes": "MOSAIC: QR codes drawn without a picture (table cells, block characters, braille, SVG, PDF shapes, Word tables, pictures cut apart) are drawn back and read",
+  "programVersion": "2.12.0",
+  "defsVersion": "2026.12.05.83",
+  "notes": "HOTLINE: callback phishing (call this number to cancel the charge) in mail, Outlook files, PDFs and Office files, including disguised phone numbers",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "02853301f459b23c439584509bb0f765ad98ee3672d1c2c846c76a00c7a5e70d",
+  "defsSha256": "d121e95c873331ee4314e5c2f4a5d087b52662168c60c06fe71758aadc9c846d",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "DD1A8CF6112C4D070DE2343108581309EF6CB7366A1E1E9D8D1929D2DE36E474",
+  "programSha256": "ED6C685735EE69CBD326BC8BD25466C14F1D7B9112FAB9850767F39AE1DB05B7",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "3D5340FFF753902FB16DC32C06DEFFB1F0F103448AFF641D35AB36C8D0E03CB7",
+  "programSha256Demo": "4198393F7861C3BE545815681FDD5825316C934B70960B6A4F0CB6C74BED6537",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "EOtGyWy3PYxWi6cTTvJjXAF4i3oUVzW5bjRsQ9TFES1/wiZ\u002BUlVtLLaAvoixUgkseJmo/RlvVIIua6fBjSKwVg==",
-  "databaseSignature": "MjDlrRdG632tef3/1Lqgred2E0H3bpk/2EsfBJaX6PWabMeljcKqxlpNyI2gq1tYzxOiQQVdIYXj00MIsDGKnQ=="
+  "signature": "kmA6YJhG7ycvYWgLi9CgolLnP2\u002BLUUmoqNO7P/YI1w9zYOFXp3XLR8Xe9QlaYrpc/mRnkbgx2kk0yK7GDIieKQ==",
+  "databaseSignature": "visfqZuE460avaH2YUHQtm4UPMqW0Ts1q4p77WMzLDasCOGm5wLySD2qGIuOqNEmbu4QDVw2\u002Bo9O6RsI10HQow=="
 }
