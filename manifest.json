@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.10.0",
-  "defsVersion": "2026.12.05.81",
-  "notes": "QUISHING: AzScan now reads QR codes in mail, PDFs and Word, Excel and PowerPoint files, and warns when a code leads to phishing (a lure like \u0027your password expires, scan this with your phone\u0027). X-Ray shows what each QR code says. Faster picture reading.",
+  "programVersion": "2.11.0",
+  "defsVersion": "2026.12.05.82",
+  "notes": "MOSAIC: QR codes drawn without a picture (table cells, block characters, braille, SVG, PDF shapes, Word tables, pictures cut apart) are drawn back and read",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "553bc9567e8c3d312de9ef6551832e480cfeed75fba8b12f1f7ceea283313213",
+  "defsSha256": "02853301f459b23c439584509bb0f765ad98ee3672d1c2c846c76a00c7a5e70d",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "216091EE5AC0738837B818D01CC8EA8B926C0D3461D0F5F96F7588B93B17F22F",
+  "programSha256": "DD1A8CF6112C4D070DE2343108581309EF6CB7366A1E1E9D8D1929D2DE36E474",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "58770FF19BDF51B819C2A643E588F4366CB28CFC121B91F6C6325A8C3F837FA3",
+  "programSha256Demo": "3D5340FFF753902FB16DC32C06DEFFB1F0F103448AFF641D35AB36C8D0E03CB7",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "glLLlEF5T08S1w8kKLQ01oB2Yni5evzM3tH0XUvcjm7e3o7V5EYV/cRb2BkHz9MqCmGBETn9iQ26wSOntvKLiA==",
-  "databaseSignature": "pDibWwuL\u002Bsj59m3j7pqPic3cUVdiNxjtbtwvLyuAIzhcrG1Til7sMPX90QAxbsbx\u002BKpR5F4Mr5uXy9y0GP7nBA=="
+  "signature": "EOtGyWy3PYxWi6cTTvJjXAF4i3oUVzW5bjRsQ9TFES1/wiZ\u002BUlVtLLaAvoixUgkseJmo/RlvVIIua6fBjSKwVg==",
+  "databaseSignature": "MjDlrRdG632tef3/1Lqgred2E0H3bpk/2EsfBJaX6PWabMeljcKqxlpNyI2gq1tYzxOiQQVdIYXj00MIsDGKnQ=="
 }
