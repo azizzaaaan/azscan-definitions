@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.4.0",
-  "defsVersion": "2026.12.05.75",
-  "notes": "Fewer false alarms from a 2.1-million-file sweep: an MD5-only feed hit is a note unless something else agrees; Windows Search\u0027s own index and Visual Studio\u0027s CMake macro templates are no longer flagged; installer databases may carry programs; the old-document reader can no longer be sent into a 2 GB loop by a damaged header.",
+  "programVersion": "2.5.0",
+  "defsVersion": "2026.12.05.76",
+  "notes": "2.5: scanner hardened by fuzzing (5 runs, 5.7 million damaged files). Damaged ZIP64 records no longer cost up to 164 GB or hide a ZIP\u0027s contents; LZMA dictionaries bounded; cut-off .xz no longer spins; damaged discs bounded; archive entries named like System32 files no longer judged by the real file; each heuristic check isolated.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "822add068518ef5b78c3f77da8f93e322aed0b02b602530650a9024439832f6d",
+  "defsSha256": "cf333380a4d954c7ad462e0fd3e2d0c12753b939ddc458bf7f07d492915fc4f5",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "4A3793714953D283D56E021959EC6B7720200E73141BBC3EE2DC244BE21DF1A9",
+  "programSha256": "53A94B7C5CD95BE1DAFE7170C41EBDB5EB92D2E73739FC3499C487AB800E35E9",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "BE96B6C0DAE819B027B5906BB02F632D8D4F187AEA56B4974A612E30E8B84367",
+  "programSha256Demo": "629120253BE4543C59046F78C804FEF17675C32ADD49B773B03FDFA2B51635B8",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "hqCeSo0/ocPxGomzulwymzLP5gwhaaDQo2qZ8QZSsD\u002BEmClXOq\u002BD5lAMBtKARTcVhrh6mhQQqUnbMFC3qE\u002BsxA==",
-  "databaseSignature": "a3QSNg4s\u002Bj7ZDytfKNLFYgqfCphdacz/CLLZPFbiz1LnxEkR7fjitenMVpURata1Pf6xG1i6bv651DTbEQGRew=="
+  "signature": "ZHnOgTSa6TS7IZxXjAiMIGZJThTSLcGqduKQE61/5n7fmklzs7gTyoppA61yZiU6\u002B8FVGT88TbkwDWi92oNOFQ==",
+  "databaseSignature": "HkSkZvU1o5oeEZnX05VUe9COyxDmp3Qo7iyo4H\u002Bj7TaPkNxWQNTyGV0uMP9cgkG1LaZUIldBYsenlnyjRKwf\u002BQ=="
 }
