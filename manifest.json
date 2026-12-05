@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.9.0",
-  "defsVersion": "2026.12.05.80",
-  "notes": "LETTERBOX: Outlook .msg files read like Outlook shows them (text, page and compressed RTF bodies, attachments, forwarded items); Exploit.Outlook.ReminderLeak (CVE-2023-23397); share links incl. the ! trick (CVE-2024-21413); Windows link handlers (ms-msdt, search-ms, ms-officecmd, ms-appinstaller, mhtml).",
+  "programVersion": "2.10.0",
+  "defsVersion": "2026.12.05.81",
+  "notes": "QUISHING: AzScan now reads QR codes in mail, PDFs and Word, Excel and PowerPoint files, and warns when a code leads to phishing (a lure like \u0027your password expires, scan this with your phone\u0027). X-Ray shows what each QR code says. Faster picture reading.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "481a0afadbec218d7666e54b9bb586bb08d09175fcc21e7034ea586056b1bd67",
+  "defsSha256": "553bc9567e8c3d312de9ef6551832e480cfeed75fba8b12f1f7ceea283313213",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "E53F642D2C73D58270426545F2B3450F3D9C8E4170A810A7EFB50E64FA59EBA0",
+  "programSha256": "216091EE5AC0738837B818D01CC8EA8B926C0D3461D0F5F96F7588B93B17F22F",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "F8E2D2119F5DECF8D2F5E025E84CCF242A9FF1C812A77D7F3BA718C81737BBBA",
+  "programSha256Demo": "58770FF19BDF51B819C2A643E588F4366CB28CFC121B91F6C6325A8C3F837FA3",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "BVkDG70BzGb6ub59uh2JVouGJYwkQdq98RXKEldg0HlXAAKlFHXYsVYvFvKHIhdKVYq0QM5bGkeEwsPlPtbEEw==",
-  "databaseSignature": "qTDBiX38bgBHe4jkpG1GbPOhM85piHWlWx0UbpVazQ9Z41fi6nQOM0zj4d\u002B3gd1v5DnkDZMcCtzhWSa9MK5pjg=="
+  "signature": "glLLlEF5T08S1w8kKLQ01oB2Yni5evzM3tH0XUvcjm7e3o7V5EYV/cRb2BkHz9MqCmGBETn9iQ26wSOntvKLiA==",
+  "databaseSignature": "pDibWwuL\u002Bsj59m3j7pqPic3cUVdiNxjtbtwvLyuAIzhcrG1Til7sMPX90QAxbsbx\u002BKpR5F4Mr5uXy9y0GP7nBA=="
 }
