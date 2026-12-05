@@ -1,13 +1,13 @@
 {
-  "programVersion": "1.97.0",
-  "defsVersion": "2026.12.05.68",
-  "notes": "MOONSHINE: Lua loader kits (renamed LuaJIT on Readme.txt) and LuaJIT FFI loaders. STAGEHAND: Godot games whose GDScript adds Defender exclusions or downloads and runs programs (GodLoader); Godot packs shown in X-Ray.",
+  "programVersion": "1.98.0",
+  "defsVersion": "2026.12.05.69",
+  "notes": "TURNCOAT: renamed Python/AutoIt/AutoHotkey/Lua interpreters started on scripts named like pictures or notes (PXA Stealer\u0027s svchost.exe on images.png; AutoIt kits\u0027 Pharmacy.pif on L), from batch/VBS/JS/shortcuts, archives, Run keys and start-up scripts. Archives keep small notes and pictures aside for launchers to be followed to.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "98b139c02eefa897501e46622e55849e7f8f7df5e9f4b476be6656c70d4dcee5",
+  "defsSha256": "2efdaa8a64108ee7d95e93762e7e4941eefa16d4516c261e09d8e37462ceeb9d",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "8B4DC064D904FE23C2F1CA051D83614246080EEB7878DB985713480BEFF972D0",
+  "programSha256": "C02E3FDC58FF9C453277604222E4746B386B7C92D9CD33E61B41E90939CEA718",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "6EA7202C743D64E2741B96BBF15510357618578B2A01DF09B4C158970D98882A",
+  "programSha256Demo": "092F6AC44E2A766014B3189013A0ABCE1CFA66A41F4F2FBC2F347BF3434808A7",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "CTKunec39JCclQ8q9jNiMxD6/g6SbfZ31bEYscXVDgKueOOQl2zkmaHALC5NgtrhPphKLsEHYDjfaxU7aVIWug==",
-  "databaseSignature": "CK7hfFg2BP6SVe7FHzN7ri4NwM1XhE88dPodWdispaSOIVo06jl4b/qo93wLMRyDa54o1DKR/fKByf//M0DoGg=="
+  "signature": "AFAV56Stq\u002B8YSmMuiFGF0qvJLxhK\u002Bl7HZG2c2IWXqG8fj5AYfmSJvRjLNevD/u9xiJ0G/4c6AOCg0n/Pw7fdLQ==",
+  "databaseSignature": "JHJFrZoLBA9byus6HFCmbM99tGu0zcxr2i98uX\u002BXVl01wvOh/SxZz1C/IcjH/HEr8WWvHn7cMbzB7EF8x3Xjuw=="
 }
