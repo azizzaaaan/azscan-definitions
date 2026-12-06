@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.41.0",
-  "defsVersion": "2026.12.06.13",
-  "notes": "Peeler: the base64 and hex searches have no time limit, so a busy scan can no longer end the look for encoded text in a script",
+  "programVersion": "2.42.0",
+  "defsVersion": "2026.12.07.01",
+  "notes": "padding can no longer hide a netcat shell from the rules",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "b40be5750e16b057ade20ceb4bed8d50045710441df9f6bf4ce87aaa147972b6",
+  "defsSha256": "251789ef51a39afd864ac4ec58812da4d991d0876a118c8e4192e38f5b150eb7",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "04ACB3B136FC9107F8E782F3157C7136AACCA6A5A61D6A9D6F567AEB4F63E5F8",
+  "programSha256": "F39B6752746BFA4B7590A52FC9759A1465A59DC00C4FB3E58F44CCA9445A502F",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "948EB15BEAC80A3611E185701CBB70F11C2093A329A1095B1DD419F2DD5E0487",
+  "programSha256Demo": "4433A9B35D434F6B59BC7B15CF9F82889DCE49870C48BA4EE1287D7FB54BC152",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "l2mSsXgXuVqGDHXO35/SkOX64ZjzdmeA9jUxcIzwsPUOtlll1aZi/nSGrJQTzkJ39O7r2EZNwhEzHAmod0YxDQ==",
-  "databaseSignature": "6wOm5VmRx4em2F0fQXy6I6npw3sQ1eSNPm\u002Bui7R8d\u002BAFA8TX1I5DC\u002B\u002BF/ynDmsNLEG5zksmFf/K4IhBvEsAzjQ=="
+  "signature": "8bKUjLbrIYRTlCDIjEIZpK763\u002BH4nQKIRYQRGVOINJVu0ujXzmahFjeY77wUrjs1HA4dxGeOJrLX\u002Bgg/fvBnPw==",
+  "databaseSignature": "NgaH4figeYcylAprh6\u002B63mkCGuWzg8XEbGrODFIn5XKVqX20IEkuQXddQfilrMGa0cj5aMC6uJy9QN9G\u002By6KaQ=="
 }
