@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.29.0",
-  "defsVersion": "2026.12.06.1",
-  "notes": "The unmasker reads long scripts where they are and BONESAW writes its corpus straight into UTF-8: 7% less memory asked for, 2.5% sooner on Downloads, the same findings.",
+  "programVersion": "2.30.0",
+  "defsVersion": "2026.12.06.2",
+  "notes": "A damaged ZIP64 record no longer asks for gigabytes (found by fuzzing); a program\u0027s strings, long lines\u0027 entropy and markup are read without copies: 6-7% less memory asked for, the same findings.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "39bfef787ef3334a2572f5a0633eb0d9212e1247b9abc26172f189e9ce2b4825",
+  "defsSha256": "935dc7fbc928854d17a88b0bccc3d80fe18bd288c6c4ab8d740094d563504d82",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "B29C96CFE59833D828229D2D1B3CDCD7F60FA3FC13ABA9D3625F8766B32C2801",
+  "programSha256": "C1FBF0604E15CFE7FCC4E5AD61302E334D4AB82F8265AAC7EAA66E6D5AD9181E",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "1A458DC8236E24EB6839539700D342866CF6B8701A2D5FDA5BB9F2791A9C5016",
+  "programSha256Demo": "8EF305387D1C18F57634BF99A9B79B828F0338D3E9B6CF3A6012FFC335398A3A",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "O6prENCwmLlK92zUAyDZhs1hP3yhQMemLmSNlprwQ9Qu1DeIQ1KFt\u002BBovD1ksLXVnCR9PlXkyfJLdUIql7NYvQ==",
-  "databaseSignature": "fOVuzxHvAamS6\u002Brqe9bO93G\u002BR6cLMm0H\u002B/ibx2aZpRkK674UuDGwfPGCwoSYsUwPLHjdEGNRTvFKdKTGSkWDMg=="
+  "signature": "JQMNCKpeze0E3wZDAagKo1iagzGK6XanV4CfBugd2apjxQpsugU8RfIQbOBz9lHgtEmQlvMPcqQLYhSTqduJ/Q==",
+  "databaseSignature": "7kkgNwt3TsV\u002Bl/9jTGd2XGn35W1AW\u002BGd6v8/5BtardNirD7hpyatrcGMysLjRCAZ9uf4mZjTtr8vFBZVtfSkhA=="
 }
