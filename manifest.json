@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.36.0",
-  "defsVersion": "2026.12.06.8",
-  "notes": "The markup checks copy a file in lower case only when \u0022\u003Csvg\u0022 comes with \u0022\u003Cscript\u0022: about 1.5% less memory asked for, the same findings.",
+  "programVersion": "2.37.0",
+  "defsVersion": "2026.12.06.9",
+  "notes": "A Java class\u0027s constant pool entries take 16 bytes instead of 32: the pools\u0027 memory is about halved, with the same findings.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "e560c8f6cfe7d88ba25045f25c01e4ae58b73f4e87802028138feb3af017cfdb",
+  "defsSha256": "b3d3f03a66d7da2a07619f3af69f4f511c446c993b7772d6dd31b85cd3677059",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "3F91D935330B3B2FCF8422D22414DC91BCACC562C7B83369C829FF8A23B968C9",
+  "programSha256": "B11592ED112E36B1F7342DBA7A86D67A877D4676A0DD85216177BE88EB3F1355",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "29AC24B5AD85726418B38EF6DC98276790B1F40E83614405B6989D4B7CFB942C",
+  "programSha256Demo": "BB50CC2F2D633EEB0C65227ED5CAEAFDCEAE4AFFE56D987081EC4118E99A194B",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "yqbyBuYH3BI5XPVi9HqAeOuUo3cAMbLmBe\u002BCEABNKfdLpoctGR22y8iZF8sZRsc2mRll1uhBtJ2zi6Y3Sly/Rw==",
-  "databaseSignature": "KgqGeHYBKY3FfRuxNuaZxL1FpEW2uYxKWdznufij5wAs7mw6mlhZ\u002B1n1oENiivA\u002BAh2Nm7i5uvhF6R87XGeMNw=="
+  "signature": "Q92Ws479Bvf/R4jy5twgIMFgGB1nTItIwueyaEgOclr01J0K4J6V\u002Be9uTlJQDrL1clgdtgWSIMi7\u002BQyBIyno8g==",
+  "databaseSignature": "LT4j8lUN6pR\u002BEg6jCbEOPGnTKaVzTGpPgi8bWTZrrRYWwOjhfi4N7JSlmHkcpPyGT06T3e53GJUX2NW/39duAw=="
 }
