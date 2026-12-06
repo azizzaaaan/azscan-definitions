@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.27.0",
-  "defsVersion": "2026.12.05.98",
-  "notes": "Scripts searched without a lower-case copy (any script without a case-odd character); archive entry arrays grow with what the stream gives instead of the size a damaged header claims (fixes 2.26\u0027s 420 MB on a damaged 366-byte ZIP).",
+  "programVersion": "2.28.0",
+  "defsVersion": "2026.12.05.99",
+  "notes": "Fixes a scan that never ended on a damaged solid 7-Zip archive (the first failed read now stops the one-pass read); four copies a scan made and did not need are gone (Java names, BONESAW\u0027s corpus and text, the heuristic engine\u0027s joined lower-case text): 11.5% less memory asked for.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "04e308b7dbaff6668e20af7e5742384c148fa10b5e8f7d1d376dea12f1fd3191",
+  "defsSha256": "94106cc389f6f94002e0dc863f72b6aa880beabc2451dc72e68ace14d1711580",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "414B8D20B51A7926FE6971B7F1406BF8323712C422AFB0614116994E8860DF20",
+  "programSha256": "BFCF59FA45A5F61116001005BB9C72AA209CCDC417C152ABCBE52CAC24D015B9",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "C613CC07C313E03A43FCA12CD1CD9CDCA76B7771FA98C5BB9F69C9903CEDE585",
+  "programSha256Demo": "204871B47F1F241D8EBEB84A115924B79F23E58DDF08B41A35BFBA140ED12F93",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "oJcMFgdLw\u002B8/883sjytgzI3wM7e/ZAor7NuEsJLjSLTlCXiJ3XZ4aleYenkGTs4k3s03gd2hgdu5DQ87OjbELQ==",
-  "databaseSignature": "3ImLNZY456frWh/PNlOvjsv7xbO7h7I9It6soyDNEmMYTvh3TPoDHFXAD/6lwrFzgnImeOupUjp\u002BlxVdzhM9YQ=="
+  "signature": "KaoFQTCl1AqzJP4b9C/eZyEb0T\u002B/TlaVLZ59YrSUli\u002BVe4ifwLoAzWaRODtCsrB9bW9mrMWd\u002BBKENjYMZUSKFw==",
+  "databaseSignature": "e4N4eyIoFBIvbvwCyXEHaE2ReTK1ftaViNh2GYxmA6\u002BTvfx8gGZ7Ozyud\u002BE1g8ogG4amXuvNUDv9qKAW2eYXgg=="
 }
