@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.30.0",
-  "defsVersion": "2026.12.06.2",
-  "notes": "A damaged ZIP64 record no longer asks for gigabytes (found by fuzzing); a program\u0027s strings, long lines\u0027 entropy and markup are read without copies: 6-7% less memory asked for, the same findings.",
+  "programVersion": "2.31.0",
+  "defsVersion": "2026.12.06.3",
+  "notes": "Files inside archives are read into text once for every engine, and a jar\u0027s classes through one buffer: 3.5-4% less memory asked for, 7% fewer collections, the same findings.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "935dc7fbc928854d17a88b0bccc3d80fe18bd288c6c4ab8d740094d563504d82",
+  "defsSha256": "587bad630850c9a292b50db1200ad1ac6ca99f7c0260860f53b440e185688961",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "C1FBF0604E15CFE7FCC4E5AD61302E334D4AB82F8265AAC7EAA66E6D5AD9181E",
+  "programSha256": "8D6E7C4CF218B9B5F2AC1EBAFF8F14894C74F94D7B744202C33694E68F906386",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "8EF305387D1C18F57634BF99A9B79B828F0338D3E9B6CF3A6012FFC335398A3A",
+  "programSha256Demo": "E8041E5AED00E332FDDFEC7A7E0C9C9DFAF5AB2BC1F203EB0971A6B39524D058",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "JQMNCKpeze0E3wZDAagKo1iagzGK6XanV4CfBugd2apjxQpsugU8RfIQbOBz9lHgtEmQlvMPcqQLYhSTqduJ/Q==",
-  "databaseSignature": "7kkgNwt3TsV\u002Bl/9jTGd2XGn35W1AW\u002BGd6v8/5BtardNirD7hpyatrcGMysLjRCAZ9uf4mZjTtr8vFBZVtfSkhA=="
+  "signature": "MQb/KaX\u002BQD5u1u5MeLUymKm0HHe7dkcQNGSan8iQqCYXLEIQESyaxFFBX4OwdFA3VMUaeCOCEu8fn0lYAlTR0w==",
+  "databaseSignature": "e80t2n89VIYc0FbBc/\u002ByqolH4YP\u002BoDPSjU1lJEfFYs7ydCsMtoLaDaDOVefjyqKK0UghKS28WJrCztUYbsdtvg=="
 }
