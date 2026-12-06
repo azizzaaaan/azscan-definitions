@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.28.0",
-  "defsVersion": "2026.12.05.99",
-  "notes": "Fixes a scan that never ended on a damaged solid 7-Zip archive (the first failed read now stops the one-pass read); four copies a scan made and did not need are gone (Java names, BONESAW\u0027s corpus and text, the heuristic engine\u0027s joined lower-case text): 11.5% less memory asked for.",
+  "programVersion": "2.29.0",
+  "defsVersion": "2026.12.06.1",
+  "notes": "The unmasker reads long scripts where they are and BONESAW writes its corpus straight into UTF-8: 7% less memory asked for, 2.5% sooner on Downloads, the same findings.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "94106cc389f6f94002e0dc863f72b6aa880beabc2451dc72e68ace14d1711580",
+  "defsSha256": "39bfef787ef3334a2572f5a0633eb0d9212e1247b9abc26172f189e9ce2b4825",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "BFCF59FA45A5F61116001005BB9C72AA209CCDC417C152ABCBE52CAC24D015B9",
+  "programSha256": "B29C96CFE59833D828229D2D1B3CDCD7F60FA3FC13ABA9D3625F8766B32C2801",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "204871B47F1F241D8EBEB84A115924B79F23E58DDF08B41A35BFBA140ED12F93",
+  "programSha256Demo": "1A458DC8236E24EB6839539700D342866CF6B8701A2D5FDA5BB9F2791A9C5016",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "KaoFQTCl1AqzJP4b9C/eZyEb0T\u002B/TlaVLZ59YrSUli\u002BVe4ifwLoAzWaRODtCsrB9bW9mrMWd\u002BBKENjYMZUSKFw==",
-  "databaseSignature": "e4N4eyIoFBIvbvwCyXEHaE2ReTK1ftaViNh2GYxmA6\u002BTvfx8gGZ7Ozyud\u002BE1g8ogG4amXuvNUDv9qKAW2eYXgg=="
+  "signature": "O6prENCwmLlK92zUAyDZhs1hP3yhQMemLmSNlprwQ9Qu1DeIQ1KFt\u002BBovD1ksLXVnCR9PlXkyfJLdUIql7NYvQ==",
+  "databaseSignature": "fOVuzxHvAamS6\u002Brqe9bO93G\u002BR6cLMm0H\u002B/ibx2aZpRkK674UuDGwfPGCwoSYsUwPLHjdEGNRTvFKdKTGSkWDMg=="
 }
