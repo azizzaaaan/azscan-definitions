@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.34.0",
-  "defsVersion": "2026.12.06.6",
-  "notes": "SANDWORM and MOONSHINE share the heuristics\u0027 text and the Lua check copies nothing: about 3% less memory asked for, the same findings.",
+  "programVersion": "2.35.0",
+  "defsVersion": "2026.12.06.7",
+  "notes": "GHOSTINK reads a file\u0027s bytes for hidden-character runs before decoding it: about 2% less memory asked for, the same findings.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "60bbf47670424d2020982b64310f853422fd2b607af516e980b5ed83f7f48250",
+  "defsSha256": "e1e6442131300565357c134434b5f4bd62c734387b9ae0db0528b5b577eab343",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "A2398E278B8AC12FD4F85FC5D0BBEDB0040CBFA34F92C4ECC465B1FEC24D980A",
+  "programSha256": "97F78D44FC20A554184B355ADF0A65F0EAD003C68C6679F54A589F7552C8CC54",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "0D4330C6BB8F8F24801D45F8FE1865756275A97BDE686C655DCB2E219F7AB05B",
+  "programSha256Demo": "268F83EEFB7CD7245AB61CA150839373A1F98723A15786D8D2C7548ECE6126FE",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "qKzpgOy\u002B6hgDLJWE11zD5ICrRPu3wJxY/6YMYRBrVllBFq2bjvHdOVD9247DnNV6sUslD/7h6xeIIKfdB2ag9g==",
-  "databaseSignature": "GjJ2sGB0Z/YlMW/w7Y8\u002B/ITjoNGsvuX6B6wTxMOMxtHwUMAHXEUZEUyVJ9VH2CRSq8y09/cyvWZUJS2ev2GWCA=="
+  "signature": "w1wvfi3qVx\u002BGvZF\u002BgvCbFcG8l6YN4LnE4\u002BrJIS8p\u002B1OYSRVfA19hUi7Rzf4QRnoMKeeczXH4JJDnL7RpyOunQA==",
+  "databaseSignature": "JgFJTHjRRnW0f\u002B77a0D/4cXO5uYoR2X7I/jEM0QqIaIFRZY2qz0nNAO23Wu/fGuxd6RbW/jK5hN9iNYtvh\u002BaGQ=="
 }
