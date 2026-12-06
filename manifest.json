@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.25.0",
-  "defsVersion": "2026.12.05.96",
-  "notes": "Less memory asked for while scanning, and faster: the rule engine\u0027s match table reused per thread, small regex buffers kept, markup marks found in the bytes, BONESAW\u0027s corpus lower-cased as written, a file\u0027s text made once. Same findings; command-line scans 7.5-10% less CPU.",
+  "programVersion": "2.26.0",
+  "defsVersion": "2026.12.05.97",
+  "notes": "Fewer full garbage collections: the rules\u0027 larger text buffers kept in a 48 MB bank, plain-ASCII scripts searched without a lower-case copy, archive sweep buffers no bigger than the file, archive entries read into an array made once. Same findings; a third fewer full collections with the command-line scanner\u0027s settings, 15% fewer with the app\u0027s.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "b45577ae80cdf93909a12b2029310f4e6ee1b354e606dd521fec2043ed374abf",
+  "defsSha256": "933ac14342b255b27783465d59407bdb69a3b2af444b97c8d7788aacea51be7c",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "8C3D07D0C40E6094707E110EA33B3BA916C8FEB381DD6BAB357C720C91CA5E59",
+  "programSha256": "1AB5534B65F4D2224E8A82C2E3FB9D1788E58FBBE161E2DC9CB90C15E7B3E291",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "824FBFF6FD2E9A533146C482295BA0F20B05D61E181C76C3E955ED0046FAEE9D",
+  "programSha256Demo": "9A4D770C3FBC3F9DEDBC9EE7A6733D93D8C2DCEAA9F91D82595F4C1B74064167",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "yrxcPW5ro7lvStPUtJdgsj3wJoVk6T9h2Qo7mcswf3K0\u002BRCqh6ejPmhAES/X9inQpoVFxVptkc24dJFTrNfdww==",
-  "databaseSignature": "/1RdFegm2KvleWyL77sbXvFIQW1fCCSBnP92DHsZaq6ablHVSkhxaH3YSHAeMmov/d29QNdXX4/KtPU02Kx4wQ=="
+  "signature": "yOTWTehzktModoYD/Y1OjRb1V7CR/aGinZ9tKcsfk6XGSYRFm0nrQPuidI81NGmZKfhPCIjehg0\u002B8IS\u002BVbgf9A==",
+  "databaseSignature": "1HfAsRJQD/OgAHIcmMCTg4JU\u002BFsNjYtgFdlb3nQuVy11dguJPGqsoaHT/4Oa2pPayzUCC6SGEbQZzjsJfagERQ=="
 }
