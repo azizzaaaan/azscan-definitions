@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.33.0",
-  "defsVersion": "2026.12.06.5",
-  "notes": "IRONFANG\u0027s text bank has room for the largest buffer: 10-11.5% less memory asked for, 14-16% fewer full collections, Downloads scanned 8% sooner, about 5-7% more average memory during a scan, the same findings.",
+  "programVersion": "2.34.0",
+  "defsVersion": "2026.12.06.6",
+  "notes": "SANDWORM and MOONSHINE share the heuristics\u0027 text and the Lua check copies nothing: about 3% less memory asked for, the same findings.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "9bf45a1d6408280bf8a894d260fd7454904521d0621576cbab91c39b90ce926f",
+  "defsSha256": "60bbf47670424d2020982b64310f853422fd2b607af516e980b5ed83f7f48250",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "72732E08517AA6BB6015823F84F0042062089F7F028CD7FE95D925FA56964F80",
+  "programSha256": "A2398E278B8AC12FD4F85FC5D0BBEDB0040CBFA34F92C4ECC465B1FEC24D980A",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "9469243B4239F383D59357A96B84BEF81FE699685F90AF27655CADE195CF5415",
+  "programSha256Demo": "0D4330C6BB8F8F24801D45F8FE1865756275A97BDE686C655DCB2E219F7AB05B",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "EjNGc5hrzxHEdc1QxDWClj9J7OhPvLtpquAM8ZEG6rTqhjojL/VsqbdACTG4Od76BwiGKHThKp3RJ2isd3aLlw==",
-  "databaseSignature": "/krQCWJASE2\u002BuOHfq1pmC/5XqPm942NlgJh2CIHeiV1JZNwAQPdYI193Cv1MrgRuRGWp9qPyXg6C5Ns/f5SN8A=="
+  "signature": "qKzpgOy\u002B6hgDLJWE11zD5ICrRPu3wJxY/6YMYRBrVllBFq2bjvHdOVD9247DnNV6sUslD/7h6xeIIKfdB2ag9g==",
+  "databaseSignature": "GjJ2sGB0Z/YlMW/w7Y8\u002B/ITjoNGsvuX6B6wTxMOMxtHwUMAHXEUZEUyVJ9VH2CRSq8y09/cyvWZUJS2ev2GWCA=="
 }
