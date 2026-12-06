@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.37.0",
-  "defsVersion": "2026.12.06.9",
-  "notes": "A Java class\u0027s constant pool entries take 16 bytes instead of 32: the pools\u0027 memory is about halved, with the same findings.",
+  "programVersion": "2.38.0",
+  "defsVersion": "2026.12.06.10",
+  "notes": "The SVG check is now prepared only for files that could be SVG documents from their start: about 1% less memory asked for, with the same findings.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "b3d3f03a66d7da2a07619f3af69f4f511c446c993b7772d6dd31b85cd3677059",
+  "defsSha256": "40b512ab5f58ea1e4537ac1ed809ff8c454021839b948f4248eaa6887ff9adf6",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "B11592ED112E36B1F7342DBA7A86D67A877D4676A0DD85216177BE88EB3F1355",
+  "programSha256": "AE965BFF8FECF2B725B90B8234EC4F4220B86E7524D6845E287BA99F284348C9",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "BB50CC2F2D633EEB0C65227ED5CAEAFDCEAE4AFFE56D987081EC4118E99A194B",
+  "programSha256Demo": "E796E6E617230A9C0DEE0D15CAEB49ED2AC40E84FD266B71E4B2F8962CD02E3B",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "Q92Ws479Bvf/R4jy5twgIMFgGB1nTItIwueyaEgOclr01J0K4J6V\u002Be9uTlJQDrL1clgdtgWSIMi7\u002BQyBIyno8g==",
-  "databaseSignature": "LT4j8lUN6pR\u002BEg6jCbEOPGnTKaVzTGpPgi8bWTZrrRYWwOjhfi4N7JSlmHkcpPyGT06T3e53GJUX2NW/39duAw=="
+  "signature": "z7xbooS0PmERQR4h4OFYsHQzduyHpOeKDGfyDQiY1n1\u002BbAwrPbLM976bRlsvJK18X23ncGb1W3L24uGQMkhERA==",
+  "databaseSignature": "okhlH5Fdrhh1o21s1RDxXGIycpujYpKkEZUk2\u002BuwAcC7Sr32KAYmG48r\u002B3ptpvlkaWgwNei0VVU2S/dXRFiQZw=="
 }
