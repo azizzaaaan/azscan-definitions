@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.40.0",
-  "defsVersion": "2026.12.06.12",
-  "notes": "Heuristics: no time limits on the 28 script and document searches (two on NonBacktracking); a padded script can no longer hide a wiped Security log",
+  "programVersion": "2.41.0",
+  "defsVersion": "2026.12.06.13",
+  "notes": "Peeler: the base64 and hex searches have no time limit, so a busy scan can no longer end the look for encoded text in a script",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "2dc85ee9c89fdf6a902e601f9116a3f10c2fbe347be7cad0aff2f53b02b93ce8",
+  "defsSha256": "b40be5750e16b057ade20ceb4bed8d50045710441df9f6bf4ce87aaa147972b6",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "EBCF1D4B084631564086ED81EB4B8708E232A2D50199494560299473AC20C76F",
+  "programSha256": "04ACB3B136FC9107F8E782F3157C7136AACCA6A5A61D6A9D6F567AEB4F63E5F8",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "0482CB05E67CBC5DCD7850DD9859BEC57D23C3F4247F202820EE50199461F476",
+  "programSha256Demo": "948EB15BEAC80A3611E185701CBB70F11C2093A329A1095B1DD419F2DD5E0487",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "7hO\u002BuEuq\u002BEifSlbJr6pHGT9g1yYPQbdsadHqqojwWTfq51gvadwXU\u002BvQQyccLhYZcbGKgwfdg\u002BvT9pjJT27QZg==",
-  "databaseSignature": "8wlcu1jP96a6bPEHhBMO1ie4AajLKRvRySLvjLoI0m1gm4VoLOcLz4z6OI/uIHgHV1lt74aROVwJgLfsIfZUmg=="
+  "signature": "l2mSsXgXuVqGDHXO35/SkOX64ZjzdmeA9jUxcIzwsPUOtlll1aZi/nSGrJQTzkJ39O7r2EZNwhEzHAmod0YxDQ==",
+  "databaseSignature": "6wOm5VmRx4em2F0fQXy6I6npw3sQ1eSNPm\u002Bui7R8d\u002BAFA8TX1I5DC\u002B\u002BF/ynDmsNLEG5zksmFf/K4IhBvEsAzjQ=="
 }
