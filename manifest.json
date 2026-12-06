@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.38.0",
-  "defsVersion": "2026.12.06.10",
-  "notes": "The SVG check is now prepared only for files that could be SVG documents from their start: about 1% less memory asked for, with the same findings.",
+  "programVersion": "2.39.0",
+  "defsVersion": "2026.12.06.11",
+  "notes": "The hard-coded address checks (Tor, IP:port, paste and tunnel hosts, Bitcoin) can no longer give up under load, and one can no longer stop the others.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "40b512ab5f58ea1e4537ac1ed809ff8c454021839b948f4248eaa6887ff9adf6",
+  "defsSha256": "87c03bef2e39a3bf538e0cb6adcaa0c689ad74452f0f86f1a4a9e483ebe303f4",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "AE965BFF8FECF2B725B90B8234EC4F4220B86E7524D6845E287BA99F284348C9",
+  "programSha256": "F2DC055FA3A16C81DAD8F7C59B3C4F3395D490B5F4114B6199AA0D156C35EDAD",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "E796E6E617230A9C0DEE0D15CAEB49ED2AC40E84FD266B71E4B2F8962CD02E3B",
+  "programSha256Demo": "608564B74636D9921F4E976ED3875EAF493BF5E676FF2640839A286C250B1B2B",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "z7xbooS0PmERQR4h4OFYsHQzduyHpOeKDGfyDQiY1n1\u002BbAwrPbLM976bRlsvJK18X23ncGb1W3L24uGQMkhERA==",
-  "databaseSignature": "okhlH5Fdrhh1o21s1RDxXGIycpujYpKkEZUk2\u002BuwAcC7Sr32KAYmG48r\u002B3ptpvlkaWgwNei0VVU2S/dXRFiQZw=="
+  "signature": "daFgPzLR3OAJ25hOloKxBsBM0fqH58GCCieW8GXhACLY2orzhVreE\u002BjRe7qEZ18976tP6d7g4iFl0nYsg78hsA==",
+  "databaseSignature": "FcwutQoMtteR60gXMXsXs\u002BkrTDlYABbz/KUMdshvsrpGotmN0c9D2D9PGeAbxOz\u002BveDeUK9T4xpulMojZudEIw=="
 }
