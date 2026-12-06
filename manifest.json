@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.39.0",
-  "defsVersion": "2026.12.06.11",
-  "notes": "The hard-coded address checks (Tor, IP:port, paste and tunnel hosts, Bitcoin) can no longer give up under load, and one can no longer stop the others.",
+  "programVersion": "2.40.0",
+  "defsVersion": "2026.12.06.12",
+  "notes": "Heuristics: no time limits on the 28 script and document searches (two on NonBacktracking); a padded script can no longer hide a wiped Security log",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "87c03bef2e39a3bf538e0cb6adcaa0c689ad74452f0f86f1a4a9e483ebe303f4",
+  "defsSha256": "2dc85ee9c89fdf6a902e601f9116a3f10c2fbe347be7cad0aff2f53b02b93ce8",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "F2DC055FA3A16C81DAD8F7C59B3C4F3395D490B5F4114B6199AA0D156C35EDAD",
+  "programSha256": "EBCF1D4B084631564086ED81EB4B8708E232A2D50199494560299473AC20C76F",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "608564B74636D9921F4E976ED3875EAF493BF5E676FF2640839A286C250B1B2B",
+  "programSha256Demo": "0482CB05E67CBC5DCD7850DD9859BEC57D23C3F4247F202820EE50199461F476",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "daFgPzLR3OAJ25hOloKxBsBM0fqH58GCCieW8GXhACLY2orzhVreE\u002BjRe7qEZ18976tP6d7g4iFl0nYsg78hsA==",
-  "databaseSignature": "FcwutQoMtteR60gXMXsXs\u002BkrTDlYABbz/KUMdshvsrpGotmN0c9D2D9PGeAbxOz\u002BveDeUK9T4xpulMojZudEIw=="
+  "signature": "7hO\u002BuEuq\u002BEifSlbJr6pHGT9g1yYPQbdsadHqqojwWTfq51gvadwXU\u002BvQQyccLhYZcbGKgwfdg\u002BvT9pjJT27QZg==",
+  "databaseSignature": "8wlcu1jP96a6bPEHhBMO1ie4AajLKRvRySLvjLoI0m1gm4VoLOcLz4z6OI/uIHgHV1lt74aROVwJgLfsIfZUmg=="
 }
