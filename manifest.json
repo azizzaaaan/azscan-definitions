@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.31.0",
-  "defsVersion": "2026.12.06.3",
-  "notes": "Files inside archives are read into text once for every engine, and a jar\u0027s classes through one buffer: 3.5-4% less memory asked for, 7% fewer collections, the same findings.",
+  "programVersion": "2.32.0",
+  "defsVersion": "2026.12.06.4",
+  "notes": "Archive entries are read through one borrowed buffer instead of a new 80 KB one each: 3.4-4.5% less memory asked for, 14% fewer collections with the app\u0027s settings, the same findings.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "587bad630850c9a292b50db1200ad1ac6ca99f7c0260860f53b440e185688961",
+  "defsSha256": "f774ba71a3f7645ce9e9379eb3b19d02f1419623c59ba12328d008254e9ab9f4",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "8D6E7C4CF218B9B5F2AC1EBAFF8F14894C74F94D7B744202C33694E68F906386",
+  "programSha256": "D26C21FF1FB6F7BA014EEF1E20F33970AC669098CDB8CD10186D084A07C5379D",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "E8041E5AED00E332FDDFEC7A7E0C9C9DFAF5AB2BC1F203EB0971A6B39524D058",
+  "programSha256Demo": "25BCE7A1117AD3D5E35522AA8BF2C64AD6468BA9542D9B8417767BA16C30BCC5",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "MQb/KaX\u002BQD5u1u5MeLUymKm0HHe7dkcQNGSan8iQqCYXLEIQESyaxFFBX4OwdFA3VMUaeCOCEu8fn0lYAlTR0w==",
-  "databaseSignature": "e80t2n89VIYc0FbBc/\u002ByqolH4YP\u002BoDPSjU1lJEfFYs7ydCsMtoLaDaDOVefjyqKK0UghKS28WJrCztUYbsdtvg=="
+  "signature": "6FsJtP3flfnugsnochZOw9SudA54uJtk\u002BeSFRrumEmLGXwmrQ\u002BRlf/EFg/z5474cie9LTsL0RjDVnvZJvhrY6Q==",
+  "databaseSignature": "gowU6njkhDY6pGUIF4XCtnImj6vWtNev7ARdqcpBnPwYSRY3ExLqhVQUlYwFi6B0C4hDwgcMHhOakj6R1jbVbw=="
 }
