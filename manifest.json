@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.32.0",
-  "defsVersion": "2026.12.06.4",
-  "notes": "Archive entries are read through one borrowed buffer instead of a new 80 KB one each: 3.4-4.5% less memory asked for, 14% fewer collections with the app\u0027s settings, the same findings.",
+  "programVersion": "2.33.0",
+  "defsVersion": "2026.12.06.5",
+  "notes": "IRONFANG\u0027s text bank has room for the largest buffer: 10-11.5% less memory asked for, 14-16% fewer full collections, Downloads scanned 8% sooner, about 5-7% more average memory during a scan, the same findings.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "f774ba71a3f7645ce9e9379eb3b19d02f1419623c59ba12328d008254e9ab9f4",
+  "defsSha256": "9bf45a1d6408280bf8a894d260fd7454904521d0621576cbab91c39b90ce926f",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "D26C21FF1FB6F7BA014EEF1E20F33970AC669098CDB8CD10186D084A07C5379D",
+  "programSha256": "72732E08517AA6BB6015823F84F0042062089F7F028CD7FE95D925FA56964F80",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "25BCE7A1117AD3D5E35522AA8BF2C64AD6468BA9542D9B8417767BA16C30BCC5",
+  "programSha256Demo": "9469243B4239F383D59357A96B84BEF81FE699685F90AF27655CADE195CF5415",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "6FsJtP3flfnugsnochZOw9SudA54uJtk\u002BeSFRrumEmLGXwmrQ\u002BRlf/EFg/z5474cie9LTsL0RjDVnvZJvhrY6Q==",
-  "databaseSignature": "gowU6njkhDY6pGUIF4XCtnImj6vWtNev7ARdqcpBnPwYSRY3ExLqhVQUlYwFi6B0C4hDwgcMHhOakj6R1jbVbw=="
+  "signature": "EjNGc5hrzxHEdc1QxDWClj9J7OhPvLtpquAM8ZEG6rTqhjojL/VsqbdACTG4Od76BwiGKHThKp3RJ2isd3aLlw==",
+  "databaseSignature": "/krQCWJASE2\u002BuOHfq1pmC/5XqPm942NlgJh2CIHeiV1JZNwAQPdYI193Cv1MrgRuRGWp9qPyXg6C5Ns/f5SN8A=="
 }
