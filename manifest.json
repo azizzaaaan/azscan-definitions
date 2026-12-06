@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.35.0",
-  "defsVersion": "2026.12.06.7",
-  "notes": "GHOSTINK reads a file\u0027s bytes for hidden-character runs before decoding it: about 2% less memory asked for, the same findings.",
+  "programVersion": "2.36.0",
+  "defsVersion": "2026.12.06.8",
+  "notes": "The markup checks copy a file in lower case only when \u0022\u003Csvg\u0022 comes with \u0022\u003Cscript\u0022: about 1.5% less memory asked for, the same findings.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "e1e6442131300565357c134434b5f4bd62c734387b9ae0db0528b5b577eab343",
+  "defsSha256": "e560c8f6cfe7d88ba25045f25c01e4ae58b73f4e87802028138feb3af017cfdb",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "97F78D44FC20A554184B355ADF0A65F0EAD003C68C6679F54A589F7552C8CC54",
+  "programSha256": "3F91D935330B3B2FCF8422D22414DC91BCACC562C7B83369C829FF8A23B968C9",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "268F83EEFB7CD7245AB61CA150839373A1F98723A15786D8D2C7548ECE6126FE",
+  "programSha256Demo": "29AC24B5AD85726418B38EF6DC98276790B1F40E83614405B6989D4B7CFB942C",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "signature": "w1wvfi3qVx\u002BGvZF\u002BgvCbFcG8l6YN4LnE4\u002BrJIS8p\u002B1OYSRVfA19hUi7Rzf4QRnoMKeeczXH4JJDnL7RpyOunQA==",
-  "databaseSignature": "JgFJTHjRRnW0f\u002B77a0D/4cXO5uYoR2X7I/jEM0QqIaIFRZY2qz0nNAO23Wu/fGuxd6RbW/jK5hN9iNYtvh\u002BaGQ=="
+  "signature": "yqbyBuYH3BI5XPVi9HqAeOuUo3cAMbLmBe\u002BCEABNKfdLpoctGR22y8iZF8sZRsc2mRll1uhBtJ2zi6Y3Sly/Rw==",
+  "databaseSignature": "KgqGeHYBKY3FfRuxNuaZxL1FpEW2uYxKWdznufij5wAs7mw6mlhZ\u002B1n1oENiivA\u002BAh2Nm7i5uvhF6R87XGeMNw=="
 }
