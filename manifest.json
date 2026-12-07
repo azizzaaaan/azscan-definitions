@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.44.0",
-  "defsVersion": "2026.12.07.03",
-  "notes": "Rules written for YARA now read as YARA reads them: xor and base64 strings, more of the pe module, new dotnet and elf modules, rule regexes without a clock. 137 rules from ESET (716 in all).",
+  "programVersion": "2.45.0",
+  "defsVersion": "2026.12.08.01",
+  "notes": "Rules written for YARA: new hash, math, string, time and console modules, dotnet.classes, the whole pe module, and Authenticode signatures read exactly as YARA reads them (all 21 digests).",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "ae6a8f0c58dccf8e36ac152477692ca7237aa651162790ec46f05daf9e90c3b6",
+  "defsSha256": "8e669dcc2e1d7cd35a39802ae3570bc6d4bc79c643abb57ca52e0b0c4cc0d603",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "4167A6D79614D6E2065F9174153ABCB5DC23E644E622C92CF839FAB12366F2D8",
+  "programSha256": "09541F551B58C869180390252FBD353A7F4D31284E850093B930D30E9F5B68F7",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "1E1D456DCF4A5A006675EC2662618CDE76A85C83BA922698A7EDACD462B196F6",
+  "programSha256Demo": "0C97DD1AE182314BA04948EEEDD022A46B3FD8A17B52A0934AFF358D3B9077C9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "XjcFiuGdW6z0GF1FpBnuq59kT2mIJEUe9XErl5Jr2cVQ1B\u002BwV0O7C/fxh6M8EVm4JYYuR1Sjvud6SOaFFqnj4Q==",
-  "databaseSignature": "h6QyUKmtwiXdr3SCZ5PeHKQwAxNif8l/mFBSP2VtVK7UUWQoAOTFx\u002BX3g6LKvxUrus7mJYvGIFd1vfaGnBdLBw=="
+  "signature": "BoYcj4WatotnQgLMYS\u002BMlHUg5farnXHuGNTrOZOFexSGXrTaqdUDfLThF1ICq2\u002BUEVLm9/NcgcSxznXPqb1dYA==",
+  "databaseSignature": "lLhum\u002Bb7DOfq/uL0XdyXTJkbnmlCmlhlhDMRI6xjGzz6qsn5l06B441zIK7jPKMFA1Ub1vAoVQB4FOEfI7hg\u002BQ=="
 }
