@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.50.0",
-  "defsVersion": "2026.12.08.06",
-  "notes": "A repeat scan skips a file only if Windows\u0027 change journal says it has not changed (the CLI cache and the app memory could be fooled), programs scan in about 15% less time, and the app knows its own programs before quarantining.",
+  "programVersion": "2.51.0",
+  "defsVersion": "2026.12.08.07",
+  "notes": "The real-time guard and every kept \u0027already checked\u0027 answer go by Windows\u0027 change journal (a file rewritten with its time put back was missed), and names and look-alike folders no longer shield a program.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "648c64373f247f0dd3c8ed3ad732ba76794e3e42821f5af12e6ad85facc26317",
+  "defsSha256": "5a550aa90abc770adb8b647f05d96fd2927ece37905136d25d676a3c09e3158e",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "014D9017D1225DC23F2628BBFF2CB7DE0D6617C97E440A8B2B20CB5B7FD40349",
+  "programSha256": "DFE8E24CFEEBA9E6DC4F5ECC52988997DB21056B5A62F87A4258E73829C5E7E5",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "992307ECFEAC143617003E98B062BEC3BEC823D21B8E82EB9597EA355A3C9419",
+  "programSha256Demo": "64147A7E04188EA13428711D2CDD92A24C91CB5AA0F51CC19DB782F099A8ACF6",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "ycndChF740J/Rr1ZOpESmhw\u002BLXWjzvpvwmPidCWzt8l\u002BTb05lb44xVmL9L/TrGZ3rKPpWL7zObqCFs89au8IKw==",
-  "databaseSignature": "BPllspVoGEjI5ixIgR\u002BV4GxoyMwzGOO7MooS1fe7VUsUjnSPVHBEKobvYKpO0hgoq\u002BVeg9cyixXccwEViTi4gA=="
+  "signature": "XT9kEKJAeQlse0mMVwIZ5AvkucW6hxhwtTfFSRnhJRk9d5G7qPptreWlxwR088WK4A8hbexsFpzu\u002B127MutVew==",
+  "databaseSignature": "C\u002BEk9GjqNhGriu8psj1FyvP1fDICzWqg7gA76C07/SRsG6HQAxj7gnB/1b4XV7NqMd7nQgop7IMRYSCTxXS9Jw=="
 }
