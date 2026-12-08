@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.62.0",
-  "defsVersion": "2026.12.08.18",
-  "notes": "Two things the app did twice at startup are now done once. The rule count on its pages is kept in a small file and counted again only after a new program or definition update; counting it compiled all 1,086 rules (422 ms of processor time and 39 MB in a fresh process, now 47 ms and 3 MB). The Home page reuses the hijack check the app ran when it opened instead of running it again four seconds later (that check takes 330 to 610 ms). The whole app opening did not change beyond run-to-run noise.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.62.0/defs.zip",
-  "defsSha256": "6a48b24db2360a6bb470f59e3970d8989f9363c2670f5f88a55ce017bb270a9e",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.62.0/AzScan.exe",
-  "programSha256": "EC46FA84441B321D8FED2AE0A6C45503D23D72AAF1A37E49039BB408258A1B81",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.62.0/AzScan-Demo.exe",
-  "programSha256Demo": "693A98BC5ABDC8505567004CA0A080B8994E5DFECD34993170848283DBE797E9",
+  "programVersion": "2.63.0",
+  "defsVersion": "2026.12.08.19",
+  "notes": "New engine GRAFT reads registry files (.reg) the way regedit does and judges what importing one would change: Microsoft Defender switched off or told to skip folders, programs set to start with Windows or to run in place of other programs, file types and settings programs taken over (a known way around the administrator prompt), accounts hidden from the sign-in screen, UAC, SmartScreen, the firewall or Office macro warnings turned off, web traffic sent through a proxy elsewhere, and root certificates added. WARDEN uses it when regedit or reg imports a file. Scans, archives and X-Ray all see it. Tested on 12 registry files found on the test PC and on 31 copies of parts of its registry; what that found was fixed before release, including a slow join of long binary values (6.5 s for the 31 copies, now 0.39 s).",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.63.0/defs.zip",
+  "defsSha256": "a7ed74b786602c5e0a3de2cf43eac251c2c6ce48f4beaf8e79db33a3991d7ae4",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.63.0/AzScan.exe",
+  "programSha256": "92C53922D7EC9FAA97D75C177A5DDB9BB1C9B01508A42F9C9916014F1FBC0AD4",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.63.0/AzScan-Demo.exe",
+  "programSha256Demo": "2A2ED5C0F1B0F35E298B3C2566FF348CB8D3162153185905A3F2E2FAC5CA5590",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "ecLB2qVgdF9k2v6cLr8Yy9zDYD15fCIR7BmSipqiMSMBejsnGyjMDUjvDTn4mxkzbmmFpVjsMQig0nHU8gEP4w==",
-  "databaseSignature": "JBxPaRCWP8\u002ByL5X84aUkChe1So5Ml9jrAKCq3wuoE5ZfjlXKVfdVRP6uRdC2G8TmLVlMtR8XMDTnA3OgFNNfNg=="
+  "signature": "VrYlxFfwKLdSGg/N88GS8fcvWUx/Iw1behL6H1j2qEZeCuaer2QbzVD2vo0FGTnL6pcPOedthbdjphesczyIew==",
+  "databaseSignature": "EOs99FTNXI7QQfIkOmNBb1fH\u002B3s0Iww8S/K5OoqoEWsHpYK9Tj3uClXSIaYfIwxhmoWTqccG5MfZbz6/xlL4kA=="
 }
