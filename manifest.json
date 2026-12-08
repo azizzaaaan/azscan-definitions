@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.68.0",
-  "defsVersion": "2026.12.08.24",
-  "notes": "DOCKET reaches WMI persistence: an event consumer makes Windows run a command or a script by itself, as the system, whenever an event happens, and fileless malware keeps itself there. A CommandLineEventConsumer is judged by the command it runs (a bad one is High, a shell or script host is High when bound to an event and Medium otherwise, a program in a folder anyone can write to is Medium); an ActiveScriptEventConsumer is Medium, and High when bound or when its script does something bad. It reads .mof files (only instance of makes a consumer, with MOF string escapes), wmic PATH ... CREATE, and PowerShell Set-WmiInstance, New-CimInstance and [wmiclass] with property assignments. It works in WARDEN (mofcomp compiling a .mof, wmic, PowerShell), in scans and X-Ray of .mof files and scripts, in Office macros and in shortcuts that start wmic. A .mof on another computer is never opened. Tested on the test PC: 1009 .mof and .mfl files including the Windows ones and 3486 scripts, none flagged; the PC has no WMI consumers.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.68.0/defs.zip",
-  "defsSha256": "17f072060bfa397f556799e489d4ba30271d4d1c2fd19f2dab74e50dc6ff9ef7",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.68.0/AzScan.exe",
-  "programSha256": "3491014AEF7A6DECABB8D16575FDF34D21AE310300F8F7E15BDA078226080A96",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.68.0/AzScan-Demo.exe",
-  "programSha256Demo": "E61420D573EC6E9EE8A1634F8ECD3B7B77942B4648D3B28F75CA59F43FCEE3F0",
+  "programVersion": "2.69.0",
+  "defsVersion": "2026.12.08.25",
+  "notes": "DOCKET and GRAFT read three more ways to set something up: a BITS job given a command to run when its transfer ends (bitsadmin /SetNotifyCmdLine, which BITS runs again after every restart), a netsh helper library (netsh add helper), and registry changes written as code, through Python winreg and the .NET Registry class in PowerShell. A BITS notify command is High when it runs something bad and Medium through a shell or from a folder anyone can write to. A netsh helper that is itself in a wrong place is now High. Python OpenKey, CreateKey and SetValueEx and .NET OpenSubKey, CreateSubKey and SetValue are followed through the names keys are kept in; values are read when known before the script runs, and left out otherwise. Scans and X-Ray now read .py and .pyw files; WARDEN reads bitsadmin, netsh and PowerShell commands. Also fixed: a command naming its host by full path hid the script it runs from the script check. Tested on the test PC: 112543 Python and PowerShell files, 650 naming the registry, none flagged.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.69.0/defs.zip",
+  "defsSha256": "f3d72af4e78a67fb5b077ce2b8d64e841ba8fe7f2bab70dc01f437054861bee1",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.69.0/AzScan.exe",
+  "programSha256": "AF3B8F10A40B789A2FA53817FA7917C738A5C4B80A89A1B10E489328B1FF8DDF",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.69.0/AzScan-Demo.exe",
+  "programSha256Demo": "53AB87D4CFAEF2124861AB384480AF7F41F7C92436358A3E12F09D0DF9999737",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "FcFlm2wXSw2nBvVSTfFaeqXfyfOuHfXdLFpN37u0t7QnLKCoIIKhy23w9wbujGYqtdq2vTI7yjAgWx5HbkT3gQ==",
-  "databaseSignature": "a\u002Bdx6n/icumTExP6MbT8/klgpHhtBypbeKr2v06i1WvP6Wd\u002B6nXox9Cnf25H1ASf2kazYYmqZ6JUaO3UnRaWgg=="
+  "signature": "5LOuM4\u002BRssaqGNUI\u002BVos/EGtLfSmwsNwojbHvEbTOxUL8B6AnObEA8rv3mJh00wFQXj9kWgiTOIp5H1g9LA5HA==",
+  "databaseSignature": "kdDpYTMZZuCwNSSaeGUtV1vLxZne34ENXD9r4UcYWdP44MI4i76asgYeKaXwyMJXkDyoRJdaCciy9dff252rQg=="
 }
