@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.46.0",
-  "defsVersion": "2026.12.08.02",
-  "notes": "Rules written for YARA: strings found where YARA finds them (every start, wide expressions, hex alternatives and long jumps), and a fault in .NET\u0027s fast regex engine worked around in the rules and the heuristics.",
+  "programVersion": "2.47.0",
+  "defsVersion": "2026.12.08.03",
+  "notes": "One backtracking time limit per file, shared by all its expressions (a crafted file can no longer cost seconds per expression), and the service-install rule no longer fires on ordinary services from Program Files.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "0539d1ce9f41663c8efcd19244ee7123aaf543965aea81800f3a668574dac695",
+  "defsSha256": "5b0bc0d8898d383ba2877ac165fa61466f7f656f0462988cd1b004327a2c3119",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "3621CDC03B140EA4F3D15561DFC25C92868ADCCE1BCBB1EF6A7DD4D53618AD5C",
+  "programSha256": "E1DFFC4FC118760DD413BA9438344B94D2AB09B31D0C2CABE834F22BD4C73F09",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "11CE28001E3AE05A62E5729F47EA02405514F87F9C42BE4E592C2644094F1BCB",
+  "programSha256Demo": "78F6E5A7C42DD38112478240ABC8D80090D5FB1B7CF0AB40053D7F61D8F2B3DB",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "iK69za\u002BcdthWbjh8XgOPaflhxOIfrlxpaG\u002BPjJyrOIFCLOXWuEr49OKJXFyZk3CqrbQHkxA/JYHj0iIjq9Z9OA==",
-  "databaseSignature": "19sdMdAe1AQUkB/uQjQbEIBbkwYXMZ\u002Bk57Xz5ECf0MCx4IlaKRg4v3GXUQ0i9vkpCAMbBGw28fr\u002Bb\u002BDo1AjD6Q=="
+  "signature": "s4g3qm\u002B71gYmAHn4WFUN1M4H13YkgAp8T2rJae6se9\u002Bw4N\u002BU2Njtzr81\u002BUlOY2jMmJs9gEiK/Zqq9xbSA70f8g==",
+  "databaseSignature": "z6pkdELxxA8z5XQFMxFNfuVMKuENbpiP9DoRx3\u002BAveTl0XDrkEfNRySkY3qmfgF2f6RCmigoI9gVw2MRH0Zkrg=="
 }
