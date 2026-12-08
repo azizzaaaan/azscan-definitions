@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.64.0",
-  "defsVersion": "2026.12.08.20",
-  "notes": "New engine SPLICE reads setup information files (.inf) the way Windows does and judges what installing one would do: registry changes go through the GRAFT rules (Microsoft Defender switched off, programs set to start with Windows, settings weakened), commands run before and after setup (including the known cmstp trick that closes cmstp to run a command past the administrator prompt), scriptlets fetched from the web through scrobj.dll, libraries registered from temporary or public folders, and files copied into the Startup folder. WARDEN uses it when cmstp, or rundll32 with advpack or setupapi, installs an INF. Scans, archives and X-Ray all see it. Tested on 1775 INF files on the test PC, including all of Windows own driver and setup files: none flagged.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.64.0/defs.zip",
-  "defsSha256": "3b9745a24e2000ae694ac8fe62ce57a82dbf7dab2ff730747fbf97f16a9a31f2",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.64.0/AzScan.exe",
-  "programSha256": "756A033D69DAEB0BBA16B81F6C3747D300FA13C05AD25DFC9314B59B4F5F3F1E",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.64.0/AzScan-Demo.exe",
-  "programSha256Demo": "E9DDAEA13FD01F6CDB8DB493112B50CF7681030AB175C6F292643BB1CAD858FE",
+  "programVersion": "2.65.0",
+  "defsVersion": "2026.12.08.21",
+  "notes": "GRAFT now reads registry changes written as commands, not only registry files: reg add and reg delete, the PowerShell registry commands (Set-ItemProperty, New-ItemProperty, New-Item, Set-Item, Remove-ItemProperty, Remove-Item and their short names, with HKLM: drives and Registry:: paths) and RegWrite and RegDelete in VBScript and JScript. Each change is judged by the same rules as a .reg file: Microsoft Defender switched off, programs set to start with Windows, settings programs taken over, protection weakened. Where a script names itself (its own folder, WScript.ScriptFullName, PSCommandPath) its real path is put in, so a script setting itself to start with Windows is judged by where it is. WARDEN judges these commands as they run (reg.exe, PowerShell and cmd); scans and X-Ray judge the scripts that hold them (.bat, .cmd, .ps1, .psm1, .vbs, .js, .wsf, .hta). Tested on 3574 scripts and 289700 JavaScript files on the test PC: none flagged after one fix (a value built from a JavaScript template is no longer judged).",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.65.0/defs.zip",
+  "defsSha256": "9e798848593982d4c7ad66ad224388e2ee440eb18613efc5d1e9278d1b221994",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.65.0/AzScan.exe",
+  "programSha256": "464C9C3C28A78C0AFB173588948E4FF92BFF3CF948DCA393ABE7ED7C6B8250DC",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.65.0/AzScan-Demo.exe",
+  "programSha256Demo": "2A382BE1BD3AC3A7E1D56242D41D53E16B1DC305F38AC352FD77CBD9580FFBC9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "66O5YmvR96EnmfQaZfKFTcduhAY0S\u002BRTf7sFI250JeWEMEwSQih1LArnoqftqIVUHdZhC7r9Tvyj8PH5HNLY5w==",
-  "databaseSignature": "/V/AD6O4kH/ji5vo86Kdftx6XSmIOpb5SzGBkM8I18Ibz/kK/ikNA3ZPFCRoR5OMbeWryUvQNr7t39UYraguAA=="
+  "signature": "UHxTqvw0PjNpmyTJlammawY19vKzqmuAH4a6RwfMZ7MNp9fSAwH/SuZ/WUsByVuCuLYa346fPPcQhE8hZqismw==",
+  "databaseSignature": "n\u002BM69nvN75GyMKv/0Hr7Vy6nZx6S8RO02CoPRorxJMiZW2KWXVzeqTTm0319Nr\u002By1Zmpcy695dbG\u002B56yLau1IA=="
 }
