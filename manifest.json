@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.63.0",
-  "defsVersion": "2026.12.08.19",
-  "notes": "New engine GRAFT reads registry files (.reg) the way regedit does and judges what importing one would change: Microsoft Defender switched off or told to skip folders, programs set to start with Windows or to run in place of other programs, file types and settings programs taken over (a known way around the administrator prompt), accounts hidden from the sign-in screen, UAC, SmartScreen, the firewall or Office macro warnings turned off, web traffic sent through a proxy elsewhere, and root certificates added. WARDEN uses it when regedit or reg imports a file. Scans, archives and X-Ray all see it. Tested on 12 registry files found on the test PC and on 31 copies of parts of its registry; what that found was fixed before release, including a slow join of long binary values (6.5 s for the 31 copies, now 0.39 s).",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.63.0/defs.zip",
-  "defsSha256": "a7ed74b786602c5e0a3de2cf43eac251c2c6ce48f4beaf8e79db33a3991d7ae4",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.63.0/AzScan.exe",
-  "programSha256": "92C53922D7EC9FAA97D75C177A5DDB9BB1C9B01508A42F9C9916014F1FBC0AD4",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.63.0/AzScan-Demo.exe",
-  "programSha256Demo": "2A2ED5C0F1B0F35E298B3C2566FF348CB8D3162153185905A3F2E2FAC5CA5590",
+  "programVersion": "2.64.0",
+  "defsVersion": "2026.12.08.20",
+  "notes": "New engine SPLICE reads setup information files (.inf) the way Windows does and judges what installing one would do: registry changes go through the GRAFT rules (Microsoft Defender switched off, programs set to start with Windows, settings weakened), commands run before and after setup (including the known cmstp trick that closes cmstp to run a command past the administrator prompt), scriptlets fetched from the web through scrobj.dll, libraries registered from temporary or public folders, and files copied into the Startup folder. WARDEN uses it when cmstp, or rundll32 with advpack or setupapi, installs an INF. Scans, archives and X-Ray all see it. Tested on 1775 INF files on the test PC, including all of Windows own driver and setup files: none flagged.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.64.0/defs.zip",
+  "defsSha256": "3b9745a24e2000ae694ac8fe62ce57a82dbf7dab2ff730747fbf97f16a9a31f2",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.64.0/AzScan.exe",
+  "programSha256": "756A033D69DAEB0BBA16B81F6C3747D300FA13C05AD25DFC9314B59B4F5F3F1E",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.64.0/AzScan-Demo.exe",
+  "programSha256Demo": "E9DDAEA13FD01F6CDB8DB493112B50CF7681030AB175C6F292643BB1CAD858FE",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "VrYlxFfwKLdSGg/N88GS8fcvWUx/Iw1behL6H1j2qEZeCuaer2QbzVD2vo0FGTnL6pcPOedthbdjphesczyIew==",
-  "databaseSignature": "EOs99FTNXI7QQfIkOmNBb1fH\u002B3s0Iww8S/K5OoqoEWsHpYK9Tj3uClXSIaYfIwxhmoWTqccG5MfZbz6/xlL4kA=="
+  "signature": "66O5YmvR96EnmfQaZfKFTcduhAY0S\u002BRTf7sFI250JeWEMEwSQih1LArnoqftqIVUHdZhC7r9Tvyj8PH5HNLY5w==",
+  "databaseSignature": "/V/AD6O4kH/ji5vo86Kdftx6XSmIOpb5SzGBkM8I18Ibz/kK/ikNA3ZPFCRoR5OMbeWryUvQNr7t39UYraguAA=="
 }
