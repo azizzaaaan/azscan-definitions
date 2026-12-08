@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.60.0",
-  "defsVersion": "2026.12.08.16",
-  "notes": "A coin miner told everything by its config file is known too: config.json beside the program, or the file named by -c or --config, with a mining pool and a wallet or miner settings. GATEKEEPER reads it for every program set to start with Windows, and LOOKOUT for every unsigned program running outside Windows. Under another name or told to hide its window it is a miner hiding (High); under its own name it is a word, not an alarm.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.60.0/defs.zip",
-  "defsSha256": "2bdcd019103b3b51fca2311b85290284ae20e110b91486326c8de7c25cf47dde",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.60.0/AzScan.exe",
-  "programSha256": "8D90CA4C9B6F9EEEF2F101302B3DEE90724D87F666842528232B64F81C1CFE39",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.60.0/AzScan-Demo.exe",
-  "programSha256Demo": "1E19BB9532AD887786DA83FDD7BC1E1CAD9B91C77A7F4BCA28BDF6B299881882",
+  "programVersion": "2.61.0",
+  "defsVersion": "2026.12.08.17",
+  "notes": "Real-time protection now looks for a coin miner config beside each program it sees start outside Windows (62 to 245 microseconds each). The Home page first look costs less: NIGHTWATCH reads PowerShell script blocks by field order instead of as XML (456 to 146 ms), and BEDROCK asks whether a driver is part of Windows before reading its details (warm look 375 to 531 ms down to 141 to 172 ms).",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.61.0/defs.zip",
+  "defsSha256": "e7258b06e2337fe38503124c0850366661af86c499931d1e25607349e381267d",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.61.0/AzScan.exe",
+  "programSha256": "B674562852EB5F9FC6B01E93D5785A335A2C78DA9D7C743B0831C1579D00FBA9",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.61.0/AzScan-Demo.exe",
+  "programSha256Demo": "5B9FBBC93BEA0A9867DD83FF2E7AEA772EC8A2244A3C36919832D64F0BD3AC3F",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "rTLX8Q11YVbBt0vbHS5cWbop\u002BB4P7qABLTOYF7tzqNkNw67grl5ZPxaN4bMwrr3uJ7GXQVZHkE6aLgwaQ5CKQA==",
-  "databaseSignature": "DLhqHpHozyH8ecO5tFgdPzfvn/DO75ZXhvzA5pej1VclLngOdvQxyRq4zR\u002B5NEV46vxu\u002BBEpawtqr9YX2pf2Ag=="
+  "signature": "yyYatRiA\u002BqMkNSf9penu53wLbCFPooHeNvbGd4jS7rVcpVehv4IvMtUWpxQc9/hU92eGbeze5TtxKUGw9vP94w==",
+  "databaseSignature": "CMWtLu3/CCTZdoAQpA5nSK12\u002B5OF4ftAg\u002BdgM8ClaA4NB5nnPot9jpuFm10aqb8V8tTLWsA2TEUeuoNRy6jUrQ=="
 }
