@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.45.0",
-  "defsVersion": "2026.12.08.01",
-  "notes": "Rules written for YARA: new hash, math, string, time and console modules, dotnet.classes, the whole pe module, and Authenticode signatures read exactly as YARA reads them (all 21 digests).",
+  "programVersion": "2.46.0",
+  "defsVersion": "2026.12.08.02",
+  "notes": "Rules written for YARA: strings found where YARA finds them (every start, wide expressions, hex alternatives and long jumps), and a fault in .NET\u0027s fast regex engine worked around in the rules and the heuristics.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "8e669dcc2e1d7cd35a39802ae3570bc6d4bc79c643abb57ca52e0b0c4cc0d603",
+  "defsSha256": "0539d1ce9f41663c8efcd19244ee7123aaf543965aea81800f3a668574dac695",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "09541F551B58C869180390252FBD353A7F4D31284E850093B930D30E9F5B68F7",
+  "programSha256": "3621CDC03B140EA4F3D15561DFC25C92868ADCCE1BCBB1EF6A7DD4D53618AD5C",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "0C97DD1AE182314BA04948EEEDD022A46B3FD8A17B52A0934AFF358D3B9077C9",
+  "programSha256Demo": "11CE28001E3AE05A62E5729F47EA02405514F87F9C42BE4E592C2644094F1BCB",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "BoYcj4WatotnQgLMYS\u002BMlHUg5farnXHuGNTrOZOFexSGXrTaqdUDfLThF1ICq2\u002BUEVLm9/NcgcSxznXPqb1dYA==",
-  "databaseSignature": "lLhum\u002Bb7DOfq/uL0XdyXTJkbnmlCmlhlhDMRI6xjGzz6qsn5l06B441zIK7jPKMFA1Ub1vAoVQB4FOEfI7hg\u002BQ=="
+  "signature": "iK69za\u002BcdthWbjh8XgOPaflhxOIfrlxpaG\u002BPjJyrOIFCLOXWuEr49OKJXFyZk3CqrbQHkxA/JYHj0iIjq9Z9OA==",
+  "databaseSignature": "19sdMdAe1AQUkB/uQjQbEIBbkwYXMZ\u002Bk57Xz5ECf0MCx4IlaKRg4v3GXUQ0i9vkpCAMbBGw28fr\u002Bb\u002BDo1AjD6Q=="
 }
