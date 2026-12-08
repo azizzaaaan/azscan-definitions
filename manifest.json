@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.49.0",
-  "defsVersion": "2026.12.08.05",
-  "notes": "Large programs scan in about 17% less time (text and entropy are read only where needed), and GCC\u0027s compilers are no longer called a fork bomb.",
+  "programVersion": "2.50.0",
+  "defsVersion": "2026.12.08.06",
+  "notes": "A repeat scan skips a file only if Windows\u0027 change journal says it has not changed (the CLI cache and the app memory could be fooled), programs scan in about 15% less time, and the app knows its own programs before quarantining.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "76de9369213ebd35d9cfb912287326e4be1e59525b3a497b75f1cc21b3e32dc7",
+  "defsSha256": "648c64373f247f0dd3c8ed3ad732ba76794e3e42821f5af12e6ad85facc26317",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "43FFB8F3CA1FD558310BDAF8C3325C5A2D2ABED4CC39086E97E5AB5350F5EFCA",
+  "programSha256": "014D9017D1225DC23F2628BBFF2CB7DE0D6617C97E440A8B2B20CB5B7FD40349",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "D72EA2B0A545D18220026814AAC90486300CC67DDD02B74CE4D635E7DE11E6E3",
+  "programSha256Demo": "992307ECFEAC143617003E98B062BEC3BEC823D21B8E82EB9597EA355A3C9419",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "DF\u002BvSWUWwkZQpOjtR\u002BAMRS5aAD/c/v2TwRxcTmgWb8OpPrQsOsuk1\u002BkgQzZ5E8/pHCtjR\u002Bc8JQP1S2cIDn4hBQ==",
-  "databaseSignature": "KdqjxqQbL17t1G1WE2JbFfWdXVIwqdJnHVnrFsbJxIkFLY2FYa4StHLuOfKTTPhEi6LExkijQfGSSEzZ\u002B7GWQQ=="
+  "signature": "ycndChF740J/Rr1ZOpESmhw\u002BLXWjzvpvwmPidCWzt8l\u002BTb05lb44xVmL9L/TrGZ3rKPpWL7zObqCFs89au8IKw==",
+  "databaseSignature": "BPllspVoGEjI5ixIgR\u002BV4GxoyMwzGOO7MooS1fe7VUsUjnSPVHBEKobvYKpO0hgoq\u002BVeg9cyixXccwEViTi4gA=="
 }
