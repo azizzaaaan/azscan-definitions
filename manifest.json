@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.52.0",
-  "defsVersion": "2026.12.08.08",
-  "notes": "The parts of AzScan that run with more rights than the person no longer follow links (STRONGBOX\u0027s rollback wrote through a swapped folder), keep what they act on where only administrators can write, and no longer start an uninstaller with administrator rights when the person\u0027s programs could have replaced it.",
+  "programVersion": "2.53.0",
+  "defsVersion": "2026.12.08.09",
+  "notes": "The malware hash database is kept as the publisher signed it: the guard compares it with the signed list and tells when it was changed, the updater downloads a file changed in place again, and WARDEN no longer stops looking while a big program\u0027s signature is checked.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "bcc6af2a057831905ea62df6f67c6bba0c49db77165730190dcd5d95c3d50c26",
+  "defsSha256": "9a6e20381c9dc8b3a973d4afbb8a77ed43d805a5a323db82c6f8d9c5850b6831",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "C1385E1A32C4C874889FEFE583BEA4664A5E7FA86126C6314F781A7E6161BFA7",
+  "programSha256": "64AA306772B8D000B579D05C3D888D477629F908A4E083425DF6F2C565836059",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "1E80D11C6AA65DE41845CEEEE2FAAF1376CAEA4EEA88CDB1BEC8430877696AE1",
+  "programSha256Demo": "CC0FDCAA7538E6AD1B66953CD2E037402C5B2597D967FB394CAA4097C996AD39",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "62S2MnwvEZMXk6702VfWzyg4TEVrei93KpoePEFOd4YabuMcShLcza3LJZGG4h68Go9yDmPo6OOs4ouLg7cVvw==",
-  "databaseSignature": "QAdXIKE2\u002BvXp\u002B9Tr0iCkPktWSSfeguku\u002BFQDtkl5CyPW1W4MYDEeVtUWqGcc/3IQLFSNZon6RlBAkt5NsRNy/w=="
+  "signature": "2jurvRMOUBv4puA8DyKJ36H4PmF5ZfER1giTP1uEAeCmXLc1l9bD2o508kuuahI3Q4xzVabj0530Ed8vzyBpQA==",
+  "databaseSignature": "2s3pTHVhtJzvE/SNMimBXJbCghp0FmD7Qo8SodnvxaJRGSvjQEt/YTZeXSp2tMmyPwZpEh/4D7UumHuCmvySjw=="
 }
