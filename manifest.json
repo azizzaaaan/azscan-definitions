@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.69.0",
-  "defsVersion": "2026.12.08.25",
-  "notes": "DOCKET and GRAFT read three more ways to set something up: a BITS job given a command to run when its transfer ends (bitsadmin /SetNotifyCmdLine, which BITS runs again after every restart), a netsh helper library (netsh add helper), and registry changes written as code, through Python winreg and the .NET Registry class in PowerShell. A BITS notify command is High when it runs something bad and Medium through a shell or from a folder anyone can write to. A netsh helper that is itself in a wrong place is now High. Python OpenKey, CreateKey and SetValueEx and .NET OpenSubKey, CreateSubKey and SetValue are followed through the names keys are kept in; values are read when known before the script runs, and left out otherwise. Scans and X-Ray now read .py and .pyw files; WARDEN reads bitsadmin, netsh and PowerShell commands. Also fixed: a command naming its host by full path hid the script it runs from the script check. Tested on the test PC: 112543 Python and PowerShell files, 650 naming the registry, none flagged.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.69.0/defs.zip",
-  "defsSha256": "f3d72af4e78a67fb5b077ce2b8d64e841ba8fe7f2bab70dc01f437054861bee1",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.69.0/AzScan.exe",
-  "programSha256": "AF3B8F10A40B789A2FA53817FA7917C738A5C4B80A89A1B10E489328B1FF8DDF",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.69.0/AzScan-Demo.exe",
-  "programSha256Demo": "53AB87D4CFAEF2124861AB384480AF7F41F7C92436358A3E12F09D0DF9999737",
+  "programVersion": "2.70.0",
+  "defsVersion": "2026.12.08.26",
+  "notes": "GRAFT reads registry changes made through WMI (the StdRegProv registry provider) from VBScript, JScript, PowerShell ([wmiclass] and Invoke-CimMethod) and wmic command lines, and through the Node winreg package (a key object made with a hive and a key, then set, remove and destroy). Names that VBScript and JScript give values are now followed, so a Run key or a value kept in a variable before RegWrite is read too, and PowerShell casts such as [uint32] are read through. WARDEN reads wmic StdRegProv calls. The patterns GRAFT runs over whole scripts are now made when AzScan is built and search for the call names first: a 2 MB Python script naming winreg could run past the time allowed and go unjudged. Judging the 112545 Python and PowerShell files on the test PC took 980 ms in all, against 2.9 s in 2.69, and found the same 17 changes. Tested on the test PC: 1829 VBScript, HTA, WSF and PowerShell files and 285834 JavaScript files, none flagged, no errors.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.70.0/defs.zip",
+  "defsSha256": "56ea65ad6af9d035c42e4837ed6b51f7b6f70a01de9eba82a2239389377424b0",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.70.0/AzScan.exe",
+  "programSha256": "2081F477A826FF2B8668B55A9A12D90B03C81661840053FE39D3E7EBA286239B",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.70.0/AzScan-Demo.exe",
+  "programSha256Demo": "8B37E329310AF52AEF740628AA821F0B804578F6D88065DC4799C62E68FD4DC6",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "5LOuM4\u002BRssaqGNUI\u002BVos/EGtLfSmwsNwojbHvEbTOxUL8B6AnObEA8rv3mJh00wFQXj9kWgiTOIp5H1g9LA5HA==",
-  "databaseSignature": "kdDpYTMZZuCwNSSaeGUtV1vLxZne34ENXD9r4UcYWdP44MI4i76asgYeKaXwyMJXkDyoRJdaCciy9dff252rQg=="
+  "signature": "GQQ2VbwNgY1d27x2/icGv6Vbm8ayUKAZAquJ4qU7wXOyTrwkWa43/Ysziuzr1T\u002BNhe5FSCAfoB56u6j0VIzP9Q==",
+  "databaseSignature": "IEDILeya0zRnSXTRE20WXxKCyp3/J4q\u002BxIz/b77q7GsPUhmNmAvHQIQWEJ4C5fHUrZjmrTuzJisZXza06mrEUw=="
 }
