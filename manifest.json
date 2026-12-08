@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.61.0",
-  "defsVersion": "2026.12.08.17",
-  "notes": "Real-time protection now looks for a coin miner config beside each program it sees start outside Windows (62 to 245 microseconds each). The Home page first look costs less: NIGHTWATCH reads PowerShell script blocks by field order instead of as XML (456 to 146 ms), and BEDROCK asks whether a driver is part of Windows before reading its details (warm look 375 to 531 ms down to 141 to 172 ms).",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.61.0/defs.zip",
-  "defsSha256": "e7258b06e2337fe38503124c0850366661af86c499931d1e25607349e381267d",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.61.0/AzScan.exe",
-  "programSha256": "B674562852EB5F9FC6B01E93D5785A335A2C78DA9D7C743B0831C1579D00FBA9",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.61.0/AzScan-Demo.exe",
-  "programSha256Demo": "5B9FBBC93BEA0A9867DD83FF2E7AEA772EC8A2244A3C36919832D64F0BD3AC3F",
+  "programVersion": "2.62.0",
+  "defsVersion": "2026.12.08.18",
+  "notes": "Two things the app did twice at startup are now done once. The rule count on its pages is kept in a small file and counted again only after a new program or definition update; counting it compiled all 1,086 rules (422 ms of processor time and 39 MB in a fresh process, now 47 ms and 3 MB). The Home page reuses the hijack check the app ran when it opened instead of running it again four seconds later (that check takes 330 to 610 ms). The whole app opening did not change beyond run-to-run noise.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.62.0/defs.zip",
+  "defsSha256": "6a48b24db2360a6bb470f59e3970d8989f9363c2670f5f88a55ce017bb270a9e",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.62.0/AzScan.exe",
+  "programSha256": "EC46FA84441B321D8FED2AE0A6C45503D23D72AAF1A37E49039BB408258A1B81",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.62.0/AzScan-Demo.exe",
+  "programSha256Demo": "693A98BC5ABDC8505567004CA0A080B8994E5DFECD34993170848283DBE797E9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "yyYatRiA\u002BqMkNSf9penu53wLbCFPooHeNvbGd4jS7rVcpVehv4IvMtUWpxQc9/hU92eGbeze5TtxKUGw9vP94w==",
-  "databaseSignature": "CMWtLu3/CCTZdoAQpA5nSK12\u002B5OF4ftAg\u002BdgM8ClaA4NB5nnPot9jpuFm10aqb8V8tTLWsA2TEUeuoNRy6jUrQ=="
+  "signature": "ecLB2qVgdF9k2v6cLr8Yy9zDYD15fCIR7BmSipqiMSMBejsnGyjMDUjvDTn4mxkzbmmFpVjsMQig0nHU8gEP4w==",
+  "databaseSignature": "JBxPaRCWP8\u002ByL5X84aUkChe1So5Ml9jrAKCq3wuoE5ZfjlXKVfdVRP6uRdC2G8TmLVlMtR8XMDTnA3OgFNNfNg=="
 }
