@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.47.0",
-  "defsVersion": "2026.12.08.03",
-  "notes": "One backtracking time limit per file, shared by all its expressions (a crafted file can no longer cost seconds per expression), and the service-install rule no longer fires on ordinary services from Program Files.",
+  "programVersion": "2.48.0",
+  "defsVersion": "2026.12.08.04",
+  "notes": "Signature checks no longer leak memory (each check now closes the state Windows made), and they build certificate chains from what the PC already has before going to the network.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "5b0bc0d8898d383ba2877ac165fa61466f7f656f0462988cd1b004327a2c3119",
+  "defsSha256": "70cf00655043017f56d50177c0939c6ad0f96da4c51ba5ced9c5c0aae75e38dd",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "E1DFFC4FC118760DD413BA9438344B94D2AB09B31D0C2CABE834F22BD4C73F09",
+  "programSha256": "49A9BEE3D51AF1644B86D6E9BE2E73729237AE3EAE2D3137A8B25E42170D8D5D",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "78F6E5A7C42DD38112478240ABC8D80090D5FB1B7CF0AB40053D7F61D8F2B3DB",
+  "programSha256Demo": "8AB02CA2232E0BBFF04B393B4F8571858B0161776F648EB45B2FDD71473F10A9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "s4g3qm\u002B71gYmAHn4WFUN1M4H13YkgAp8T2rJae6se9\u002Bw4N\u002BU2Njtzr81\u002BUlOY2jMmJs9gEiK/Zqq9xbSA70f8g==",
-  "databaseSignature": "z6pkdELxxA8z5XQFMxFNfuVMKuENbpiP9DoRx3\u002BAveTl0XDrkEfNRySkY3qmfgF2f6RCmigoI9gVw2MRH0Zkrg=="
+  "signature": "4D4MjEcf8T7FxcoDER0RU9uUAuL\u002BY9nD4j/1I2\u002Bbk58Bn0IzlX9sGvGaaWsX7OGu3czwAi2FuZ/Hkmc4SQSfUQ==",
+  "databaseSignature": "RXFg6\u002BpS9R3yv/WR9gXQW0gJzbwJ\u002B4TZaSQ52XPB\u002B\u002BVA5oHIfTBS35JCoXPepCvtAa2S71jL/fzMeTR0B3J0Dw=="
 }
