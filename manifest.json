@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.57.0",
-  "defsVersion": "2026.12.08.13",
-  "notes": "The event log check keeps what it read and reads on from a bookmark (a look after the first took 10 to 43 ms instead of 1.0 to 1.6 s), the network checks list the adapters with one call to Windows (7.8 ms of processor time instead of 141 to 145 ms), and kept signature answers are no longer thrown away when Windows only looks for newer root lists.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.57.0/defs.zip",
-  "defsSha256": "5ea2586abc80351798508540444712047a9d5c7b966f4e88292bcb43526c2017",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.57.0/AzScan.exe",
-  "programSha256": "7C3447B9BD0924E9FEDAE56D7A54EE18442027C049FE389135D66DB60F07449D",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.57.0/AzScan-Demo.exe",
-  "programSha256Demo": "C14E3839930C6BE1881E86C5C95C34A80267EA15EA92A18D1E79F0747043F8A7",
+  "programVersion": "2.58.0",
+  "defsVersion": "2026.12.08.14",
+  "notes": "LOOKOUT now calls out a program leaking handles or keeping the processor busy for half an hour or more (unsigned, from a folder anyone can write to: the shape of a coin miner), the tray no longer spends half a second a minute asking for a service that is not installed, SPYGLASS and DUCKBLIND wait for Windows to say something changed, the handle table is read where Windows wrote it, and an extension its own browser flagged is reported.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.58.0/defs.zip",
+  "defsSha256": "ad22d45ba2e6abdc44225e43096a85a35bf9a04b19aa984e62891ab465ae1669",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.58.0/AzScan.exe",
+  "programSha256": "AD2BE11E7059766C40C17D371E092E1358E05ED1DD293D0AB2F7DB775EFCF399",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.58.0/AzScan-Demo.exe",
+  "programSha256Demo": "F9F96AF02CC3D61DD103878884E0350E5E7FA052A85BCA2847258116C2F707D2",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "un5VWYOCa3oVAKGcShBDPRvHWe5Qw\u002BMlXn7nx7ZjeEBDcAph/x878yTxVWN83TPvrt0NRud2ulmdYzUe4omDTw==",
-  "databaseSignature": "UEQxO5TuhwlPCwblnIf8Ww6v7Pb1SZxjLSgCSn\u002Bf3u6izPShyqmbrj4ZmP2SYFZAdoW1KnivL\u002BG93kbr/14Yqw=="
+  "signature": "QSkRKZYjhncRe2Et6/6YPmPSDNe9sGJMVeKIVw5d3\u002B2vkXy76yIbzEpPaGY3IJLMIBm\u002B3wmCqg3z7qurr26TbQ==",
+  "databaseSignature": "UgevfmNbZaJzug/00mX\u002Be49ERWw\u002BhVS0v/xfF\u002BmFlRTY0IJBpEgciTSquxtCMK9C5csiyYscX51br2RL3ieFqw=="
 }
