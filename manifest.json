@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.51.0",
-  "defsVersion": "2026.12.08.07",
-  "notes": "The real-time guard and every kept \u0027already checked\u0027 answer go by Windows\u0027 change journal (a file rewritten with its time put back was missed), and names and look-alike folders no longer shield a program.",
+  "programVersion": "2.52.0",
+  "defsVersion": "2026.12.08.08",
+  "notes": "The parts of AzScan that run with more rights than the person no longer follow links (STRONGBOX\u0027s rollback wrote through a swapped folder), keep what they act on where only administrators can write, and no longer start an uninstaller with administrator rights when the person\u0027s programs could have replaced it.",
   "defsUrl": "https://raw.githubusercontent.com/azizzaaaan/azscan-definitions/main/defs.zip",
-  "defsSha256": "5a550aa90abc770adb8b647f05d96fd2927ece37905136d25d676a3c09e3158e",
+  "defsSha256": "bcc6af2a057831905ea62df6f67c6bba0c49db77165730190dcd5d95c3d50c26",
   "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan.exe",
-  "programSha256": "DFE8E24CFEEBA9E6DC4F5ECC52988997DB21056B5A62F87A4258E73829C5E7E5",
+  "programSha256": "C1385E1A32C4C874889FEFE583BEA4664A5E7FA86126C6314F781A7E6161BFA7",
   "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/demo-latest/AzScan-Demo.exe",
-  "programSha256Demo": "64147A7E04188EA13428711D2CDD92A24C91CB5AA0F51CC19DB782F099A8ACF6",
+  "programSha256Demo": "1E80D11C6AA65DE41845CEEEE2FAAF1376CAEA4EEA88CDB1BEC8430877696AE1",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "XT9kEKJAeQlse0mMVwIZ5AvkucW6hxhwtTfFSRnhJRk9d5G7qPptreWlxwR088WK4A8hbexsFpzu\u002B127MutVew==",
-  "databaseSignature": "C\u002BEk9GjqNhGriu8psj1FyvP1fDICzWqg7gA76C07/SRsG6HQAxj7gnB/1b4XV7NqMd7nQgop7IMRYSCTxXS9Jw=="
+  "signature": "62S2MnwvEZMXk6702VfWzyg4TEVrei93KpoePEFOd4YabuMcShLcza3LJZGG4h68Go9yDmPo6OOs4ouLg7cVvw==",
+  "databaseSignature": "QAdXIKE2\u002BvXp\u002B9Tr0iCkPktWSSfeguku\u002BFQDtkl5CyPW1W4MYDEeVtUWqGcc/3IQLFSNZon6RlBAkt5NsRNy/w=="
 }
