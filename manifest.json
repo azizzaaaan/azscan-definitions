@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.67.0",
-  "defsVersion": "2026.12.08.23",
-  "notes": "DOCKET: what a command sets up to run later is judged now, by what it will run. Scheduled tasks: schtasks /create (the /tr command, or the task file /xml names), PowerShell New-ScheduledTaskAction and task files (.xml) are judged by the command the task runs, and a bad one run as administrator or as the system is High. Services: sc create, config and delete, New-Service, Set-Service and Remove-Service are read into the registry changes they make and judged by the GRAFT service rules (a service from a temporary folder, Defender or the firewall switched off or deleted). It works in WARDEN as commands run, in scans and X-Ray of scripts and task files, in Office macros and in shortcuts. A command inside a command is followed one level deeper (a task that runs cmd /c reg add is judged by what reg add changes), and a bare tool name in a startup command (powershell, cmd, wscript) is judged as that Windows tool. Hardening: judging a command never opens a file on another computer (a UNC path), which could have handed that server this PC sign-in, and task files are read with DTDs refused. The Microsoft Defender platform folder in ProgramData counts as installed software. Tested on the test PC: 293 scheduled tasks, 836 services, 3486 scripts (43 of them set up tasks or services, none flagged), 12 registry files and 32219 XML files (none flagged); 5 of the PC own tasks and services are flagged and each was checked by hand. One false positive found in that test was fixed before release.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.67.0/defs.zip",
-  "defsSha256": "8325fad4f510b46a6e2d3765ac05268d01276145eca851b85bfd00080f91e248",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.67.0/AzScan.exe",
-  "programSha256": "E0CA9C5AFC0F4E2DB8EA8E8B2FB2E35D1428DF41FE3E4C4174B56DE25C38CF15",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.67.0/AzScan-Demo.exe",
-  "programSha256Demo": "CA9CE2462765A46C77EE5507ED5AAACD0BA88DF6A22EB0641233C04DED116C00",
+  "programVersion": "2.68.0",
+  "defsVersion": "2026.12.08.24",
+  "notes": "DOCKET reaches WMI persistence: an event consumer makes Windows run a command or a script by itself, as the system, whenever an event happens, and fileless malware keeps itself there. A CommandLineEventConsumer is judged by the command it runs (a bad one is High, a shell or script host is High when bound to an event and Medium otherwise, a program in a folder anyone can write to is Medium); an ActiveScriptEventConsumer is Medium, and High when bound or when its script does something bad. It reads .mof files (only instance of makes a consumer, with MOF string escapes), wmic PATH ... CREATE, and PowerShell Set-WmiInstance, New-CimInstance and [wmiclass] with property assignments. It works in WARDEN (mofcomp compiling a .mof, wmic, PowerShell), in scans and X-Ray of .mof files and scripts, in Office macros and in shortcuts that start wmic. A .mof on another computer is never opened. Tested on the test PC: 1009 .mof and .mfl files including the Windows ones and 3486 scripts, none flagged; the PC has no WMI consumers.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.68.0/defs.zip",
+  "defsSha256": "17f072060bfa397f556799e489d4ba30271d4d1c2fd19f2dab74e50dc6ff9ef7",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.68.0/AzScan.exe",
+  "programSha256": "3491014AEF7A6DECABB8D16575FDF34D21AE310300F8F7E15BDA078226080A96",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.68.0/AzScan-Demo.exe",
+  "programSha256Demo": "E61420D573EC6E9EE8A1634F8ECD3B7B77942B4648D3B28F75CA59F43FCEE3F0",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "Ppu4\u002B76OYTl5skFwZaXwGMQXhg0NmHI/Y0\u002BGGwkn/a7bIUesImSiskRfTnoj3MadK2LsDlAOwnDZkhBUb1zCAg==",
-  "databaseSignature": "1UBWEBjvxK61jn4OlLlLlZ\u002Bikyl4KF/tt6bZ5VQBXf01OaZphS4ynmUP8YmJICrKQ6ajOrg15KawQB5KrDlsSQ=="
+  "signature": "FcFlm2wXSw2nBvVSTfFaeqXfyfOuHfXdLFpN37u0t7QnLKCoIIKhy23w9wbujGYqtdq2vTI7yjAgWx5HbkT3gQ==",
+  "databaseSignature": "a\u002Bdx6n/icumTExP6MbT8/klgpHhtBypbeKr2v06i1WvP6Wd\u002B6nXox9Cnf25H1ASf2kazYYmqZ6JUaO3UnRaWgg=="
 }
