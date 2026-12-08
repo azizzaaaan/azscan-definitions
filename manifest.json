@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.66.0",
-  "defsVersion": "2026.12.08.22",
-  "notes": "GRAFT registry judgement reaches three more places. Office macros: RegWrite in VBA, and reg add or PowerShell commands a macro starts, are judged by the same rules as a .reg file (Heur.Macro.Registry), noting when the macro runs by itself as the document opens. Shortcuts (.lnk): a shortcut that starts reg.exe, PowerShell or cmd to change the registry is judged by what it changes. AutoIt: RegWrite and RegDelete in AutoIt order (key, name, type, value), with 64-bit roots, AutoIt strings, its folder macros and its own path (@ScriptFullPath, @AutoItExe); the script inside a compiled AutoIt program is judged the same way. Tested on the test PC: 1441 shortcuts, 213 Office documents and 3486 scripts including AutoIt, none flagged.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.66.0/defs.zip",
-  "defsSha256": "9b7bc30f402c7a97792bec55ef140bcef14ae4610dab032c0918b3bb01217020",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.66.0/AzScan.exe",
-  "programSha256": "5198C1DAE1CC7A5400EEEB21593ED0D21A0557B2964C1B8212894787026BDF52",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.66.0/AzScan-Demo.exe",
-  "programSha256Demo": "09ADF8CA5E3850E263C5C436AC9431FDDF4EEC624B6713F8ABB8D7C88DC7397B",
+  "programVersion": "2.67.0",
+  "defsVersion": "2026.12.08.23",
+  "notes": "DOCKET: what a command sets up to run later is judged now, by what it will run. Scheduled tasks: schtasks /create (the /tr command, or the task file /xml names), PowerShell New-ScheduledTaskAction and task files (.xml) are judged by the command the task runs, and a bad one run as administrator or as the system is High. Services: sc create, config and delete, New-Service, Set-Service and Remove-Service are read into the registry changes they make and judged by the GRAFT service rules (a service from a temporary folder, Defender or the firewall switched off or deleted). It works in WARDEN as commands run, in scans and X-Ray of scripts and task files, in Office macros and in shortcuts. A command inside a command is followed one level deeper (a task that runs cmd /c reg add is judged by what reg add changes), and a bare tool name in a startup command (powershell, cmd, wscript) is judged as that Windows tool. Hardening: judging a command never opens a file on another computer (a UNC path), which could have handed that server this PC sign-in, and task files are read with DTDs refused. The Microsoft Defender platform folder in ProgramData counts as installed software. Tested on the test PC: 293 scheduled tasks, 836 services, 3486 scripts (43 of them set up tasks or services, none flagged), 12 registry files and 32219 XML files (none flagged); 5 of the PC own tasks and services are flagged and each was checked by hand. One false positive found in that test was fixed before release.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.67.0/defs.zip",
+  "defsSha256": "8325fad4f510b46a6e2d3765ac05268d01276145eca851b85bfd00080f91e248",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.67.0/AzScan.exe",
+  "programSha256": "E0CA9C5AFC0F4E2DB8EA8E8B2FB2E35D1428DF41FE3E4C4174B56DE25C38CF15",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.67.0/AzScan-Demo.exe",
+  "programSha256Demo": "CA9CE2462765A46C77EE5507ED5AAACD0BA88DF6A22EB0641233C04DED116C00",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "TCY9sufKcJug\u002B2igUUemCH/tm\u002BwtkAKTEstBMLAp2PevmjKxNEAyorVdeQqZerQFV/kDEWaH/uDEk0f0XRKwng==",
-  "databaseSignature": "t\u002B7TdJ7qBIYVfXtbLwT8ss/GSW\u002Br0W\u002B6aofjD6LTMHEGcySnZKqo46C2CY2QDROgzcDx42C3rm4JPuIAGtnJ9Q=="
+  "signature": "Ppu4\u002B76OYTl5skFwZaXwGMQXhg0NmHI/Y0\u002BGGwkn/a7bIUesImSiskRfTnoj3MadK2LsDlAOwnDZkhBUb1zCAg==",
+  "databaseSignature": "1UBWEBjvxK61jn4OlLlLlZ\u002Bikyl4KF/tt6bZ5VQBXf01OaZphS4ynmUP8YmJICrKQ6ajOrg15KawQB5KrDlsSQ=="
 }
