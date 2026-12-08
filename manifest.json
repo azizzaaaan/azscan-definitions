@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.55.0",
-  "defsVersion": "2026.12.08.11",
-  "notes": "Starting a scan no longer holds the window: the memory of clean files is read line by line on the scan\u0027s own threads, not at all once it can no longer count, and kept without a second copy of itself.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.55.0/defs.zip",
-  "defsSha256": "ada8bb0dac763d804fb40e259954d115ce6fa6d79079d650536d937534ed1dc8",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.55.0/AzScan.exe",
-  "programSha256": "0B255A7660E5FB9DE10E76AE52AC4B6043974A4FF56A7EA2DDBB84DC028A7712",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.55.0/AzScan-Demo.exe",
-  "programSha256Demo": "96E899C6F421AF666BCAE6E298BEC46B8F756E448113616B387039EAE323327D",
+  "programVersion": "2.56.0",
+  "defsVersion": "2026.12.08.12",
+  "notes": "Opening the window after a start no longer takes a core for half a minute: what Windows said about each program\u0027s signature is kept on disk (sealed, while the file and what Windows trusts are unchanged, for a week at most), so the Home page\u0027s checks took 3.4 s of processor time instead of 25.6 s.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.56.0/defs.zip",
+  "defsSha256": "7301601cc5d9cc4c2a4d87fb72496da0fd1ce62a0f2ed8b6bea44e10c3e99a95",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.56.0/AzScan.exe",
+  "programSha256": "BBA009CBFD06E15AEB421ECE319FDAD7DF7D1369FCBEFE8BF68EEC5748C93353",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.56.0/AzScan-Demo.exe",
+  "programSha256Demo": "CD156A6242F1BFD5F4BEB8F7486EB958090DAB0D19071CB2E6AFB69D8CF311D4",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "WDwlBfPdTkvm4\u002Bp1ZGfm9QR0VtB80aB3W7AqHSWk8ykpQO6jhkTOl6weTy24vU13nOOaAlBMLzD9gw/jEYWf9g==",
-  "databaseSignature": "CDLawDSBc4iFy5vqKSkGnwST0rFuWgjDVQNn780mYCJfF\u002B6UgvpaDKIpfn3WZ3rtc5cWTH3Q32bY29IXsd45Hg=="
+  "signature": "01Xfx6hv0lhETUoT2I4EIdXNMmoEEVp3KDQWKopjW2uq/63eSP9lbn596M1EYdIZmfa\u002B6S54tTnHtbj5Iq3wFQ==",
+  "databaseSignature": "MEOcQlVQ5pXAVAkiFYVx4LSYRKSIzAllWmOGsqeEk\u002B6reiNh9\u002BNXpPg8IMO2CKwLVZrxd6tHCR9XyrifCfjPqQ=="
 }
