@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.70.0",
-  "defsVersion": "2026.12.08.26",
-  "notes": "GRAFT reads registry changes made through WMI (the StdRegProv registry provider) from VBScript, JScript, PowerShell ([wmiclass] and Invoke-CimMethod) and wmic command lines, and through the Node winreg package (a key object made with a hive and a key, then set, remove and destroy). Names that VBScript and JScript give values are now followed, so a Run key or a value kept in a variable before RegWrite is read too, and PowerShell casts such as [uint32] are read through. WARDEN reads wmic StdRegProv calls. The patterns GRAFT runs over whole scripts are now made when AzScan is built and search for the call names first: a 2 MB Python script naming winreg could run past the time allowed and go unjudged. Judging the 112545 Python and PowerShell files on the test PC took 980 ms in all, against 2.9 s in 2.69, and found the same 17 changes. Tested on the test PC: 1829 VBScript, HTA, WSF and PowerShell files and 285834 JavaScript files, none flagged, no errors.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.70.0/defs.zip",
-  "defsSha256": "56ea65ad6af9d035c42e4837ed6b51f7b6f70a01de9eba82a2239389377424b0",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.70.0/AzScan.exe",
-  "programSha256": "2081F477A826FF2B8668B55A9A12D90B03C81661840053FE39D3E7EBA286239B",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.70.0/AzScan-Demo.exe",
-  "programSha256Demo": "8B37E329310AF52AEF740628AA821F0B804578F6D88065DC4799C62E68FD4DC6",
+  "programVersion": "2.71.0",
+  "defsVersion": "2026.12.08.27",
+  "notes": "GRAFT reads AutoHotkey scripts: RegWrite, RegDelete and RegDeleteKey in the version 1 command form (also the older form with the root apart from the key) and in the version 2 form, with names given values earlier, A_ScriptFullPath, A_AhkPath, the A_ folder names and EnvGet. The AutoIt reader is no longer used on AutoHotkey scripts, whose RegWrite takes its parameters in another order. GRAFT also reads the Node regedit package (putValue objects, deleteValue and deleteKey lists) and Invoke-WmiMethod calls to StdRegProv, with -ArgumentList read in the order PowerShell passes it (sorted by parameter name, as measured on Windows PowerShell 5.1). A startup command in which Python or AutoHotkey runs a script kept in a temporary, downloads or public folder is now judged High, as wscript running one already was. Each of the GRAFT and DOCKET readers now runs on its own, so one that runs out of time no longer keeps the others from reading the script, and their older patterns (reg.exe, schtasks, sc, PowerShell cmdlets, RegWrite, AutoIt, WMI consumers) are now made when AzScan is built. Judging the 3482 batch, PowerShell, VBScript, HTA and WSF files on the test PC took 405 ms in all, against 498 ms in 2.70, and found the same 25 changes. Tested on the test PC: 87 AutoHotkey scripts (3 writing to the registry) and 332367 JavaScript files, none flagged, no errors.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.71.0/defs.zip",
+  "defsSha256": "426a43aba933ded70224c457c45bf151233c0aec894cbe42ed61b5429761e924",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.71.0/AzScan.exe",
+  "programSha256": "62A72448E339368E2309EA543BA9A8B8FEE203AD96634783010FAFB742A0D1FC",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.71.0/AzScan-Demo.exe",
+  "programSha256Demo": "58EDA5311CAE5F91D42C73D837BAA72C5B283903DEF9E269DAD4711EBE0B5C88",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "GQQ2VbwNgY1d27x2/icGv6Vbm8ayUKAZAquJ4qU7wXOyTrwkWa43/Ysziuzr1T\u002BNhe5FSCAfoB56u6j0VIzP9Q==",
-  "databaseSignature": "IEDILeya0zRnSXTRE20WXxKCyp3/J4q\u002BxIz/b77q7GsPUhmNmAvHQIQWEJ4C5fHUrZjmrTuzJisZXza06mrEUw=="
+  "signature": "6QnyMG8zWBq9synyevwI5I0n\u002Bp7/FmfJayw5cJ8p2xUf1mK8uYWJBChPevS4DUSnnGtQ5LGU\u002BBF2ZysZmCpzoQ==",
+  "databaseSignature": "/zIzq5\u002BoWKYCnmx2DuvUK4JEP\u002BE6Ur8kLCckkPgjkHTqOG2Frh4lU404gsA/bAeiUl8xvW\u002BL7GG3eVK9Cb07mw=="
 }
