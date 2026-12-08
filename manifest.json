@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.59.0",
-  "defsVersion": "2026.12.08.15",
-  "notes": "WARDEN now knows a coin miner by what it is told (a mining pool, a wallet, a miner setting), whatever its name: renamed, told to hide, or started by a command, it is a miner hiding (High, ended only if you let AzScan act on threats); under its own name it is a word, not an alarm. GATEKEEPER judges every program set to start with Windows the same way, not only Windows tools.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.59.0/defs.zip",
-  "defsSha256": "743353ebbf7d00f945de3c800e3f1aa06f204f80c864c48d2b30d7a27e32bba1",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.59.0/AzScan.exe",
-  "programSha256": "74CEFDC63B390DF49EE8E72C23DF96C87D126EB33F29BF47FD04E310E9E11434",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.59.0/AzScan-Demo.exe",
-  "programSha256Demo": "749E3224AD6B3604A7936FA10280A2DB2D1E7F0FDAC6D75ACEE932384DEEA97D",
+  "programVersion": "2.60.0",
+  "defsVersion": "2026.12.08.16",
+  "notes": "A coin miner told everything by its config file is known too: config.json beside the program, or the file named by -c or --config, with a mining pool and a wallet or miner settings. GATEKEEPER reads it for every program set to start with Windows, and LOOKOUT for every unsigned program running outside Windows. Under another name or told to hide its window it is a miner hiding (High); under its own name it is a word, not an alarm.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.60.0/defs.zip",
+  "defsSha256": "2bdcd019103b3b51fca2311b85290284ae20e110b91486326c8de7c25cf47dde",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.60.0/AzScan.exe",
+  "programSha256": "8D90CA4C9B6F9EEEF2F101302B3DEE90724D87F666842528232B64F81C1CFE39",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.60.0/AzScan-Demo.exe",
+  "programSha256Demo": "1E19BB9532AD887786DA83FDD7BC1E1CAD9B91C77A7F4BCA28BDF6B299881882",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "b3OiFJ1TCYhBLMkeKfSpIP8ASHGPIw8BDerJr\u002Bj1YCKG8njjW0N/BbKOd\u002B95sIoU7eeuE6bSAXFcqBouXFbdtQ==",
-  "databaseSignature": "n8rlZJ9oQaQpvyN/InjA6Q7DJGAd/NBmvNj7aQ/PTJbbEad/vwgzrt99IZaq2UETWWv32L7buXGjleSHXUFZIw=="
+  "signature": "rTLX8Q11YVbBt0vbHS5cWbop\u002BB4P7qABLTOYF7tzqNkNw67grl5ZPxaN4bMwrr3uJ7GXQVZHkE6aLgwaQ5CKQA==",
+  "databaseSignature": "DLhqHpHozyH8ecO5tFgdPzfvn/DO75ZXhvzA5pej1VclLngOdvQxyRq4zR\u002B5NEV46vxu\u002BBEpawtqr9YX2pf2Ag=="
 }
