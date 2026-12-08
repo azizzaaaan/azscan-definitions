@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.54.0",
-  "defsVersion": "2026.12.08.10",
-  "notes": "Updates reach the guard: every release now has its own download addresses, which never change, and a failed update is tried again within 20 minutes instead of 6 hours. The guard also tells when a database table is put back to an earlier signed copy.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.54.0/defs.zip",
-  "defsSha256": "05d4ec34f1bb7227184367715f55c256f5bafd7ac22405dfbf80575734bb397d",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.54.0/AzScan.exe",
-  "programSha256": "CAA259459315BEEB0DB2B0B2ADFAA34992A2FB8DFD957A29FE21CE41464890D9",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.54.0/AzScan-Demo.exe",
-  "programSha256Demo": "EFE1803A73AD1294E81405A9B5DD295786012998DE652B3E79A9C729EC330528",
+  "programVersion": "2.55.0",
+  "defsVersion": "2026.12.08.11",
+  "notes": "Starting a scan no longer holds the window: the memory of clean files is read line by line on the scan\u0027s own threads, not at all once it can no longer count, and kept without a second copy of itself.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.55.0/defs.zip",
+  "defsSha256": "ada8bb0dac763d804fb40e259954d115ce6fa6d79079d650536d937534ed1dc8",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.55.0/AzScan.exe",
+  "programSha256": "0B255A7660E5FB9DE10E76AE52AC4B6043974A4FF56A7EA2DDBB84DC028A7712",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.55.0/AzScan-Demo.exe",
+  "programSha256Demo": "96E899C6F421AF666BCAE6E298BEC46B8F756E448113616B387039EAE323327D",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "XlTfwSNWciQJ0stAp3/aitNa8xCoYyjL017cEzXlJufQzAKxykLyZMAEa0p2frDlfHyH7sX01DLMEtz47X7spg==",
-  "databaseSignature": "N0kJMeeLSZImt89CIIuFMSwyoIH23yKjI2EucV312wbCvKpoeeIazh9lXDxY40fzSkVP\u002BVBz\u002BZFPKJYzztKS5g=="
+  "signature": "WDwlBfPdTkvm4\u002Bp1ZGfm9QR0VtB80aB3W7AqHSWk8ykpQO6jhkTOl6weTy24vU13nOOaAlBMLzD9gw/jEYWf9g==",
+  "databaseSignature": "CDLawDSBc4iFy5vqKSkGnwST0rFuWgjDVQNn780mYCJfF\u002B6UgvpaDKIpfn3WZ3rtc5cWTH3Q32bY29IXsd45Hg=="
 }
