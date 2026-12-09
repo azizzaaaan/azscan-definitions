@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.71.0",
-  "defsVersion": "2026.12.08.27",
-  "notes": "GRAFT reads AutoHotkey scripts: RegWrite, RegDelete and RegDeleteKey in the version 1 command form (also the older form with the root apart from the key) and in the version 2 form, with names given values earlier, A_ScriptFullPath, A_AhkPath, the A_ folder names and EnvGet. The AutoIt reader is no longer used on AutoHotkey scripts, whose RegWrite takes its parameters in another order. GRAFT also reads the Node regedit package (putValue objects, deleteValue and deleteKey lists) and Invoke-WmiMethod calls to StdRegProv, with -ArgumentList read in the order PowerShell passes it (sorted by parameter name, as measured on Windows PowerShell 5.1). A startup command in which Python or AutoHotkey runs a script kept in a temporary, downloads or public folder is now judged High, as wscript running one already was. Each of the GRAFT and DOCKET readers now runs on its own, so one that runs out of time no longer keeps the others from reading the script, and their older patterns (reg.exe, schtasks, sc, PowerShell cmdlets, RegWrite, AutoIt, WMI consumers) are now made when AzScan is built. Judging the 3482 batch, PowerShell, VBScript, HTA and WSF files on the test PC took 405 ms in all, against 498 ms in 2.70, and found the same 25 changes. Tested on the test PC: 87 AutoHotkey scripts (3 writing to the registry) and 332367 JavaScript files, none flagged, no errors.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.71.0/defs.zip",
-  "defsSha256": "426a43aba933ded70224c457c45bf151233c0aec894cbe42ed61b5429761e924",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.71.0/AzScan.exe",
-  "programSha256": "62A72448E339368E2309EA543BA9A8B8FEE203AD96634783010FAFB742A0D1FC",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.71.0/AzScan-Demo.exe",
-  "programSha256Demo": "58EDA5311CAE5F91D42C73D837BAA72C5B283903DEF9E269DAD4711EBE0B5C88",
+  "programVersion": "2.72.0",
+  "defsVersion": "2026.12.08.28",
+  "notes": "Heur.Script.StartupDrop now finds the Startup folder written with doubled backslashes or forward slashes, built from parts with os.path.join or path.join, and by the names FOLDERID_Startup, SpecialFolder.Startup, A_Startup in AutoHotkey and @StartupDir in AutoIt. What is put there now includes js, py, pyw, ahk, ah2, au3 and a3x files and a script copying itself by its own path, and copying includes the AutoHotkey and AutoIt file commands and a file opened and written. A Startup folder named only in comment lines no longer counts. On the test PC, over 400213 batch, PowerShell, VBScript, JavaScript, Python, AutoHotkey and AutoIt files, this rule now flags 5 High and no Medium, against 1 High and 1 Medium in 2.71: the 4 new are copies of one inert test sample, and the Medium that went came from a comment. GRAFT now reads the Node native-reg package; reg.exe given its arguments as a list (Python subprocess, Node execFile and spawn) or started with Start-Process or saps; a registry file a batch script echoes line by line and then imports; and a whole registry file held in a script and then imported (a PowerShell here-string, a Python triple-quoted string or list, a JavaScript template, strings joined with plus or with VBScript and, vbCrLf and Chr(34), or lines written with WriteLine, Add-Content, write or print). A registry file never imported is left out. AutoHotkey version 2 files (ah2) are scanned as scripts. GRAFT on the test PC: 3482 batch, PowerShell, VBScript, HTA and WSF files, 17 writing to the registry with 29 changes against 16 and 25 in 2.71; 110875 Python and 332402 JavaScript files; none flagged, no errors. 2441 tests, all passing twice.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.72.0/defs.zip",
+  "defsSha256": "68b194eb71cf3840c87a0ccce4adf9a513ce1409ead476d57a3c02243e79fa0a",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.72.0/AzScan.exe",
+  "programSha256": "E8ECFF3EA9EFD24AC6ADA7AE6024CF6D99EDB9CA82E84FAAB69A8FB6DD08C893",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.72.0/AzScan-Demo.exe",
+  "programSha256Demo": "037476F59A6FBBC9E293E30AF7434EC9CBB9202527CE6D51CCE307F8C5130A17",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "6QnyMG8zWBq9synyevwI5I0n\u002Bp7/FmfJayw5cJ8p2xUf1mK8uYWJBChPevS4DUSnnGtQ5LGU\u002BBF2ZysZmCpzoQ==",
-  "databaseSignature": "/zIzq5\u002BoWKYCnmx2DuvUK4JEP\u002BE6Ur8kLCckkPgjkHTqOG2Frh4lU404gsA/bAeiUl8xvW\u002BL7GG3eVK9Cb07mw=="
+  "signature": "s2MXQqQki6mzTGJxpeV1lGZqIc/vF8sHYEZvsX\u002B5zK4jkccn07micaAzGRYsyFockZzDTsV9RZmIGYRsMYcHRQ==",
+  "databaseSignature": "FIL7x0ptgQpPMazzHbEE070TixZXU98PAGvMRGTZCLkrv2D2JRO7Ft2olZeUTGsLWMSCczrZi0MaKkUv9RJirg=="
 }
