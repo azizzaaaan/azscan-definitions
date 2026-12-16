@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.76.0",
-  "defsVersion": "2026.12.08.32",
-  "notes": "Two more ways in are now caught, each everywhere AzScan looks. An Internet shortcut (.url) or a shortcut (.lnk) that opens Windows Search on a folder at a computer outside the own network (search-ms: or search: with crumb=location, plain or URL-encoded, WebDAV included), shown under a name such as Downloads as if it were a folder on this PC, is High; a search of an own folder or a share on the own network is left alone. An Internet shortcut that opens the support tool (ms-msdt:) is High. Microsoft Defender switched off or told to look away through WMI (its MSFT_MpPreference class, from Invoke-CimMethod or wmic) is now caught like Set-MpPreference and Add-MpPreference: in scripts, in command lines as they start, in the PowerShell event log and in start-up scripts; reading the settings that way is left alone. Measured: 2464 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; on the test PC none of 162 Internet shortcuts uses these links, and the 4 Windows files that name the WMI class are clean.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.76.0/defs.zip",
-  "defsSha256": "86b734d4e288f78db8e96a066d4596768d5da72df1ed2ac1d7f8b5175ea3259d",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.76.0/AzScan.exe",
-  "programSha256": "193DCCFF62AD57F99A8E850D296451D0F9D673E1C3AC55B5DB232B35FE4C6FCE",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.76.0/AzScan-Demo.exe",
-  "programSha256Demo": "3C5050CD40B2A26E744E779A6992A371EA5EA39CADA59C023D0EB3679C0ABDE5",
+  "programVersion": "2.77.0",
+  "defsVersion": "2026.12.08.33",
+  "notes": "Shortened commands no longer get past the Defender and firewall checks. PowerShell takes any unique start of a switch name, Defender declares short aliases for its switches (drtm, dbm, dioavp, dscrptsc, dips, darchsc, dbaf), and a switch may be given its value after a colon; netsh likewise takes any unique start of a word (advf set allp state off). All of these forms are now caught wherever the full form was: in scripts, in command lines as they start, in the PowerShell event log, in start-up scripts and in installer scripts. An administrator setting other Defender options (catch-up scans, CPU limits) or switching protection back on is left alone. Measured: 2468 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; on the test PC the one installed program script that changes Defender settings stays clean, and no installed script uses the netsh firewall commands.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.77.0/defs.zip",
+  "defsSha256": "0764af76564a5e01057e83e910b8dbaa9f383ae5c4676121d0797c07a24b6ef4",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.77.0/AzScan.exe",
+  "programSha256": "365BD1CA6ED78EAE6C81F02DEB07D439983856EBEAB38300F81FF0D35AC11059",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.77.0/AzScan-Demo.exe",
+  "programSha256Demo": "B48886D1F499E84F7B00081BD7A8E0410D4E866FC4304C3C01054E10FD806929",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "Yt4OSaAXf6wIOBdM2ss1OiJBT0bFNB2m1DLi4BSs7a4F1b6jKJiU5C0D6lulw\u002B2VuVdK3ClpDm2Ws96rJkjBsg==",
-  "databaseSignature": "yHrnCfJ/67H6CaD3/zs1v42/ByIu3Qsuqd5J6TBqaZ8dX/FJCu9iT54fhRlUUgzqqx\u002BWEQsfp\u002BNdf0mAZ0ny0g=="
+  "signature": "V6sOO2\u002Bzl614K6sAqAy5js0eId7zGoOTjrqs5UxK6UsuNWAEBmhEPXdNwELrfnvtuGdXPvcC4aIdKRE/AgvcLg==",
+  "databaseSignature": "EfeuqwpCjC3ALLlwz3PyR70sMzYQFzoQlvPvKoUADuLBKZCMJB7Jx8a9Z2p/cuRCEb3a70iRjSv6cjTt\u002BJciWQ=="
 }
