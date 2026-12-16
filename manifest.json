@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.74.0",
-  "defsVersion": "2026.12.08.30",
-  "notes": "GRAFT now judges browser settings in registry files and in scripts that write the registry (reg add, PowerShell, Python, WMI). An extension forced into Chrome, Edge, Brave, Chromium, Vivaldi, Opera, Yandex Browser or Firefox from a site that is not a store, or from a file in a folder anyone can write to, is High. An extension side-loaded through the external extension keys is High. Extensions allowed in from any site, and the search engine taken over, are Medium. An extension forced from the store, as companies do, is only a note. New script rule BrowserSideload: a browser started with an extension kept in a temporary, AppData, public or ProgramData folder is Medium, and High when the script first closes the browser or writes the switch into a shortcut; inside an installed code library it is a note. Measured: 2450 tests pass twice. The inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms. Of the 47 honest scripts on the test PC that contain these words, none is flagged.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.74.0/defs.zip",
-  "defsSha256": "a2ced63f647fe554fc4d84537a0cc3dac56a5be6d968769c465d665af6efcb83",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.74.0/AzScan.exe",
-  "programSha256": "531BB988278EBB982455550B6977F61FB32BFD95924599CFD76EB42C491042B3",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.74.0/AzScan-Demo.exe",
-  "programSha256Demo": "45F9F33AB5BE2E61662A57B645DD3A30EB58C53E304B5B4C66F16E8B3136DC1B",
+  "programVersion": "2.75.0",
+  "defsVersion": "2026.12.08.31",
+  "notes": "Three more ways in are now caught. Scheduled tasks made through the Task Scheduler COM object (Schedule.Service) from VBScript, JScript, Python or PowerShell are judged by the program their action runs, like schtasks: a program in Temp or Public is Medium, and High when the task runs as SYSTEM or is hidden; a schtasks command written as a Python list is read too, and Temp and AppData written in each language (GetSpecialFolder 2, os.environ, getenv, process.env) count. A browser shortcut that opens Chrome, Edge, Brave or another Chromium browser with an extension kept in a temporary, public, AppData or ProgramData folder is High; an unpacked extension in a project folder is left alone. GRAFT now reads Explorer DisallowRun list: a security tool or Task Manager on it is High, anything else a note. Measured: 2452 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; on the test PC none of 415 shortcuts and none of 9 honest scripts that make tasks is flagged.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.75.0/defs.zip",
+  "defsSha256": "49984ade5e0b632a342497fd2f007d40321ca750e3451eb2015303a43ab88b40",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.75.0/AzScan.exe",
+  "programSha256": "CE4CC25F8DA86B7102658F187C69491B7F995147E0A9BEA19C36AD881269B3BF",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.75.0/AzScan-Demo.exe",
+  "programSha256Demo": "DC191DB5A25907BD650C3AAB52D2F9081A2611A3CD4E9D0FE5AC434471016FE1",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "v0B3W0dRYtVObT5jCJ/\u002BlHEMZ8YJdFP11VCkw5lwkvc\u002BmrhOX8vfPRQmD7r3aT/QqSeOLiB4W1XTh1ONOMcFAw==",
-  "databaseSignature": "AViNhF3fZlSCIfE8S/CWF4/VhIsAu7bw/ukp89o2pBabEliMLAqdOAiN70EdVPHJMd6T1jJ1YEkNbzkoQJWodw=="
+  "signature": "MMWmv1vTN3seYuoihHgPW8so9iKyS6xfkX\u002BIy4G5r12S7tzzz48G1IvN6jgDn4zrdK0zyH02nTgq0GFiFTJ7QQ==",
+  "databaseSignature": "HBvRHyozw/qRAgswbdr8RI21qjifrTNRB4\u002BHNNXR4Zd3sISGD4Wn\u002B0R9FL6XMQ/8Xjc8ek3lrhoha/z5v3AMkw=="
 }
