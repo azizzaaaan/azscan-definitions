@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.73.0",
-  "defsVersion": "2026.12.08.29",
-  "notes": "False alarms found by two surveys on the test PC are fixed, and two kinds of attack script are now caught. Heur.Script.DownloadExecute judged a one-line minified file by every address in it, so an app that shows its own install command (curl ... pipe bash) as text was rated High; the addresses judged are now those near each fetch. Heur.Script.Certutil now needs its decode or urlcache switch in the same command, and is a Low note inside installed code libraries. iwr or irm piped into iex from a site not on the list is now a note, as curl piped into sh already was; hidden, encoded or from a bare address it is still High. New: Heur.Script.StartupShortcut flags a shortcut made in the Startup folder to a program kept in a temporary, public or downloads folder (not a shortcut to ones own script). Heur.Script.Recon now also catches a fingerprint of the PC read through WMI, PowerShell, Python or Node (four or more kinds of detail, one of them the security product, the hardware id or the installed programs) and posted to a chat or file-drop service. The unmasker no longer expands a batch line that is sure to be dropped: a script of 3000 lines doubling a variable took 15.3 seconds and now takes 1.0, with the same output. Measured on the test PC: over 644123 script files, Medium or higher outside the users own files and the test folders went from 17 with 2.72 (15 in Program Files, 2 in AppData) to none, no errors; the whole scanner over 29712 System32 files flags none, as before; the inert detection benchmark still catches 138 of 139 attacks, and false alarms on its 81 ordinary scripts went from 1 to none. 2447 tests, all passing twice.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.73.0/defs.zip",
-  "defsSha256": "f0ad9f730636d30c103a95b04dc0a323ae39193618061e28ac1189b30c62124d",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.73.0/AzScan.exe",
-  "programSha256": "6F9DFFCC063C9A2892A263ED441302604118F2E1FB0C00E3742ABF5D458D417F",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.73.0/AzScan-Demo.exe",
-  "programSha256Demo": "6B602AE5338D27F9419868E3E1AC63263550D1D5A93C9F0B34D8C078C9596C77",
+  "programVersion": "2.74.0",
+  "defsVersion": "2026.12.08.30",
+  "notes": "GRAFT now judges browser settings in registry files and in scripts that write the registry (reg add, PowerShell, Python, WMI). An extension forced into Chrome, Edge, Brave, Chromium, Vivaldi, Opera, Yandex Browser or Firefox from a site that is not a store, or from a file in a folder anyone can write to, is High. An extension side-loaded through the external extension keys is High. Extensions allowed in from any site, and the search engine taken over, are Medium. An extension forced from the store, as companies do, is only a note. New script rule BrowserSideload: a browser started with an extension kept in a temporary, AppData, public or ProgramData folder is Medium, and High when the script first closes the browser or writes the switch into a shortcut; inside an installed code library it is a note. Measured: 2450 tests pass twice. The inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms. Of the 47 honest scripts on the test PC that contain these words, none is flagged.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.74.0/defs.zip",
+  "defsSha256": "a2ced63f647fe554fc4d84537a0cc3dac56a5be6d968769c465d665af6efcb83",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.74.0/AzScan.exe",
+  "programSha256": "531BB988278EBB982455550B6977F61FB32BFD95924599CFD76EB42C491042B3",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.74.0/AzScan-Demo.exe",
+  "programSha256Demo": "45F9F33AB5BE2E61662A57B645DD3A30EB58C53E304B5B4C66F16E8B3136DC1B",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "zASEzkzt1w/5RCn4Tcynw7F65b8E0dSiqxmodwqU/b\u002Bv1KnbtjlOmP08auJh8\u002Brh4tLc1y3J8SLpVaCsC1sK1g==",
-  "databaseSignature": "TA/ttL\u002BRT3exKQkyBUTuuRLRlV9edSSqYx\u002BNeOLjYedxsgtLP6LduHhTAc\u002B9ppaTvn6HOQkL4JMywolwK8UdWw=="
+  "signature": "v0B3W0dRYtVObT5jCJ/\u002BlHEMZ8YJdFP11VCkw5lwkvc\u002BmrhOX8vfPRQmD7r3aT/QqSeOLiB4W1XTh1ONOMcFAw==",
+  "databaseSignature": "AViNhF3fZlSCIfE8S/CWF4/VhIsAu7bw/ukp89o2pBabEliMLAqdOAiN70EdVPHJMd6T1jJ1YEkNbzkoQJWodw=="
 }
