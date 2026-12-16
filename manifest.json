@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.77.0",
-  "defsVersion": "2026.12.08.33",
-  "notes": "Shortened commands no longer get past the Defender and firewall checks. PowerShell takes any unique start of a switch name, Defender declares short aliases for its switches (drtm, dbm, dioavp, dscrptsc, dips, darchsc, dbaf), and a switch may be given its value after a colon; netsh likewise takes any unique start of a word (advf set allp state off). All of these forms are now caught wherever the full form was: in scripts, in command lines as they start, in the PowerShell event log, in start-up scripts and in installer scripts. An administrator setting other Defender options (catch-up scans, CPU limits) or switching protection back on is left alone. Measured: 2468 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; on the test PC the one installed program script that changes Defender settings stays clean, and no installed script uses the netsh firewall commands.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.77.0/defs.zip",
-  "defsSha256": "0764af76564a5e01057e83e910b8dbaa9f383ae5c4676121d0797c07a24b6ef4",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.77.0/AzScan.exe",
-  "programSha256": "365BD1CA6ED78EAE6C81F02DEB07D439983856EBEAB38300F81FF0D35AC11059",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.77.0/AzScan-Demo.exe",
-  "programSha256Demo": "B48886D1F499E84F7B00081BD7A8E0410D4E866FC4304C3C01054E10FD806929",
+  "programVersion": "2.78.0",
+  "defsVersion": "2026.12.08.34",
+  "notes": "Three more ways of blinding Microsoft Defender from a script are caught. Defender switches handed over in a hashtable (splatting: a table with DisableRealtimeMonitoring set to true, then Set-MpPreference given that table), and a whole drive or user folder excluded the same way. High or severe threats, or chosen threat IDs, set to be let through (Allow or NoAction, by name, number or alias), in scripts, in command lines as they start and in the PowerShell event log. A program kept in a temporary, public, downloads or AppData folder added to the programs Controlled Folder Access lets change the user files, or to the attack surface reduction exclusions, or a whole drive taken out of those rules. An administrator choosing quarantine or removal, letting low threats be, allowing an installed program, or excluding one build folder is left alone. Measured: 2469 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; no script in Program Files or Downloads on the test PC uses any of these settings.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.78.0/defs.zip",
+  "defsSha256": "3b8f44944c7f20fef9483487d6f66da499913ce0a62e9382a7b1afe7b466efa4",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.78.0/AzScan.exe",
+  "programSha256": "AC03C51DC5C5A65118006C545023B32C383B1247459C45FE82FEDA006AC51154",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.78.0/AzScan-Demo.exe",
+  "programSha256Demo": "5C6F827AEBCABF71C7646399B71F248F12F09671E15F022E340F0B589769E7A7",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "V6sOO2\u002Bzl614K6sAqAy5js0eId7zGoOTjrqs5UxK6UsuNWAEBmhEPXdNwELrfnvtuGdXPvcC4aIdKRE/AgvcLg==",
-  "databaseSignature": "EfeuqwpCjC3ALLlwz3PyR70sMzYQFzoQlvPvKoUADuLBKZCMJB7Jx8a9Z2p/cuRCEb3a70iRjSv6cjTt\u002BJciWQ=="
+  "signature": "Q85j25UT6mZ2Ui6kbeBFIl1Eu1/LHZOkNhw1Py\u002BjzLDhJtz7O9p1NBL/SmOVt6s9b0VXfU99Xo8MS7pz5RPJSw==",
+  "databaseSignature": "mg\u002BEnw0avWchXNUYGf/M/Ugp57\u002Bj4wvcTSym03Shubh6k4j\u002BGUXOnGD8WPkWgZrolO4oqIt\u002BznRfoedDfv3nZg=="
 }
