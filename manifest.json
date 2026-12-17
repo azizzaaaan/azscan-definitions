@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.13.0",
-  "defsVersion": "2026.12.08.69",
-  "notes": "AzScan now catches Remote Desktop sessions taken over or watched without asking. Run as SYSTEM, the tscon command switches any signed-in person session to the one running it, with no password: intruders set up a service (sc create with a binpath of cmd /k tscon 2 /dest) or use PsExec -s to do it. A service or PsExec starting a console that runs tscon on a numbered session is now stopped (WARDEN Steal.Session), and a script that runs tscon that way is High (Heur.Script.SessionHijack). Watching someone else session, and controlling it, without the consent prompt (mstsc /shadow with /noconsentprompt) is stopped from an unknown program and reported from a console (WARDEN Spy.ShadowSession, Heur.Script.SilentShadow); the policy that allows it was already reported. NIGHTWATCH catches both in the PowerShell Windows logs, and KILLCHAIN counts them as steps (T1563.002). Keeping your own session alive when you disconnect (tscon with your session name to the console), watching with consent and ordinary Remote Desktop connections are left alone. Measured: WARDEN judged all 851 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2180 PowerShell script blocks in its log, and none is flagged; no script in Program Files, System32 or Downloads on the test PC matches the new checks; 2889 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.13.0/defs.zip",
-  "defsSha256": "9c48a33e2529d159ea73fdbd713f06ef8c80fdb591238a839144809d7be3c801",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.13.0/AzScan.exe",
-  "programSha256": "9D452C07A87A6B3683863FCAC87567279F9930FDC1587B0E32D040279D17113B",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.13.0/AzScan-Demo.exe",
-  "programSha256Demo": "24EC5AC9F774ADA52C650BB050CDA16FA3B4A0A3935D47A702B989F8E24DACB2",
+  "programVersion": "3.14.0",
+  "defsVersion": "2026.12.08.70",
+  "notes": "AzScan now catches the memory that holds Windows sign-ins (LSASS) being saved by Windows own tools, past the usual dumping tool names. Two diagnostic programs that come with Windows can save the whole memory of a running program: rdrleakdiag with /fullmemdmp and tttracer with -dumpFull. Run that way they are stopped from an unknown program and reported from a console (WARDEN Steal.MemoryDump), are High in scripts (Heur.Script.CredentialDump) and in the PowerShell Windows logs (NIGHTWATCH), and are KILLCHAIN steps (T1003.001). Windows can also be told to save LSASS memory to a folder on a silent exit, with no tool at all: the GlobalFlag setting for lsass.exe and its SilentProcessExit ReportingMode or LocalDumpFolder. Those settings are now High for LSASS (GRAFT, as the registry is changed and in registry files and scripts), while the same flag for any other program stays Medium as before. Other uses of the two tools, and silent-exit settings that save nothing, are left alone. Measured: WARDEN judged all 849 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2163 PowerShell script blocks in its log, and none is flagged; the test PC has no LSASS silent-exit settings; no script in Program Files, System32 or Downloads on the test PC matches the new checks; 2895 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.14.0/defs.zip",
+  "defsSha256": "d2740b1eded626d5a814ac2e67e78735784fcf9ee239f1461a2b04c487074e58",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.14.0/AzScan.exe",
+  "programSha256": "A5C37C367A0D8E45CBE152D7FFFCF296D229DC90D8A97FAEAC70DB41A7550CAC",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.14.0/AzScan-Demo.exe",
+  "programSha256Demo": "DAC2A77D33CF0EFC38F5E8A4E751FFCCFB250BBCD3A854C588AFE86369ED6E4A",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "/YrsSp6gg\u002B2cFH/E8Pg5x2pMkB9ZmlUhvvbZ6HdaSpfo6FYB8iQ9NExP74xoP6jTZIykOU1A34WIHsL8byHR2Q==",
-  "databaseSignature": "uxafYL7qkqReZr7gGsbjmErQ6bthTn20L3OAQTIlbMZM8PGRrGFgq1N3dzG657H5JUxM6AT3\u002B0N59kOXdsN3fA=="
+  "signature": "CBNDaU9sGwCVWUx1u9JkYiRf3mYywa9vG5x6m3KBXP3pysnQLE4X3ip7B4UAUZnJn5BR7P0sMfdhQYuDcIyztQ==",
+  "databaseSignature": "NGFaJ7MAps/EQRuyMU0U3DuZE969Cydf6f61eXUUpqC4bD\u002BLSx\u002B9VFB6WeqQ3tUj\u002BZ6kotQ04cJZ1WiY8woGQw=="
 }
