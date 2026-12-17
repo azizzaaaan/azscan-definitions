@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.91.0",
-  "defsVersion": "2026.12.08.47",
-  "notes": "Saved Wi-Fi passwords read in clear text are now caught as the command starts. Stealers collect every saved Wi-Fi password with netsh wlan and key=clear. People also look up their own network password the same way, so WARDEN judges who asks: an unsigned program from a folder anyone can write to (Temp, Public, Downloads and the like) that runs netsh, or cmd or PowerShell with it, to read Wi-Fi passwords in clear text is stopped (Steal.WifiPasswords, High); reading every network at once from a console (an export without a name, or a loop over the list) is reported (Medium); one network looked up from a console, listing the networks, and a signed or installed Wi-Fi manager are left alone. Measured: WARDEN judged all 851 command lines of programs running on the test PC as if each were starting now, and none is flagged by any rule; the one script on the test PC that reads a Wi-Fi password looks up a single network and is run by cmd, so it is not flagged; 2596 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.91.0/defs.zip",
-  "defsSha256": "f1996b7b99048d355ab82a52732ab5601799e324e72200379c7d933a8e64635a",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.91.0/AzScan.exe",
-  "programSha256": "57CA8DDEC711840D8EF819C6F1A5A8D61E2FE368E31B7768F7674DC7F7203F7E",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.91.0/AzScan-Demo.exe",
-  "programSha256Demo": "E55D086DF05B134ECB8DB10EFB469DE5EF40588CEA0235D07FE0BCB62A80EDD9",
+  "programVersion": "2.92.0",
+  "defsVersion": "2026.12.08.48",
+  "notes": "Windows own tools used as a front for someone else code are now caught as they start. Attackers run their code under the name of a trusted Windows program. WARDEN now stops mavinject injecting a DLL from outside Windows and installed programs into a running program, odbcconf told to register a DLL, and SyncAppvPublishingServer given a command of its own after a semicolon (all High). A script run with wscript or cscript under another extension (//e:jscript on a .txt) is stopped when the file is in a folder anyone can write to or an unknown program asked for it, and reported otherwise. A compatibility fix (sdbinst) installed from such a folder is reported, and stopped when an unknown program asks. bcdedit letting unsigned drivers load (testsigning or nointegritychecks on) is reported from a console, as driver developers do it themselves, and stopped when an unknown program asks; pcalua starting a program and cipher wiping free space are stopped only when an unknown program asks. An unknown program means an unsigned program from a folder anyone can write to that is not a console. KILLCHAIN counts the same steps. Measured: WARDEN judged all 853 command lines of programs running on the test PC, and the 141 scheduled task actions and 340 service command lines of the test PC, as if each were starting now, and none is flagged by any rule; no script in Program Files, System32 or the Downloads folder uses these tools this way; 2623 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.92.0/defs.zip",
+  "defsSha256": "2cebc2e44dbbd99aca783e27d92864ac4b26d7fc0e1bb93dccc519eeb419469c",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.92.0/AzScan.exe",
+  "programSha256": "7709C5172AAFDA6C2DC0D8E226E0D8ED34F7DE535949DE4538A422F2E7EDC61C",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.92.0/AzScan-Demo.exe",
+  "programSha256Demo": "08A2F5F92362A07005F005676B358B0EC1B310A1F3B7B1B28207700CD06151D3",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "IpdqGPmRRaQiu6rBO/v3eZoPPPxQx/nNxKTQS9WXICp850IVtACCzQGk/nIBE0/93HVlKx3NwIU663w8dmkymg==",
-  "databaseSignature": "eJO0fdcxZp2w6Ggz2Ae2HGkVwn/MK7lhumRVaeZxLD0LC6H/pgVNbH/fr9fiihXdhmQRu5fQ2LwuraW/8lgdPg=="
+  "signature": "dtbzISd4UkouULTiBCgCbYL6I3Mp\u002BAUf1Vvq7MUUTS9saAbciYXrxRF53zWzBAejR3VUTsGRRMETK1oglBJ5qg==",
+  "databaseSignature": "V603hgqHA356JHpgDWtG24xTm7eLMKI4tsUfGgQd4xNjqwPLZ9eDOqIhZmUpQVTCqQQkrf97wzEU5me87s0aGg=="
 }
