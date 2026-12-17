@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.4.0",
-  "defsVersion": "2026.12.08.60",
-  "notes": "WARDEN, which judges programs as they start, and the script check now catch Windows own programs used to fetch what runs next, or to hide it: finger, an old lookup tool, asking a server on the internet for text (ClickFix pages have people paste finger name at host piped into cmd, so the answer runs as a command), stopped; conhost started with --headless and a shell or a program from a user folder, so it runs with no window at all, reported, and stopped when it fetches from the internet or an unknown program started it (terminals start conhost --headless with switches only and are left alone); the lock screen picture downloader told by a script, console or unknown program to fetch from the internet, stopped; the old dot NET internet launcher ieexec running a program from the internet, stopped; PresentationHost opening a browser app from the internet, stopped, or from a user folder, reported. KILLCHAIN counts these as steps. Measured: WARDEN judged all 850 command lines of programs running on the test PC, including 5 terminals started with conhost --headless, and its 141 scheduled task actions and 340 service command lines, and none is flagged by any rule; no script in Program Files, System32 or Downloads on the test PC matches the new patterns; 2755 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.4.0/defs.zip",
-  "defsSha256": "cb0b7bd9a94e9bbca355b038eb9866e9b430c3ddbb6033a956de73351bace22a",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.4.0/AzScan.exe",
-  "programSha256": "80D8CCC21739DA3D29FC36BA290E92B4A418176BAAD22A9D31ED2E5572F3D52D",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.4.0/AzScan-Demo.exe",
-  "programSha256Demo": "C0E1E2103CEFA42BC2D40809D337CF907E92958F24A54D29419BE4EA8144569D",
+  "programVersion": "3.5.0",
+  "defsVersion": "2026.12.08.61",
+  "notes": "NIGHTWATCH, which reads the PowerShell that Windows logs, now knows what WARDEN judges at launch since 2.97: commands fetched from a server with the old finger tool and run (the ClickFix trick), a file fetched from the internet through the lock screen picture downloader or ieexec, a shell run through conhost --headless with no window at all, a browser started with an extension from a hidden folder (as ChromeLoader does), and ScreenConnect set up for unattended access. The same programs at their own jobs are left alone: finger asking the PC itself, a terminal started by conhost with switches only, an extension being built in a folder of its own, and a ScreenConnect support session. Measured: NIGHTWATCH judged the 2181 PowerShell script blocks now in the test PC log and flagged none; the 2755 tests, whose NIGHTWATCH test gained 6 checks, pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.5.0/defs.zip",
+  "defsSha256": "628ff5886667733f77e888633402b3bf444f5898c53365b2b48f08af3d17dd5d",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.5.0/AzScan.exe",
+  "programSha256": "B0BE78668252A0ACC5AA17C528ACB3CA620ECC79521A0CDFB248AECB5B372B9E",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.5.0/AzScan-Demo.exe",
+  "programSha256Demo": "2F2982EE8A0105161B0282107EE0A648A45D8A57EDC9540BC795C0527A88EEFD",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "zFFMcCPcTrING9s2ju4uovTvAvZopQ6PkLarhY0XmrmI7oyAKEd7aQUm07pA2AbqSI1Iv79zQ6UBXd6SInOv5A==",
-  "databaseSignature": "Kruma5pzTasRCQEi5vXRYVlCUSdnO9hULFHx2NmsHPryRVPjeZ1oDwSAWep5me7WrFokNp2Y4LRzOBQmFe6JYw=="
+  "signature": "kqPqyBLwqt94N9Q2zKekwM7ADx9aWzAziDppSGtIyt4dpyrKSA2LQvH84a06J3Z3omILwmNu17e785eFl3XMKw==",
+  "databaseSignature": "4ve9Em3uY2uzoT8/oJKBBUgj4Eikldwrk\u002BSBudUvyYRU/4IaGpo7KdNAT/lylPxcwdBDdcYZ2Ds5GK\u002Bs0pFDPw=="
 }
