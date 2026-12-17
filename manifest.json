@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.11.0",
-  "defsVersion": "2026.12.08.67",
-  "notes": "AzScan now catches the decoy that fake check pages have people paste, and the way ransomware crews map a company network. A fake verify you are human page puts a command on the clipboard and has the person paste it into the Run box or the File Explorer address bar; the end of that command is a comment the person sees, such as I am not a robot - Verification ID 4821, or a document path padded far to the right so the address bar shows only the path (FileFix). A pasted command carrying that decoy is now stopped whatever runs in front of it (WARDEN ClickFix), is High in the PowerShell Windows logs (NIGHTWATCH), and is a step in KILLCHAIN (T1204.004). The company network written out to files with AdFind (its users, computers, groups, trusts and domain controllers), also when AdFind is renamed, is reported in scripts (Heur.Script.DomainDump), and KILLCHAIN now counts listing the domain administrators and AdFind bulk listings as discovery steps. Ordinary commands with a plain comment, a single AdFind lookup and scripts that only mention CAPTCHAs are left alone. Measured: WARDEN judged all 849 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2248 PowerShell script blocks in its log, and none is flagged; no script in Program Files, System32 or Downloads on the test PC matches the new checks; 2863 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.11.0/defs.zip",
-  "defsSha256": "5a67cd92b554b9e16523ea617890dae0a72cb8db5cc9110174d3739590758af7",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.11.0/AzScan.exe",
-  "programSha256": "8EDFD2E2FC5F1C9D06BD6A282DBC8593C47173F0587F374D07EA468EAE204E62",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.11.0/AzScan-Demo.exe",
-  "programSha256Demo": "CC0B94D2F597AF938F755691534B4618416F65D8B053EFF5CA5565076E583710",
+  "programVersion": "3.12.0",
+  "defsVersion": "2026.12.08.68",
+  "notes": "AzScan now catches the Sticky Keys backdoor as it is made, and the firewall switched off from PowerShell. Sticky Keys and the other helpers the Windows sign-in screen can start (Utilman, the on-screen keyboard, Magnifier, Narrator, DisplaySwitch, AtBroker) swapped for a command prompt give anyone at the sign-in screen a console with full rights, no password needed. A command that copies or moves a console over one of them is now stopped as it starts (WARDEN Backdoor.Accessibility), taking one of them over first with takeown or icacls is reported, the swap is High in the PowerShell Windows logs, by a copy or by a debugger set for the helper (NIGHTWATCH), and the script check now covers every one of these helpers and the PowerShell, pwsh, explorer and conhost forms. Set-NetFirewallProfile -Enabled False is now stopped like the netsh way (Disable.Firewall). KILLCHAIN counts the swap and the takeover (T1546.008) and the firewall switched off by either way (T1562.004) as steps. A helper backed up or put back from a backup, reading its rights, and changing a firewall profile setting other than switching it off are left alone. Measured: WARDEN judged all 849 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2118 PowerShell script blocks in its log, and none is flagged; no script in Program Files, System32 or Downloads on the test PC matches the new checks; 2875 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.12.0/defs.zip",
+  "defsSha256": "f156ef53e4730c46905295f8c2bb1520612a5bdeda3d72f8e051746c0429e460",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.12.0/AzScan.exe",
+  "programSha256": "F73BB2D1DABEEA6EEA24D793C35EC02DEEA1E31CC1CBC93B203D08F7209130D5",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.12.0/AzScan-Demo.exe",
+  "programSha256Demo": "9BAA121E2E94D9CDB91B3724FF54377BB79D8F3991684DA55FB598B775F46CFF",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "IRYcQMpUlj6hi3cxoy108boXsBOL3srY4JNixs\u002BMfyaLLSpdcUiH90WScfh7Blz9AyZyeWBVbhi7fcvSaYomVQ==",
-  "databaseSignature": "fnomVgEZS5XZWjyeBttsh8iksRR5Q8d32a02c58lhfWtgqJ0ydULnL8zVlHN/A0w8f/KKoaVbO4\u002BqAI\u002BjR1ocA=="
+  "signature": "8ykf2EQdMNfKVfnB2kmxr6n2Muvpjm5qmy0\u002BJftp8FctEtctjz5ZEDYBy1aXz9r2wlSKjCdJQdKhzt8zUwulNA==",
+  "databaseSignature": "lr77udIE8IwsiYMhIXVBBwDnONKU8JYAaEP7nXExA4WA2xe/IFffBNV63zKdpfeL2gj9a2/f\u002BERqkm3g\u002Bq/m5Q=="
 }
