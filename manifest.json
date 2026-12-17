@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.24.0",
-  "defsVersion": "2026.12.08.80",
-  "notes": "Shortcuts and Office macros are now judged by the script engine too, as PowerShell commands and the PowerShell log are since 3.23. A shortcut that starts PowerShell, cmd or mshta with a command the script engine flags High (saved passwords sent away, Windows password database copied out, a program downloaded and started, and the rest) is High by itself, however plain the shortcut looks otherwise; before, only its own weights (an internet address, an encoded command, a hidden window, a document icon) counted. A macro is judged by the script engine checks as VBScript, so one that sends saved passwords away or starts a command that copies the password database is High even when it does not run by itself and fetches nothing; a download it starts is left to the macro rules, which know whether it runs by itself. WARDEN now also judges an mshta command that is a whole script (vbscript: or javascript:) this way when its rules have nothing to say. Only High findings count, as in 3.23. Measured: all 1389 shortcuts on the desktops, in the Start menus, on the taskbar, in Send To and in Recent on the test PC were judged and none is flagged; NIGHTWATCH judged the 2334 PowerShell script blocks in its log and WARDEN all 848 command lines of programs running on it and its 481 scheduled task actions and service command lines, and none is flagged; the test PC has no Office files that can hold macros, so the macro change is measured by tests only; 3041 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.24.0/defs.zip",
-  "defsSha256": "ee4358836eba0227c22a55cd04470a7508abf9e8292302fe2b20cc42dcf643a4",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.24.0/AzScan.exe",
-  "programSha256": "EE17B27E98D05A9580889D6B1AF7D6F1311BD653946F96F31A6CEFA85F5C42FD",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.24.0/AzScan-Demo.exe",
-  "programSha256Demo": "F4D742D51A693A7E554BED6EF63E9C2A079720C64EC2EFB188D068FF66CFDAF7",
+  "programVersion": "3.25.0",
+  "defsVersion": "2026.12.08.81",
+  "notes": "Python and Node get the checks PowerShell already had. Code fetched from the web and run in memory without being saved (Python exec of urlopen or of requests.get, Node eval of a fetch, then(eval), new Function of it) is now judged as the PowerShell download cradle is, by where it fetches from: an address of digits or plain http is High, an unknown site Medium, a trusted one (the Python packaging site) nothing. Saved browser passwords sent away are now also caught when the code writes the browser folder with forward or doubled slashes or as the parts of a path (Google, Chrome, User Data), and when it posts with fetch and method POST, axios, httpx or urllib; before, only a single backslash and a few senders counted. WARDEN now also judges the code handed to Python or Node on the command line (python -c, node -e), which is never a file a scan could see, with the script engine as a .py or .js file (High only, as for PowerShell and cmd since 3.23); Python or Node starting a script file is left to the rules. Measured: the script engine was run over 74704 Python and JavaScript files in the code libraries on the test PC (Python, Node and editor extensions); the files mentioning eval, exec or new Function, and those mentioning chrome, user data, cookies or post, gain no new finding, and nothing new is Medium or higher; WARDEN judged all 845 command lines of programs running on the test PC (96 of them Python or Node, none with inline code at the time) and its 481 scheduled task actions and service command lines, NIGHTWATCH its 2349 PowerShell script blocks, and the shortcut check its 1389 shortcuts, and none is flagged; 3051 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.25.0/defs.zip",
+  "defsSha256": "28666801bb5eb6fb3968bd543169d6ad293b2ece9300d66298d473eccf349962",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.25.0/AzScan.exe",
+  "programSha256": "FA7D4311A0A860C8347F7B76FFC93965742CB56715AE1B4075AF40DA70B69998",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.25.0/AzScan-Demo.exe",
+  "programSha256Demo": "46ABC6CA822C5028D73D08CBAFB82B3D32456C28E3523AD329A538DAA9A68A5C",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "g4GRLPAIlEJ4dD/Z2ndDn18zjbeAsO6tD1EmsxYSnkbzpNnpx50SGWxbnXelJc0KYF\u002BoNQkWXpQtXoSGxCLw3Q==",
-  "databaseSignature": "GvwpWe9ilaPmMEj9TATbsnTo0yoMm\u002B\u002BeKGinsWUA8iVnMmqOOunAfZM0rjW7AkfKObGs6qjAwnMul6bXbtag4w=="
+  "signature": "r4iAALbtHrPbgqioFzVE2/Hw7BiaMUIS8aKXl4vk\u002BvVxRrrc61YTadNnsFNQto7MVLcdqtroUnWnxiFgrkvs4w==",
+  "databaseSignature": "EHu7O542HDN\u002Bwrj8m7y8jiJtksgjNt9ZnwnoArgnaSG111qXFjZ6uBQcsqnxWDjaAZe0/2l7UBg/nu\u002BWsXGuIQ=="
 }
