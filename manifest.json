@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.83.0",
-  "defsVersion": "2026.12.08.39",
-  "notes": "System Restore switched off, which deletes its restore points, is now caught: the Disable-ComputerRestore cmdlet, wmic SystemRestore call Disable, Invoke-CimMethod on the SystemRestore class, and the SystemRestore WMI object Disable call a few lines on. In scripts it is Heur.Script.RestoreOff at Medium. As the command starts, WARDEN reports it as Ransom.DisablesRecovery at Medium without stopping it, since some tweak tools do it too; the PowerShell event log reader reports it, and the attack chain view counts it as recovery taken away (T1490). Switching System Restore on, making a restore point and listing restore points are left alone. Measured: 2513 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; no script in Program Files, Downloads, Desktop or Documents on the test PC switches System Restore off.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.83.0/defs.zip",
-  "defsSha256": "e3c9c66a0674a02300681b164ec238f2666444ea1f199049135acf9d121129d8",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.83.0/AzScan.exe",
-  "programSha256": "6B7CA399E6AF4CD501F8BF8DDBA05CB4CA4ECEE9458803FA92FD72D5B46AAD31",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.83.0/AzScan-Demo.exe",
-  "programSha256Demo": "99B4E0A1FE8B286AA173DB9B805A597380336A67381651607E4E6FFE549FF616",
+  "programVersion": "2.84.0",
+  "defsVersion": "2026.12.08.40",
+  "notes": "Two steps ransomware takes right before it encrypts (BlackCat, LockBit, Conti) are now caught: a whole drive given to everyone with full control, every folder down (icacls on a drive root with grant Everyone F and /T), and links allowed to reach network folders (fsutil behavior set SymlinkEvaluation R2L:1 or R2R:1). In scripts each is Heur.Script.RansomPrep at Medium, and both together High. As the command starts, WARDEN stops the whole drive grant (High) and reports the link setting (Medium); the PowerShell event log reader reports both, and the attack chain view counts the link setting. A folder of its own, read access, one level only, and links kept local are left alone. Measured: 2528 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; the 3 files on the test PC that run icacls with Everyone (read access to one file, or test code that denies writing) scan clean, and nothing there sets SymlinkEvaluation.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.84.0/defs.zip",
+  "defsSha256": "7a5a5b0801a4d221f4815afac2f928d0bcc59d7cade74c243e668f1d217c5df2",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.84.0/AzScan.exe",
+  "programSha256": "F2ED8C6608652C9AFB967613F30B7AE20B04FC543B4FF486A13A035BE5CE218C",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.84.0/AzScan-Demo.exe",
+  "programSha256Demo": "EC66381049F73D6DC673778063F9147AAE452C875B792A318267B7E33E714329",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "Tmx4JhEGlKR1rvswYb7c8qZICFSj63CsUjkUIIxoJtE9\u002BQvJ4vrGOZXZpaqkOi\u002BTfRxo3uThjAYzc9ivdweKbg==",
-  "databaseSignature": "8fBC5AXq9Qomginmyiq1yLanDr1DmaxO5OFcRSTZW8t4dAUjL1a3ACOWI\u002BsRor9ve7lmpgXNFEnEPV/86OOE2w=="
+  "signature": "gjk9ToSnwQdHiouwJeeTJo0QhRfTSEsCVNNfVvpsLzoYMYC\u002BuRT7Z/uXk4nJWmqzTOpTeVzR5q0vpaU2dtPacg==",
+  "databaseSignature": "0L4QvgphhU1/t3m0Nf8iczlznQ6KclBVNQN7BFwu0DN52035SpyjRn8Jyvq/hU6ewx4/7G1DRrRhOcErf3M35w=="
 }
