@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.7.0",
-  "defsVersion": "2026.12.08.63",
-  "notes": "Two more ways of taking protection apart quietly are now caught at launch (WARDEN), in scripts, in the PowerShell that Windows logs (NIGHTWATCH) and as KILLCHAIN steps. All of Microsoft Defender definitions removed with no new ones fetched, which leaves Defender unable to recognise anything: stopped from an unknown program, reported from a script or console (Disable.Definitions, Heur.Script.DefenderWiped). Microsoft own fix for update trouble, which fetches new definitions straight after, is left alone. A Windows code policy put in place from a temporary, download or public folder, which can stop security programs and their drivers from starting at all (the trick known as Krueger): stopped from an unknown program, reported otherwise (Disable.CodePolicy, Heur.Script.CodePolicy). Policies from an IT network share are left alone. Measured: WARDEN judged all 847 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2200 PowerShell script blocks in its log, and none is flagged; no script in Program Files, System32 or Downloads on the test PC matches the new patterns; 2800 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.7.0/defs.zip",
-  "defsSha256": "d365a24831773aa2aec3a1354c48e377dbd76a2d788e3d94bb4aa7f7d63d03ce",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.7.0/AzScan.exe",
-  "programSha256": "12D77676E0DA25BAB0FCBB46658681F6019F10A4C9197789FF3CF3B808C4F7FA",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.7.0/AzScan-Demo.exe",
-  "programSha256Demo": "9F30494E5E3391580D4926FDA1F81DE07A6A3D7E2EB122E09284C34ADE1436AF",
+  "programVersion": "3.8.0",
+  "defsVersion": "2026.12.08.64",
+  "notes": "Port forwards are now caught everywhere AzScan looks. Intruders forward a port (netsh interface portproxy) to reach remote desktop, file sharing or remote management on the computers behind one they hold. Set up by an unknown program: stopped (WARDEN, Tunnel.PortForward). To remote desktop, file sharing, VNC or remote management from a script or console: reported, in scripts (Heur.Script.PortForward, High when remote desktop is switched on as well), in the PowerShell Windows logs (NIGHTWATCH), in registry files and reg commands (Heur.Reg.PortForward), as a KILLCHAIN step (T1090), and on the PC itself, where POSTERN now reports any port forward that leads to them. A developer forwarding a web port to WSL is left alone. Also: a registry change that switches on Restricted Admin, which lets remote desktop accept a password hash in place of the password, is now said (Low). Measured: WARDEN judged all 851 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2143 PowerShell script blocks in its log, and none is flagged; the test PC has no port forward; no script in Program Files, System32 or Downloads on the test PC sets one up; 2810 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.8.0/defs.zip",
+  "defsSha256": "167db47e330324540eb95ba7796b80e9e7b4e191efa4ef39f6752cda3e66aef9",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.8.0/AzScan.exe",
+  "programSha256": "8E74F1BC23B4D9129FB6965B5CEC5E4CFD6C29FEE0CF9A4EBFBEEABA17342996",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.8.0/AzScan-Demo.exe",
+  "programSha256Demo": "7484963A5921E7AA67EA687CA8A0B75660BB4F27D305E0BFC63394F33566B6B9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "YDOQkXjiIRRNJNAUfcny6E9aUtbNMSF8NpSy5QNFn136uPC0cG8BvxshdzhtyA8JHvMNpbfCE0GzsED1aSNmsw==",
-  "databaseSignature": "ycfxz963U1vNzRo4Xd88rLmA9JAzQWw11oF3dQKQ5TJTK\u002BE7YvVloO9EPqb94Z1xemC8qgKum7E\u002B/fU6PLgkGQ=="
+  "signature": "6z8kImI0rilagXd4qOf132gJYa2JCY\u002B2ftT4KjOLoY3anLc\u002BYlmm\u002BfGBKi4R5w2RHuOnWQ99/jyeS/OUjqeoxA==",
+  "databaseSignature": "p7LfMtZAxwPvC5GVi4Q1yA9s58BhbFJo24F2giXp3vtFD\u002BP/rjGEOaPt//ITXrScQJfK2HORPhtC\u002BlgNMgnQ7w=="
 }
