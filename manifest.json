@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.18.0",
-  "defsVersion": "2026.12.08.74",
-  "notes": "AzScan now catches Active Directory being mapped for ways to take it over, and Windows certificates being asked for in the name of someone else. SharpHound, the collector behind BloodHound, is recognised by its name, or renamed by options only it has, and Invoke-BloodHound in PowerShell; Certify asking for a certificate with /altname: or /onbehalfof:, and Certipy with req and -upn or -dns, are certificate requests in the name of another person, which sign in as that person; looking for templates open to that (find /vulnerable, find -vulnerable) is reported. WARDEN stops these from an unsigned program in a folder anyone can write to and reports them otherwise (Behavior.Recon.ADMap, Behavior.Steal.Certificate, High for a forged request), scripts are reported (Heur.Script.AdMap, Medium) or High (Heur.Script.CertForgery), NIGHTWATCH finds them in logged PowerShell, and KILLCHAIN counts them (T1087.002, T1649). The same option letters on other tools, listing templates without asking which are open, and the certreq tool of Windows are left alone. Measured: WARDEN judged all 851 command lines of programs running on the test PC and its 481 scheduled task actions and service command lines, and NIGHTWATCH the 2154 PowerShell script blocks in its log, and none is flagged; no script or text file in Program Files, System32 or Downloads on the test PC matches the new checks; 2942 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.18.0/defs.zip",
-  "defsSha256": "10f27aead1acfa1a3493025e87e1b1da3236dfe9930ff32ad0703f02d0d48aa8",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.18.0/AzScan.exe",
-  "programSha256": "DEC61724AA70371F443E2D8FE9B97A931C1C61AADC4F9EA361974E8776E6125C",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.18.0/AzScan-Demo.exe",
-  "programSha256Demo": "AB516BFA64AC882370BB300A55B6A094D460D569E2FC5848DF8D32D58B36F303",
+  "programVersion": "3.19.0",
+  "defsVersion": "2026.12.08.75",
+  "notes": "AzScan now catches three more ways into a Windows domain. Shadow credentials: a key of the attacker added to another account, which then signs in as it (Whisker, pywhisker, Certipy shadow, or msDS-KeyCredentialLink written from PowerShell or PowerView). DCSync: every password hash in the domain copied the way domain controllers copy them (Impacket secretsdump -just-dc, Invoke-DCSync; DSInternals Get-ADReplAccount is reported, as administrators audit with it). Delegation: one computer allowed to act for anyone on another (Impacket rbcd -action write, or the msDS-AllowedToActOnBehalfOfOtherIdentity attribute written directly). WARDEN stops these from an unsigned program in a folder anyone can write to and reports them otherwise (Behavior.Steal.ShadowCredentials, Behavior.Steal.DomainHashes, Behavior.Steal.Delegation), scripts are flagged (Heur.Script.ShadowCredentials, Heur.Script.DcSync, Heur.Script.Delegation), NIGHTWATCH finds them in logged PowerShell and KILLCHAIN counts them (T1556, T1003.006, T1098). Delegation set up the usual way, Set-ADComputer -PrincipalsAllowedToDelegateToAccount, is how the Enable-SmbDelegation command of Windows itself does it, so it counts only from an unknown program. Invoke-BloodHound is now seen inside an encoded PowerShell command too. Fixed: five older checks needed something between a tool name and its option, so curl -o in a startup script, psexec -s, and certipy req -upn or find -vulnerable straight after the verb were missed. Measured: WARDEN judged all 848 command lines of programs running on the test PC and its 481 scheduled task actions and service command lines, and NIGHTWATCH the 2235 PowerShell script blocks in its log, and none is flagged; no script or text file in Program Files, System32 or Downloads on the test PC matches the new checks; 2975 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.19.0/defs.zip",
+  "defsSha256": "0e969ff9f7b970419d4df04737f83290ad9ab639fbc455c1389e790b3112f883",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.19.0/AzScan.exe",
+  "programSha256": "F684C8FBF7F046F94EA5BAE8F5A4E3FFDF56B636694DF4038AE2BF85274958ED",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.19.0/AzScan-Demo.exe",
+  "programSha256Demo": "6644799A3DB86A83E0A2FC64F98C730CF81CA8FD50B5890773F9E8920937DFCC",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "4ZFTO8CyWIMcx5RjQ9veJP3271ZVp1T9A2RO5CmGy1qxDAb2Bw5x3FahV3vuV35kU8cWNMvWX4L0ekK7HDTC/Q==",
-  "databaseSignature": "Ki6cwzcNS0AAHHeW2lvhZmV91UvPICiXoO1LQqefpKOe9PYYUhKM0D3lnFq6Sml5J3x2h5bgIQmv4lwc4/TLbA=="
+  "signature": "igy/CUELhBr6ALGIs50gRRm4/Ksnrge7L2yR844r0F0iiR0J5lWVILUkuE2d1deZO19sdNIDaRnABp7XmbPbcg==",
+  "databaseSignature": "2kvhPd9wG0l76e3x/V27NxA7FtTYW\u002BYL5Cvaqovi6n93thXX2kD\u002BdNJwItb5rxji\u002BfCB\u002BUT1bzc27Jhk5E3UOA=="
 }
