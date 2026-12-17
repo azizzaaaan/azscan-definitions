@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.80.0",
-  "defsVersion": "2026.12.08.36",
-  "notes": "Two more ways of covering tracks are caught in scripts as Heur.Script.WipesTraces: the file system change journal deleted (fsutil usn deletejournal), which records what files were changed, is Medium; PowerShell command history deleted (ConsoleHost_history.txt or the PSReadLine history path removed or overwritten) or switched off (HistorySaveStyle SaveNothing) is a note. The attack chain view counts both as hiding (T1070). Reading or showing the history, and asking about the journal, are left alone. Measured: 2490 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; the 3 installed program files on the test PC that name the history file only read it, and all scan clean.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.80.0/defs.zip",
-  "defsSha256": "2e9314241a18db94ffa38edd899755d2e3edbd1980085ed11e2b140b5881f968",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.80.0/AzScan.exe",
-  "programSha256": "91B2866599EE0E564CCCECCA16E471439E6950E04BC0BD51E81B17AFD5882985",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.80.0/AzScan-Demo.exe",
-  "programSha256Demo": "DEB17809F3D027A99BF68C10454F210B6EB87D335DD3559B5B7807B754AD9B25",
+  "programVersion": "2.81.0",
+  "defsVersion": "2026.12.08.37",
+  "notes": "The Windows Recovery Environment switched off (reagentc /disable), which ransomware does alongside deleting shadow copies so the PC cannot be repaired, is now caught. In scripts it is Heur.Script.BootDisable at Medium when it is switched off and left off; a script that switches it off and back on (a recovery partition being resized, as Microsoft instructions do) is left alone, as is reagentc /info. As the command starts, WARDEN reports it as Ransom.DisablesRecovery at Medium without stopping it, and the attack chain view counts it as recovery taken away (T1490). Measured: 2496 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; no script in Program Files, Downloads or System32 on the test PC uses reagentc /disable.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.81.0/defs.zip",
+  "defsSha256": "695fd7ff9737c49bd594f2cf1aa45a78ee795a030482f6494b205a446ad855d4",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.81.0/AzScan.exe",
+  "programSha256": "7704505F190ED988EB06A5FB0732A719052F560A0942B9171F1299EEA87F67BA",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.81.0/AzScan-Demo.exe",
+  "programSha256Demo": "A892A87A4B6E0CFB2993FDA451B3F19FD12CF00D12CA3318B7AA7108A98BA7F0",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "v75V1In\u002BoGXXhhf6MnlBO9dJWALTiRuD272sWwVu4XJa6mH6P8kup7HaDinZQtVVr6M2SQnDa8Xoe8HPck54lw==",
-  "databaseSignature": "YF9EIcY6DuCWMFtAUdzEB9OA6b1Ct6uH6T52liBzO0ZGGFKaCHugjztUnGKu7dVZxhwnHCqdZXZH48iPrF\u002BCUA=="
+  "signature": "Qp4Y6jrI8Mdel3U4fDBA9yr8rp60K48nnUQTq7kU22UE3Vliw9vWPluFGo4/ScgZjz0qalqnUzCtlTpGueSuPw==",
+  "databaseSignature": "ooRJ7JkW9P3Zx/foPKVa\u002B5b5ridRhNfm00iNjBf46zLG0FJwQgoVoklf0bB04yerU7ukHydgQkHl3ZxQ1Csf2A=="
 }
