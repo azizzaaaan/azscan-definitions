@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.96.0",
-  "defsVersion": "2026.12.08.52",
-  "notes": "Scripts that let someone in are now caught, not only the programs they start. A script that gives AnyDesk or RustDesk a password for unattended access is reported (Heur.Script.RemoteDoor, Medium) with the warning that matters: if someone on the phone or in a chat asked you to run it, it is a scam. When the same script also reads the ID and sends it away, it is a scam kit or a backdoor: High. A script that puts remote desktop, file sharing, VNC or remote management through a tunnel to the internet (ngrok tcp 3389, ssh -R to one of those ports) is High. Installing remote control, a web port put through a tunnel and a local forward are left alone. NIGHTWATCH, which reads the PowerShell that Windows logs, catches the same in logged script blocks, and the ATT\u0026CK map names them (T1219, T1572). Measured: NIGHTWATCH judged all 3122 PowerShell script blocks logged on the test PC and flagged none; no script in Program Files or Downloads on the test PC matches the new script check; 2665 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.96.0/defs.zip",
-  "defsSha256": "adce27cbc0c60b34ad6129abf3a38ffbc8a92e968fa9c649dfe71a7f84b5dc2b",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.96.0/AzScan.exe",
-  "programSha256": "530C3213CA1F6E3E0312DB24961CCDB18B1BDFECA44EB467CD7643A21807A5FC",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.96.0/AzScan-Demo.exe",
-  "programSha256Demo": "36674D556DCEB6E4145C486B5EFD9A768BA64EA83B92DA18111BF4105166F486",
+  "programVersion": "2.97.0",
+  "defsVersion": "2026.12.08.53",
+  "notes": "ScreenConnect, the remote-control tool support scammers and intruders use most, is now judged when its client starts set up for unattended access (e=Access in its address). Its installer puts that client in Program Files as a service, so a copy running from a folder anyone can write to is reported (Remote.Unattended, Medium) with the warning that matters: if someone on the phone or in a chat had you install it, it is a scam. Set up by an unknown program, or connecting through a relay on AzScan blocked-hosts list, it is stopped (High). An installed client and a one-time support session are left alone. KILLCHAIN counts unattended ScreenConnect as a step too. Measured: WARDEN judged all 852 command lines of programs running on the test PC, and its 141 scheduled task actions and 340 service command lines, as if each were starting now, and none is flagged by any rule; 2671 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.97.0/defs.zip",
+  "defsSha256": "6a0d62ce3440b71418315edf2c75a05cab3b8b2a5376482b75b16de579bb7f9b",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.97.0/AzScan.exe",
+  "programSha256": "98C853B1CB093F25ABD4824982299DDDA73C2A1FF9EF709CDA8B2C1A4648B69A",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.97.0/AzScan-Demo.exe",
+  "programSha256Demo": "9C73548D944AAF2D00C762A1CE6B33A1B1A3B52D5E7A99B90B07C7BA244BAEE6",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "JZ4TNxqdcN\u002B8LGJyQ9dC\u002Bke\u002B5jqUq8Py2sJyJwecI4tKyu0mMbEFutrImhzOJ3OtiX6fBBFPkeKD6XQLkP8FpA==",
-  "databaseSignature": "C5G9RbVfD87VPunVUXX7MXE/aVs8pLS1N99sGctGbfefi6F\u002BykdGWKAY4RMZ4fHTtq4HudakUVbdSEtVewF2aA=="
+  "signature": "jw8Cf1zIoLjOFpNVX7hZpikK7/Doa70DcEIyO3LO12DZ\u002BuG7hiIsNtEx3Hzp9gqMwmFkJiIpHDKSEHP5ZwO2MA==",
+  "databaseSignature": "ejKOvpuCoCLcsEW2NbhfdytdpV6H2n/QinGugxE/k2eiCCrveD7h5zimBtlEnSy7Y4u68LQk5PSIQpPY1EEaVg=="
 }
