@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.16.0",
-  "defsVersion": "2026.12.08.72",
-  "notes": "AzScan now catches Windows event logging being switched off quietly, below the logs themselves. The logging sessions that feed the event logs, and the two that Microsoft Defender relies on, stopped or deleted with logman, emptied of a source with logman update and --p, or changed with Remove-EtwTraceProvider or Stop-EtwTraceSession, are stopped from an unknown program and reported from a console (WARDEN Evasion.ClearsLogs), are Medium in scripts (Heur.Script.ClearsLogs), are High in the PowerShell Windows logs (NIGHTWATCH), and are KILLCHAIN steps (T1562.006). In the registry (GRAFT, as it is changed and in registry files and scripts), the security log session set not to start is High, the other event log sessions and the Defender ones Medium, PowerShell, Defender, Sysmon, security auditing or script scanning taken out of an event log session High, and the PowerShell, Defender or Sysmon operational log switched off Medium. Other logging sessions and log channels, most of them off by default (809 of 1210 channels on the test PC), and a trace session of your own, are left alone. Measured: WARDEN judged all 848 command lines of programs running on the test PC and its 481 scheduled task actions and service command lines, and NIGHTWATCH the 2139 PowerShell script blocks in its log, and none is flagged; the five watched logging sessions on the test PC are all on and none of the watched sources is taken out; no script or registry file in Program Files, System32 or Downloads on the test PC matches the new checks; 2922 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.16.0/defs.zip",
-  "defsSha256": "1cd312c5ee18a03644593fa6a9a2f92a2376dbd3ec828d08ef3517ac9fad89e4",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.16.0/AzScan.exe",
-  "programSha256": "BEE8B01EA250D1F9C90F41034A2F727FD20FB26DA44FC93658357CEE258A836A",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.16.0/AzScan-Demo.exe",
-  "programSha256Demo": "0F1659AC09A1FECD1DEC21794F72EFFC9312FB11C779CCC314F247CEF1E1DE16",
+  "programVersion": "3.17.0",
+  "defsVersion": "2026.12.08.73",
+  "notes": "AzScan now judges four more places where Windows loads a library into a system service or into every program, at the moment they are written: a time provider for the clock service (W32Time TimeProviders DllName), the network autodial helper (WinSock2 AutodialDLL), a name lookup provider (NameSpace_Catalog5 LibraryPath), and a sound or video codec (Drivers32). GRAFT judges them as the registry is changed, and in registry files and scripts: a library kept where a user can write is High (Heur.Reg.TimeProvider, Heur.Reg.Winsock, Heur.Reg.Codec), one outside Windows and installed programs folders is Medium, and Windows own, installed programs and bare names Windows finds itself are left alone. A time provider added with reg is also a KILLCHAIN step (T1547.003). GATEKEEPER already listed these places when they were found on the PC; now they are caught as they are set. Measured: on the test PC all 95 values in these places are Windows own, an installed program, or a bare name, so none is flagged; WARDEN judged all 849 command lines of programs running on the test PC and its 481 scheduled task actions and service command lines, and NIGHTWATCH the 2155 PowerShell script blocks in its log, and none is flagged; no script or registry file in Program Files, System32 or Downloads on the test PC names these places; 2924 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.17.0/defs.zip",
+  "defsSha256": "d0004a1885e6966d49b028646af35a8fb42f3ebd398e21f017d43faf189233f5",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.17.0/AzScan.exe",
+  "programSha256": "6BB78983AC85766C9C95AD0CA5CE70E7CD5A90784280CB0015E89ABF103C3A32",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.17.0/AzScan-Demo.exe",
+  "programSha256Demo": "932111BE710E8CDC6DD166CCE9FFF7947B4EF9EDDC3F319E8C2EE5AD504DD76F",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "V494RRleesjbfVEHruBUZuo5WodP042jaHl/cNdX7024VROovZCcF0IxpAJPgdJkBhQftIS71vRWXIxZg90bnQ==",
-  "databaseSignature": "is6sSTtCsDqxSFDVdlstKSXnoRzY282dIYYV6yTLzxV/cLMUruIH3yYBQigfegA315S\u002BjTqrhHcQCtcYIvqRXg=="
+  "signature": "GXv8ryj0/nnlWQVqVuf\u002BqjUYL94LxFrLERtLrNuw1PgLl3WVX3jbkSTFBIC8dHj8lgG/IGXDCQlfZnkS\u002BEOCuw==",
+  "databaseSignature": "3CDbvknm8mzbtriZn47VvfiGrRSFVpj5EMljtWr3\u002BlTkUZfbzuJSKC5\u002BpWXm6DsD5K\u002BnAB90naa8gI5Mu1/3Ww=="
 }
