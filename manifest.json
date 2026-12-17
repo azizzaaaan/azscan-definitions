@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.6.0",
-  "defsVersion": "2026.12.08.62",
-  "notes": "AzScan now catches the PC own defences turned against it, at launch (WARDEN), in scripts, in the PowerShell that Windows logs (NIGHTWATCH) and as KILLCHAIN steps. BitLocker locking the owner out, as ShrinkLocker ransomware does: a password of the attacker choosing, the other keys deleted or recovery forced, then a restart; stopped from an unknown program and reported from a script or console (Ransom.BitLocker, Heur.Script.BitLockerRansom). IT BitLocker setups with a TPM and a recovery key, and Windows own BitLocker module, are left alone. A firewall rule that blocks a security program from the internet so it can no longer report or update, and the EDRSilencer command, stopped (Disable.SecurityOffline, Heur.Script.SecurityOffline). A driver installed from a temporary or user folder, as attackers do to switch off security from Windows core, is now caught in scripts and logged PowerShell as well (Heur.Script.DriverDrop). Measured: WARDEN judged all 849 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2298 PowerShell script blocks in its log, and none is flagged; no script in Program Files, System32 or Downloads on the test PC matches the new checks; 2782 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.6.0/defs.zip",
-  "defsSha256": "7fcf7ffa8eeef32cded547d9b66fbf10ea8c8034105fcbd39454e281e28c3806",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.6.0/AzScan.exe",
-  "programSha256": "72D06031DFA4B3F886263B9CEB44B78F3EF37394D530089C5EE19F11ACB8B8D2",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.6.0/AzScan-Demo.exe",
-  "programSha256Demo": "8D8A83DED0C6971683D387E514312849BD7564F89F6CC52BBC0479A0F725EA10",
+  "programVersion": "3.7.0",
+  "defsVersion": "2026.12.08.63",
+  "notes": "Two more ways of taking protection apart quietly are now caught at launch (WARDEN), in scripts, in the PowerShell that Windows logs (NIGHTWATCH) and as KILLCHAIN steps. All of Microsoft Defender definitions removed with no new ones fetched, which leaves Defender unable to recognise anything: stopped from an unknown program, reported from a script or console (Disable.Definitions, Heur.Script.DefenderWiped). Microsoft own fix for update trouble, which fetches new definitions straight after, is left alone. A Windows code policy put in place from a temporary, download or public folder, which can stop security programs and their drivers from starting at all (the trick known as Krueger): stopped from an unknown program, reported otherwise (Disable.CodePolicy, Heur.Script.CodePolicy). Policies from an IT network share are left alone. Measured: WARDEN judged all 847 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2200 PowerShell script blocks in its log, and none is flagged; no script in Program Files, System32 or Downloads on the test PC matches the new patterns; 2800 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.7.0/defs.zip",
+  "defsSha256": "d365a24831773aa2aec3a1354c48e377dbd76a2d788e3d94bb4aa7f7d63d03ce",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.7.0/AzScan.exe",
+  "programSha256": "12D77676E0DA25BAB0FCBB46658681F6019F10A4C9197789FF3CF3B808C4F7FA",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.7.0/AzScan-Demo.exe",
+  "programSha256Demo": "9F30494E5E3391580D4926FDA1F81DE07A6A3D7E2EB122E09284C34ADE1436AF",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "dIbNo6cxVrfi2uOUmzc25bcCtCmRpOADKZ5jvBXDSYDJA58rLpRjqn3vbNM2RuTMIlQfMW6DPeF73lrzkhwPOQ==",
-  "databaseSignature": "bIhXMT2\u002BagESsQFq1IM/rU/rMVty5WZTwW3zZO0UbmTkhpwdFGrvTZGsllHkWTAGSWr0uY8gMhL7ZZHHgrzH3A=="
+  "signature": "YDOQkXjiIRRNJNAUfcny6E9aUtbNMSF8NpSy5QNFn136uPC0cG8BvxshdzhtyA8JHvMNpbfCE0GzsED1aSNmsw==",
+  "databaseSignature": "ycfxz963U1vNzRo4Xd88rLmA9JAzQWw11oF3dQKQ5TJTK\u002BE7YvVloO9EPqb94Z1xemC8qgKum7E\u002B/fU6PLgkGQ=="
 }
