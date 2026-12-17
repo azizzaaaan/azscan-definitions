@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.15.0",
-  "defsVersion": "2026.12.08.71",
-  "notes": "AzScan now catches the Microsoft Defender scheduled tasks being switched off or deleted, a quiet way to stop it scanning on its own that leaves its main switches alone. schtasks with /change and /disable or with /delete on a task under the Windows Defender folder, and Disable-ScheduledTask or Unregister-ScheduledTask aimed at those tasks from PowerShell, are stopped from an unknown program and reported from a console (WARDEN Disable.DefenderTasks), are reported in scripts (Heur.Script.DefenderTasks, Medium, since tweak tools do this too), are High in the PowerShell Windows logs (NIGHTWATCH), and are KILLCHAIN steps (T1562.001). Turning the tasks back on, switching off other Windows tasks, and looking a task up are left alone. Measured: WARDEN judged all 847 command lines of programs running on the test PC and its 481 scheduled task actions and service command lines, and NIGHTWATCH the 2172 PowerShell script blocks in its log, and none is flagged; no script in Program Files, System32 or Downloads on the test PC matches the new checks; 2907 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.15.0/defs.zip",
-  "defsSha256": "8638c02e7804b8f8719b5bb29046364e9c9eecf6550a76d507de6a81de9e44c6",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.15.0/AzScan.exe",
-  "programSha256": "688E29537ED2B7AEE990A947D8D92B1AA2E3748423A7097DA388AE49F424B65B",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.15.0/AzScan-Demo.exe",
-  "programSha256Demo": "A9E23F72576ADB2B4B361ECC9173941122B08015DAF811BF5C20346D229D72E3",
+  "programVersion": "3.16.0",
+  "defsVersion": "2026.12.08.72",
+  "notes": "AzScan now catches Windows event logging being switched off quietly, below the logs themselves. The logging sessions that feed the event logs, and the two that Microsoft Defender relies on, stopped or deleted with logman, emptied of a source with logman update and --p, or changed with Remove-EtwTraceProvider or Stop-EtwTraceSession, are stopped from an unknown program and reported from a console (WARDEN Evasion.ClearsLogs), are Medium in scripts (Heur.Script.ClearsLogs), are High in the PowerShell Windows logs (NIGHTWATCH), and are KILLCHAIN steps (T1562.006). In the registry (GRAFT, as it is changed and in registry files and scripts), the security log session set not to start is High, the other event log sessions and the Defender ones Medium, PowerShell, Defender, Sysmon, security auditing or script scanning taken out of an event log session High, and the PowerShell, Defender or Sysmon operational log switched off Medium. Other logging sessions and log channels, most of them off by default (809 of 1210 channels on the test PC), and a trace session of your own, are left alone. Measured: WARDEN judged all 848 command lines of programs running on the test PC and its 481 scheduled task actions and service command lines, and NIGHTWATCH the 2139 PowerShell script blocks in its log, and none is flagged; the five watched logging sessions on the test PC are all on and none of the watched sources is taken out; no script or registry file in Program Files, System32 or Downloads on the test PC matches the new checks; 2922 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.16.0/defs.zip",
+  "defsSha256": "1cd312c5ee18a03644593fa6a9a2f92a2376dbd3ec828d08ef3517ac9fad89e4",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.16.0/AzScan.exe",
+  "programSha256": "BEE8B01EA250D1F9C90F41034A2F727FD20FB26DA44FC93658357CEE258A836A",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.16.0/AzScan-Demo.exe",
+  "programSha256Demo": "0F1659AC09A1FECD1DEC21794F72EFFC9312FB11C779CCC314F247CEF1E1DE16",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "JfJNjIiieYAEcWDAJgaoOyGezTEldFTfJ2Xpvxw3q7HVqvhKJb3sSap6pXoojg0GnjP4xU/Lb/nha92BugNoQg==",
-  "databaseSignature": "r/z0MUqY9uTGvWDnk94rK8DEPT3Y8HaFaMqC492ts6WeQBeZohB7jGW8gOTG2TukRoVYRgQQLPZv4qWTqDwfrQ=="
+  "signature": "V494RRleesjbfVEHruBUZuo5WodP042jaHl/cNdX7024VROovZCcF0IxpAJPgdJkBhQftIS71vRWXIxZg90bnQ==",
+  "databaseSignature": "is6sSTtCsDqxSFDVdlstKSXnoRzY282dIYYV6yTLzxV/cLMUruIH3yYBQigfegA315S\u002BjTqrhHcQCtcYIvqRXg=="
 }
