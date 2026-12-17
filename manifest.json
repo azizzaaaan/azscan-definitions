@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.2.0",
-  "defsVersion": "2026.12.08.58",
-  "notes": "A browser started for someone else is now judged as it starts. Today stealers take cookies and saved sign-ins by starting Chrome or Edge with its debugging port open, often out of sight and on the person own profile, and reading them through it, past the encryption the browser puts on them. Asked for by an unknown program, that is stopped (Steal.BrowserDebug, High); out of sight on the person own profile it is reported. Developers tools that open the port on a profile of their own are left alone. A browser started with an extension loaded from a folder, the way ChromeLoader and its kind add theirs, is stopped for an unknown program and reported when a script or console does it (Browser.LoadsExtension). KILLCHAIN counts the debugging port opened out of sight as a step (T1539). Measured: WARDEN judged all 849 command lines of programs running on the test PC, and its 141 scheduled task actions and 340 service command lines, and none is flagged by any rule; 2727 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.2.0/defs.zip",
-  "defsSha256": "581adb53268d1dc76aaef4967d535763d61d5a6be79d950e1d10fcb2d60711ea",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.2.0/AzScan.exe",
-  "programSha256": "3A55374DE014325134AA1DC04D75D13F81D899C526E0462C5A516AA1CF42959C",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.2.0/AzScan-Demo.exe",
-  "programSha256Demo": "4D3708FEEAC9C70BD9FD03158319D1EB4878FAB35F96E7A4315537F3DF472516",
+  "programVersion": "3.3.0",
+  "defsVersion": "2026.12.08.59",
+  "notes": "The script check now catches the cookie theft that 3.2 stops at launch, in the script that does it: a script that starts Chrome, Edge or Brave on the person own profile with its debugging port open and asks the browser for every cookie (Heur.Script.BrowserCookies, High), or starts it out of sight on the own profile with the port open (Medium). Test runners and automation that use a profile of their own are left alone. NIGHTWATCH, which reads the PowerShell that Windows logs, has a sign for cookies asked for through the debugging port. Measured: NIGHTWATCH judged the 2254 PowerShell script blocks now in the test PC log and flagged none; no script in Program Files or System32 on the test PC matches the new patterns; 2732 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.3.0/defs.zip",
+  "defsSha256": "dc6a74235f806ae7deec9030f8309436cb90274b7c8c031417a86afb8bc6b714",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.3.0/AzScan.exe",
+  "programSha256": "A3BF0A15197AE4CF763B825E827369D0C397D3C58C9F0E63831A00FE61ACD278",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.3.0/AzScan-Demo.exe",
+  "programSha256Demo": "095B1ADCCBC69649B27CA7BEC5F6A0805F1131C1B65E779725A6D85E98E0D1C4",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "02\u002BRx/gkgE1VmTevpu/MGhDrRXYw9F2is54XsbffQH32DfzUp0KEdkhTvNDF96vwIniYix2Ugxwnja4xq4yCKQ==",
-  "databaseSignature": "GJAAaufbXo9C23xzkG6/ckkJHRsZfBNkOmglcj58toPK/HqxEARc/6MNJRYiwnPJV13ucxIgP24Nfcg1eHlmeA=="
+  "signature": "Ih2g3iuCr\u002BbyLhz9hlglkmva3VHHfjYLqJGbufLDXRA9sHXeW\u002Bzh4ly14qqO8ygaq39ocZPfgkUhZL/PUI03Nw==",
+  "databaseSignature": "JOPo8U/nXDiTyMSNBXBECisCofOHawtkbcdyNeunB\u002BdqvvWxKVrImKE/T1lOSeW/v8M5DKwew\u002BpQHJmUaMmpGw=="
 }
