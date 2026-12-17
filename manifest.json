@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.94.0",
-  "defsVersion": "2026.12.08.50",
-  "notes": "Tunnels that let another computer reach into this PC are now caught as they start. Intruders keep a way in that no firewall sees with ssh or plink forwarding a port of the PC to a far server (ssh -R), or with the tunnel tools cloudflared, ngrok and chisel, often renamed. Developers use all of them, so WARDEN judges who runs it and what it opens: ssh -R asked for by an unknown program is stopped (Tunnel.ReverseSsh, High); from a console it is reported when it opens remote desktop, file sharing, VNC or remote management (ports 3389, 445, 5900, 5985) and left alone otherwise. The arguments of cloudflared, ngrok or chisel from an unsigned program in a folder anyone can write to are stopped under another name or when an unknown program asks (Tunnel.Tool, High), and reported under their own name (Medium); a signed or installed tunnel tool is left alone. KILLCHAIN counts tunnels as a step too. Measured: WARDEN judged all 853 command lines of programs running on the test PC, and its 141 scheduled task actions and 340 service command lines, as if each were starting now, and none is flagged by any rule; 2645 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.94.0/defs.zip",
-  "defsSha256": "cd82390b2f163bd483477a9cad4106a62b5610ea80af7aaf67076a60466ee075",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.94.0/AzScan.exe",
-  "programSha256": "6886F4FA0B7EDD99CC58D94F3DD61D2F5DB028C85A34D8313E4520C20632C477",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.94.0/AzScan-Demo.exe",
-  "programSha256Demo": "2269EF959BEE182D1DA7596A1C3FCA2C9F3D68D668DE705170A016C6716A7709",
+  "programVersion": "2.95.0",
+  "defsVersion": "2026.12.08.51",
+  "notes": "Remote control set up so someone can come in with nobody at the keyboard is now caught as it starts. Support scammers have people give AnyDesk a password for unattended access, and intruders do it themselves; RustDesk can be given a password or another server the same way. WARDEN now stops this when an unknown program asks for it (Remote.Unattended, High) and reports it otherwise, with the warning that matters: if someone on the phone or in a chat asked for it, it is a scam. NetSupport client and Remote Utilities host running from a folder anyone can write to, where their real installs never are, are stopped (Remote.Planted, High): that is how two common remote-access trojans are planted, signed program and all. Installing AnyDesk, its own service, connecting to someone, and an installed NetSupport are left alone. An unknown program means an unsigned program from a folder anyone can write to that is not a console. KILLCHAIN counts unattended remote control as a step too. Measured: WARDEN judged all 851 command lines of programs running on the test PC, and its 141 scheduled task actions and 340 service command lines, as if each were starting now, and none is flagged by any rule; 2656 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.95.0/defs.zip",
+  "defsSha256": "9e357b86a8371914c1a85179a001bfaaa53485c2565dbce7e77e33434bdc94bc",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.95.0/AzScan.exe",
+  "programSha256": "DE9E8466FD00FA936710246E99F8EA9631FB29D7BC75CDDCD8C6C29032B42733",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.95.0/AzScan-Demo.exe",
+  "programSha256Demo": "4BFE9ABF8B718D0950B971A30BEE14CA1F2D1B9336FF647CE71F193C9937190A",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "qhgN\u002B5GMAgUW8BCq/cNPVRtpw7aaABH\u002B/UkQliaXckA3fyD4LcqWRW4sZME2FUP2nSrP7Ka5JuPmZOd5kNdMZw==",
-  "databaseSignature": "NumcvySl9/gWep1uflnVX3tiKXIcgVsL7XikSrrWMEeXaLVqnIt4e\u002Bn8j0\u002BL8w0nNi3OogvuxgpdgDPwijUr9A=="
+  "signature": "mPoKROz88/hCsBNDMOOtCQlhvqEtRzdK6KxUt/9ObYk13vnDjPjj5QRJElaOzAY8lok0QB2fjuKg9iAdXI/Efw==",
+  "databaseSignature": "Ib4BwOc75NnLFxncUCIodhA2wzthlcIwT0bD/gfvBVPIKZuuAfM5Kf/OPu5jyyw2wi\u002BMjzJrRYNgkrdhutdKoA=="
 }
