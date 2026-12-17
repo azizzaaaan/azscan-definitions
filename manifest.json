@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.3.0",
-  "defsVersion": "2026.12.08.59",
-  "notes": "The script check now catches the cookie theft that 3.2 stops at launch, in the script that does it: a script that starts Chrome, Edge or Brave on the person own profile with its debugging port open and asks the browser for every cookie (Heur.Script.BrowserCookies, High), or starts it out of sight on the own profile with the port open (Medium). Test runners and automation that use a profile of their own are left alone. NIGHTWATCH, which reads the PowerShell that Windows logs, has a sign for cookies asked for through the debugging port. Measured: NIGHTWATCH judged the 2254 PowerShell script blocks now in the test PC log and flagged none; no script in Program Files or System32 on the test PC matches the new patterns; 2732 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.3.0/defs.zip",
-  "defsSha256": "dc6a74235f806ae7deec9030f8309436cb90274b7c8c031417a86afb8bc6b714",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.3.0/AzScan.exe",
-  "programSha256": "A3BF0A15197AE4CF763B825E827369D0C397D3C58C9F0E63831A00FE61ACD278",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.3.0/AzScan-Demo.exe",
-  "programSha256Demo": "095B1ADCCBC69649B27CA7BEC5F6A0805F1131C1B65E779725A6D85E98E0D1C4",
+  "programVersion": "3.4.0",
+  "defsVersion": "2026.12.08.60",
+  "notes": "WARDEN, which judges programs as they start, and the script check now catch Windows own programs used to fetch what runs next, or to hide it: finger, an old lookup tool, asking a server on the internet for text (ClickFix pages have people paste finger name at host piped into cmd, so the answer runs as a command), stopped; conhost started with --headless and a shell or a program from a user folder, so it runs with no window at all, reported, and stopped when it fetches from the internet or an unknown program started it (terminals start conhost --headless with switches only and are left alone); the lock screen picture downloader told by a script, console or unknown program to fetch from the internet, stopped; the old dot NET internet launcher ieexec running a program from the internet, stopped; PresentationHost opening a browser app from the internet, stopped, or from a user folder, reported. KILLCHAIN counts these as steps. Measured: WARDEN judged all 850 command lines of programs running on the test PC, including 5 terminals started with conhost --headless, and its 141 scheduled task actions and 340 service command lines, and none is flagged by any rule; no script in Program Files, System32 or Downloads on the test PC matches the new patterns; 2755 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.4.0/defs.zip",
+  "defsSha256": "cb0b7bd9a94e9bbca355b038eb9866e9b430c3ddbb6033a956de73351bace22a",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.4.0/AzScan.exe",
+  "programSha256": "80D8CCC21739DA3D29FC36BA290E92B4A418176BAAD22A9D31ED2E5572F3D52D",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.4.0/AzScan-Demo.exe",
+  "programSha256Demo": "C0E1E2103CEFA42BC2D40809D337CF907E92958F24A54D29419BE4EA8144569D",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "Ih2g3iuCr\u002BbyLhz9hlglkmva3VHHfjYLqJGbufLDXRA9sHXeW\u002Bzh4ly14qqO8ygaq39ocZPfgkUhZL/PUI03Nw==",
-  "databaseSignature": "JOPo8U/nXDiTyMSNBXBECisCofOHawtkbcdyNeunB\u002BdqvvWxKVrImKE/T1lOSeW/v8M5DKwew\u002BpQHJmUaMmpGw=="
+  "signature": "zFFMcCPcTrING9s2ju4uovTvAvZopQ6PkLarhY0XmrmI7oyAKEd7aQUm07pA2AbqSI1Iv79zQ6UBXd6SInOv5A==",
+  "databaseSignature": "Kruma5pzTasRCQEi5vXRYVlCUSdnO9hULFHx2NmsHPryRVPjeZ1oDwSAWep5me7WrFokNp2Y4LRzOBQmFe6JYw=="
 }
