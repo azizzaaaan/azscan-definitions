@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.82.0",
-  "defsVersion": "2026.12.08.38",
-  "notes": "Windows forced to start in Safe Mode, where most security software does not run, is now caught, as REvil, Snatch and BlackBasta do before they restart and encrypt. In scripts, bcdedit safeboot minimal or network is Heur.Script.SafeModeBoot at Medium, and High when the script also registers something to start in Safe Mode. As the command starts, WARDEN reports it at Medium without stopping it, since driver removal tools do it too. The attack chain view counts it as hiding (T1562). The PowerShell event log reader now also reports start-up repair or the recovery environment switched off, and Safe Mode forced. Registry files that replace the program Safe Mode with Command Prompt starts (AlternateShell, normally cmd.exe) are High. Taking Safe Mode off again and listing boot settings are left alone. Measured: 2503 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; the 3 installed program files on the test PC that name Safe Mode (a debugger library constant) scan clean, and no script in Program Files, Downloads or System32 sets it.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.82.0/defs.zip",
-  "defsSha256": "67171e54b3a28b1922ca4af967c19cac0067a664a87dfbabaf7ef8ad32809a28",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.82.0/AzScan.exe",
-  "programSha256": "5302315EC21E6B13AA2D4A70B808D95A4E039A19D68676EC6238D771E4264247",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.82.0/AzScan-Demo.exe",
-  "programSha256Demo": "52DF6C98EFC572B3D3F8A994DAF35048FC83E98EAE14CE2DC9C65D93BC9C776E",
+  "programVersion": "2.83.0",
+  "defsVersion": "2026.12.08.39",
+  "notes": "System Restore switched off, which deletes its restore points, is now caught: the Disable-ComputerRestore cmdlet, wmic SystemRestore call Disable, Invoke-CimMethod on the SystemRestore class, and the SystemRestore WMI object Disable call a few lines on. In scripts it is Heur.Script.RestoreOff at Medium. As the command starts, WARDEN reports it as Ransom.DisablesRecovery at Medium without stopping it, since some tweak tools do it too; the PowerShell event log reader reports it, and the attack chain view counts it as recovery taken away (T1490). Switching System Restore on, making a restore point and listing restore points are left alone. Measured: 2513 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; no script in Program Files, Downloads, Desktop or Documents on the test PC switches System Restore off.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.83.0/defs.zip",
+  "defsSha256": "e3c9c66a0674a02300681b164ec238f2666444ea1f199049135acf9d121129d8",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.83.0/AzScan.exe",
+  "programSha256": "6B7CA399E6AF4CD501F8BF8DDBA05CB4CA4ECEE9458803FA92FD72D5B46AAD31",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.83.0/AzScan-Demo.exe",
+  "programSha256Demo": "99B4E0A1FE8B286AA173DB9B805A597380336A67381651607E4E6FFE549FF616",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "B/MQZtM/S5FTwIdp5TJb7PqubCSjjQgLOTbCwuCbbuSK7aNmshsO9myJwF/vt4NypyP1Tguv/mClrdapF8aeIQ==",
-  "databaseSignature": "CiaPucH7DMT0orORkyxZ/hsmaj5DSZhaTsEs2FmxCofZWEJIyecsqhGYkLPJ3a8nuZfnb9GtwU6hby6WzUX/xA=="
+  "signature": "Tmx4JhEGlKR1rvswYb7c8qZICFSj63CsUjkUIIxoJtE9\u002BQvJ4vrGOZXZpaqkOi\u002BTfRxo3uThjAYzc9ivdweKbg==",
+  "databaseSignature": "8fBC5AXq9Qomginmyiq1yLanDr1DmaxO5OFcRSTZW8t4dAUjL1a3ACOWI\u002BsRor9ve7lmpgXNFEnEPV/86OOE2w=="
 }
