@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.93.0",
-  "defsVersion": "2026.12.08.49",
-  "notes": "The script scanner now knows the Windows tools that 2.92 taught WARDEN, so a script file is caught before it runs. In a script, mavinject loading a DLL into a running program (High when the DLL is in a user folder, Medium otherwise), odbcconf registering a DLL (High), App-V sync script given a command of its own after a semicolon (High), and bcdedit letting unsigned drivers load (Medium) are now reported as Heur.Script.LolbinProxy, beside mshta, regsvr32, rundll32, msiexec and cmstp. A user folder is also recognised by its variable now (APPDATA, TEMP and the like, as cmd or PowerShell write them). The same tools doing their own job (a data source set up, test signing switched off, App-V own sync command) are left alone. Measured: every script on the test PC in Program Files, System32 and the Downloads folder that names one of these tools (12 files, among them Windows own App-V sync script) scans clean; 2631 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.93.0/defs.zip",
-  "defsSha256": "f316b2b09e990de4c6195d868dc755681a02ca47da59d4a85b8a61fd57aa65f4",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.93.0/AzScan.exe",
-  "programSha256": "226D5F78A4206E8D5526323A6501F8FFC92848AFAEAD2538EEFF1827F2CEE97B",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.93.0/AzScan-Demo.exe",
-  "programSha256Demo": "4421DCC0EF19F932CA13F448A58BE945E690EF832E19BC0A8B759D3BB36CB18A",
+  "programVersion": "2.94.0",
+  "defsVersion": "2026.12.08.50",
+  "notes": "Tunnels that let another computer reach into this PC are now caught as they start. Intruders keep a way in that no firewall sees with ssh or plink forwarding a port of the PC to a far server (ssh -R), or with the tunnel tools cloudflared, ngrok and chisel, often renamed. Developers use all of them, so WARDEN judges who runs it and what it opens: ssh -R asked for by an unknown program is stopped (Tunnel.ReverseSsh, High); from a console it is reported when it opens remote desktop, file sharing, VNC or remote management (ports 3389, 445, 5900, 5985) and left alone otherwise. The arguments of cloudflared, ngrok or chisel from an unsigned program in a folder anyone can write to are stopped under another name or when an unknown program asks (Tunnel.Tool, High), and reported under their own name (Medium); a signed or installed tunnel tool is left alone. KILLCHAIN counts tunnels as a step too. Measured: WARDEN judged all 853 command lines of programs running on the test PC, and its 141 scheduled task actions and 340 service command lines, as if each were starting now, and none is flagged by any rule; 2645 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.94.0/defs.zip",
+  "defsSha256": "cd82390b2f163bd483477a9cad4106a62b5610ea80af7aaf67076a60466ee075",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.94.0/AzScan.exe",
+  "programSha256": "6886F4FA0B7EDD99CC58D94F3DD61D2F5DB028C85A34D8313E4520C20632C477",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.94.0/AzScan-Demo.exe",
+  "programSha256Demo": "2269EF959BEE182D1DA7596A1C3FCA2C9F3D68D668DE705170A016C6716A7709",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "szPQZ3NF0q8JmyutZwboipwaa4DnInHLl0FHJ4xhmQ21pFVeA9xROyOgtRHocuByBQt53Ny0dTchWOapmcZbGQ==",
-  "databaseSignature": "R5tXDcRsKx\u002BfnDRQEW4Z/vRgM9QOCIO5Znlbgi1RPXWh4aQwAXS5TBiAXh5XzefUbjhKmHG\u002BbyitRz4SstCOFg=="
+  "signature": "qhgN\u002B5GMAgUW8BCq/cNPVRtpw7aaABH\u002B/UkQliaXckA3fyD4LcqWRW4sZME2FUP2nSrP7Ka5JuPmZOd5kNdMZw==",
+  "databaseSignature": "NumcvySl9/gWep1uflnVX3tiKXIcgVsL7XikSrrWMEeXaLVqnIt4e\u002Bn8j0\u002BL8w0nNi3OogvuxgpdgDPwijUr9A=="
 }
