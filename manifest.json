@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.99.0",
-  "defsVersion": "2026.12.08.55",
-  "notes": "Accounts made to come back with are now judged as the command runs. An account whose name ends in a dollar sign is made so it does not show in net user: stopped (Account.Hidden, High). An account made administrator, or let in by remote desktop or remote management, is reported from a console and stopped when an unknown program asks for it (Account.Administrator, Account.RemoteDesktop). The built-in Administrator account switched on is reported, and stopped for an unknown program. Listing accounts, making an ordinary account and switching the built-in Administrator off are left alone. KILLCHAIN counts an account given more rights as a step (T1098). Measured: WARDEN judged all 849 command lines of programs running on the test PC, and its 141 scheduled task actions and 340 service command lines, and none is flagged by any rule; 2710 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.99.0/defs.zip",
-  "defsSha256": "2c02cd413d7730afe7a1c83bf2a087761bc69aa0bbebd1ee672ffa7b8906dad0",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.99.0/AzScan.exe",
-  "programSha256": "1C9174243DE90E752A4CD694F5E0552CD1397BCBFB4A355517231DD08F1125FA",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.99.0/AzScan-Demo.exe",
-  "programSha256Demo": "CA9011B9CD03D919FF1A767563ADF599BFD68D170137235978F01A4EF4D1E43A",
+  "programVersion": "3.0.0",
+  "defsVersion": "2026.12.08.56",
+  "notes": "AzScan 3.0 follows 2.99. Since 2.89 WARDEN judges these as they start: files sent to chat bots, Windows passwords and Wi-Fi keys taken, Windows tools used as a front, tunnels into the PC, remote control set up for nobody at the keyboard, and accounts made to come back with. This release adds the last piece: an account whose name ends in a dollar sign, which net user does not list, is now caught in scripts (Heur.Script.DollarAccount, High) and in the PowerShell Windows logs (NIGHTWATCH), as WARDEN already catches it when net runs. An ordinary account and accounts named from a variable are left alone. Measured: NIGHTWATCH judged the 2573 PowerShell script blocks now in the test PC log and flagged none; no script in Program Files, System32 or Downloads on the test PC matches the new script check; 2714 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.0.0/defs.zip",
+  "defsSha256": "d7a098b607c5687076ebbfb9cbd7a32f14d0c6cd4278ab3671d757bd61bd5e81",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.0.0/AzScan.exe",
+  "programSha256": "43DE398FFD9F18392245B8DF2E961126E5C4E397F0FD2986F5C861106680ADF1",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.0.0/AzScan-Demo.exe",
+  "programSha256Demo": "D280A9DC26FBBE70378663AE59D81EA17102FF27AA143ADA311550C277E431C7",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "Kk\u002BkZKI1slCTliSRtOa54g9dWzuRFYoLOXg\u002BhNCwZTTLBJH2aUuV27oxyFHbcWvdvw3u2qsl7\u002BlqI7sH602ARw==",
-  "databaseSignature": "2YU8qvQKpX62S9a3rOz/9iSkKCVFwk/yaLfyYKVRjggLzLI2\u002BeaE5sDtEnRfhNxiqrsRaeLSExICmkZ1TM6EUg=="
+  "signature": "tUKN0XpXD6f\u002BqIaN2pBvPIphaKQsnLvoBiEzafBP70rwFpQA\u002B2NSiHu5E4XaARmXXeSi/u1qj1cxZJhvQSByfw==",
+  "databaseSignature": "yWSlU1EVR/vx1hZSlnpe0s37AZNxEuSJlLY5yhS7Wimq0K3LDlN1IJvxwxip512uF6aAioF8IN6XgYjxn46auw=="
 }
