@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.97.0",
-  "defsVersion": "2026.12.08.53",
-  "notes": "ScreenConnect, the remote-control tool support scammers and intruders use most, is now judged when its client starts set up for unattended access (e=Access in its address). Its installer puts that client in Program Files as a service, so a copy running from a folder anyone can write to is reported (Remote.Unattended, Medium) with the warning that matters: if someone on the phone or in a chat had you install it, it is a scam. Set up by an unknown program, or connecting through a relay on AzScan blocked-hosts list, it is stopped (High). An installed client and a one-time support session are left alone. KILLCHAIN counts unattended ScreenConnect as a step too. Measured: WARDEN judged all 852 command lines of programs running on the test PC, and its 141 scheduled task actions and 340 service command lines, as if each were starting now, and none is flagged by any rule; 2671 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.97.0/defs.zip",
-  "defsSha256": "6a0d62ce3440b71418315edf2c75a05cab3b8b2a5376482b75b16de579bb7f9b",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.97.0/AzScan.exe",
-  "programSha256": "98C853B1CB093F25ABD4824982299DDDA73C2A1FF9EF709CDA8B2C1A4648B69A",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.97.0/AzScan-Demo.exe",
-  "programSha256Demo": "9C73548D944AAF2D00C762A1CE6B33A1B1A3B52D5E7A99B90B07C7BA244BAEE6",
+  "programVersion": "2.98.0",
+  "defsVersion": "2026.12.08.54",
+  "notes": "Five more Windows tools that attackers use as a front are now judged as they start and in scripts. msdt, the support diagnostic tool, given a command hidden in a file path or started by a document is the Follina exploit: stopped (Exploit.Msdt, Critical). The help viewer opening a help file from the internet or another computer is stopped, and unpacking one is reported (Proxy.HtmlHelp). Control Panel loading an item (a DLL) from a folder anyone can write to is reported, and stopped for an unknown program (Proxy.ControlPanel). MSBuild given a project from Temp or the public folder, a file that is not a project, or a project for an unknown program is stopped (Proxy.MsBuild); developers building in their own folders are left alone. Windows Update client told to load a DLL from a user folder is stopped (Proxy.Wuauclt). The script check finds the same lines in scripts, and KILLCHAIN counts each as a step. Measured: WARDEN judged all 849 command lines of programs running on the test PC, and its 141 scheduled task actions and 340 service command lines, and none is flagged by any rule; no script in Program Files, System32 or Downloads on the test PC matches the new script patterns; 2698 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.98.0/defs.zip",
+  "defsSha256": "98a3e38d5eb9eff6231617413b5725c1dc65fba42a392bc9b372ecf4df69db5f",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.98.0/AzScan.exe",
+  "programSha256": "AC4ABB6DDB90AA28A01722914722E14C61013E1948DED359A638BBC7BEAF4D66",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.98.0/AzScan-Demo.exe",
+  "programSha256Demo": "717F686CBD71FAEBCFD4AF71C025FDB6B653CE95E7C79D8A3F0ED5128936C7F3",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "jw8Cf1zIoLjOFpNVX7hZpikK7/Doa70DcEIyO3LO12DZ\u002BuG7hiIsNtEx3Hzp9gqMwmFkJiIpHDKSEHP5ZwO2MA==",
-  "databaseSignature": "ejKOvpuCoCLcsEW2NbhfdytdpV6H2n/QinGugxE/k2eiCCrveD7h5zimBtlEnSy7Y4u68LQk5PSIQpPY1EEaVg=="
+  "signature": "OdXOZlHXZ/XuFyexa1sJgAsxRL2ipYdQMcc5alJkLgTkPvT6WAEEDmfGQovvRpllie7VZPgiTyuT1tiFGAmuUg==",
+  "databaseSignature": "vs39bltgQjg\u002BswBj5igO4y6okBiJRWVLnOkr6i4U5RvQ6T5yjlcE4bSf2SbQC1ueoqDOTadzoojMGOJHlaLnPQ=="
 }
