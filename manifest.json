@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.87.0",
-  "defsVersion": "2026.12.08.43",
-  "notes": "Shadow copies deleted through DiskShadow are now caught everywhere AzScan looks. DiskShadow takes its commands from a script file (diskshadow /s file), never from its arguments, so WARDEN now reads that script when DiskShadow starts and stops it (Critical) if the script deletes every shadow copy or a whole volume of them; deleting the oldest one, or only listing them, is upkeep and is left alone. A batch or PowerShell script that runs DiskShadow and writes delete shadows all is Heur.Ransom.ShadowCopyDeletion (Critical), as vssadmin and wmic already were. NIGHTWATCH now also reads DiskShadow, wmic shadowcopy delete and the shadow space shrunk to a few megabytes in PowerShell logs, and the attack chain view counts a DiskShadow script run. Fewer false alarms: WARDEN stopped every vssadmin resize shadowstorage until now; it now stops only a size of a few megabytes (which deletes the copies), not a size in gigabytes, a share of the drive or no limit, which administrators set. Measured: 2551 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; on the test PC no script or text file in Program Files, Downloads or System32 deletes shadows through DiskShadow, and the 9 files that name it (one shell word list in an installed app) are not flagged.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.87.0/defs.zip",
-  "defsSha256": "e8f7b95418f0c2deae51ace75e9b1045f91a51f842726fb266c653333c4fb9fd",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.87.0/AzScan.exe",
-  "programSha256": "1B8B94005D5C43B47615EF5E380605C404D897C0A551CF5F6BD810D7B41BD0A8",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.87.0/AzScan-Demo.exe",
-  "programSha256Demo": "74ED5FF174D3F9744DB3672CD41A596455CFDE890A872ED606CC124DA1E03FAD",
+  "programVersion": "2.88.0",
+  "defsVersion": "2026.12.08.44",
+  "notes": "Files taken before encryption are now caught. Ransomware crews copy a company files out to a cloud store with rclone before they encrypt them, to threaten to publish them too, and usually rename it to look like a Windows program. WARDEN now reads what any program (not a shell) is told: copy, sync or move to a cloud store (a name: remote such as mega:, not a drive letter or a web address) with settings only rclone has (multi-thread-streams, transfers, checkers, ignore-existing, auto-confirm and others). Under another name it is stopped as Ransom.StealsFiles (High); by its own name, choosing files (max-age, include) and told not to ask, it is reported (Medium), as it may be someone own backup. Scripts get the same check as Heur.Script.StealsFiles (High when the script never names rclone, Medium otherwise). Before this only the attack chain view noticed rclone, and only by its name. Measured: WARDEN judged all 852 command lines of programs running on the test PC as if each were starting now, and none is flagged by any rule; no script in Program Files or Downloads uses rclone settings, and the 2 library files in Documents that do are Clean; 2565 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.88.0/defs.zip",
+  "defsSha256": "fa9d81d070c91e2b2c53f9d3c6d84802276b7873d256c1a8ac0cb60cd25e303f",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.88.0/AzScan.exe",
+  "programSha256": "B734DD3F7C6A07DCEA43838FE81481ADADC7EFF3E71941366B1DB5AEB44A2850",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.88.0/AzScan-Demo.exe",
+  "programSha256Demo": "FE69D4C3F7FF7DDE1FB226657653D1B81CFD4904B77B5B1C10014950CD549977",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "VaeEEGZ\u002BVvVh\u002B\u002B4ax5iSIGA1yQ35slRmv1MbZME2ySO5PRZ\u002BbR053/cB/Bt6209ivhL0wMch\u002BGTOxO3lxoKwvw==",
-  "databaseSignature": "KtQx6/jdPqHOx9W08goMd4nrlVSgsKE/NEa9llBHJTIBE6/6fc6T9LeSbC85ev5edshMIPqvpC1pRW1bxWNmuA=="
+  "signature": "rCqgwf0E2neUgWRZjQ9NyMhkMdNtUtJvjGLFE3YYf\u002BF7yVo7tn/YgHXGH2OCvYrTp/16zXXouoQzNQtE0X/SRQ==",
+  "databaseSignature": "nJ44Bbygpj/Xl/TREcaC4BcSBnbWO4P0sLs56x81/sxtEQicJr7foK6ghHOgbeQcTvZKG9b8WsN2LTTJG8tX6w=="
 }
