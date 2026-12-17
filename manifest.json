@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.9.0",
-  "defsVersion": "2026.12.08.65",
-  "notes": "AzScan now catches spreading to other PCs on the network, the way intruders and worms move. A program started on another computer through WMI (wmic /node process call create, Invoke-WmiMethod on Win32_Process), a service made there (sc with a remote computer) or a task made there (schtasks /create /s): stopped from an unknown program, reported from a script or console (WARDEN Spread.Remote, Heur.Script.Spreads). A file copied to the other computer admin share and then run there, which is how PsExec-style spreading works, is High in scripts and in the PowerShell Windows logs (NIGHTWATCH). Two ways a PC is opened to the network are caught too: a whole drive shared with everyone with the right to change it (Expose.DriveShared, Heur.Script.DriveShared), and the old SMBv1 protocol that WannaCry and NotPetya spread through switched back on (Expose.Smb1, Heur.Script.Smb1On). KILLCHAIN counts all of these as steps. The same commands aimed at this PC, a task whose own command contains a switch like shutdown -s, and shares of a single folder or read-only shares are left alone. Measured: WARDEN judged all 857 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2177 PowerShell script blocks in its log, and none is flagged; no script in Program Files, System32 or Downloads on the test PC matches the new checks; 2836 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.9.0/defs.zip",
-  "defsSha256": "379889a34975e55a67db447032834aaf9cf3708ab767f40c7d243f7c2fc4f0a4",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.9.0/AzScan.exe",
-  "programSha256": "A29C16B4A3B02D9037AE0602BEEA55901A3C525F262E0091263449A6C09A48DD",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.9.0/AzScan-Demo.exe",
-  "programSha256Demo": "8AA502D8E5767C9C906F373E92DF4412F537F88E06986E0D11937EA51BB1D1AE",
+  "programVersion": "3.10.0",
+  "defsVersion": "2026.12.08.66",
+  "notes": "AzScan now catches Windows sign-ins being stolen by the two best-known tools, whatever they are renamed to, and Kerberoasting by script. Mimikatz commands (sekurlsa, lsadump, kerberos golden tickets, dpapi and the rest) on any program command line: stopped (WARDEN Steal.Mimikatz); a search for those words with findstr, rg, Select-String or YARA is left alone. Rubeus Kerberos verbs (kerberoast, asreproast, asktgt, s4u and the rest) from an unsigned program in a folder anyone can write to: stopped (Steal.Kerberos); its generic words such as golden or harvest count only with Rubeus own options. In scripts, a Kerberoasting tool, or service account tickets asked for while every service account is listed, is High; a ticket asked for alone is Medium (Heur.Script.Kerberoast). NIGHTWATCH now catches Mimikatz commands, its PowerShell version and Kerberoasting in the PowerShell Windows logs, and KILLCHAIN counts listing every service account and the roasting itself as steps. Measured: WARDEN judged all 857 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2180 PowerShell script blocks in its log, and none is flagged; no script in Program Files, System32 or Downloads on the test PC matches the new checks; 2849 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.10.0/defs.zip",
+  "defsSha256": "5ca980eb801e5c07cc60e672f35e6e9ed311135d003c9525e5237e8c07d6088c",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.10.0/AzScan.exe",
+  "programSha256": "8B35C2CE1AE9052F125F9C1172BBA37C9D284011C0D5234FE75A25D3374E429F",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.10.0/AzScan-Demo.exe",
+  "programSha256Demo": "4453BE2A86E159476316816C57F9D144806C7DF7BD062CA7BD531607D91553D4",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "ud\u002BU4dN8EfHGG9HSJBDgkx13Vhda7iNNS9CWERwY54woMDDeniAnyNDGRD77kdWkAWANVtHsqIA85rwuQOyEaw==",
-  "databaseSignature": "QRZjEd5I7xdFN\u002BzXWf4bNYi5Zp/fIuCff1myeJ21fCdeyzkjpK0k4g4rO/vD\u002BSEUjVn/xdE8RvO4tlpWd2/5cQ=="
+  "signature": "PyrsfZFEsy4gr1n78/synhwiOoQ8TWyB8KFzknwywwfhP2HBR8NzFfQeejFnQdZUV77cZ/CYG/PIFBgQv3jkeg==",
+  "databaseSignature": "Jqz2K62x7Wdx3\u002BWuVS1uiU5AUrX7MtS7VL\u002By/s4AGMVFe8KeXIsn0VGIYvg9NA4Fjz3Y7UXjvl/LeiVFpAQfkA=="
 }
