@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.85.0",
-  "defsVersion": "2026.12.08.41",
-  "notes": "A script that stops or closes many databases, backups, mail and office programs or security tools together, of several kinds, is now caught as Heur.Script.StopsForEncryption, as ransomware batches (Conti, LockBit, Ryuk) do so the files these hold open can be encrypted. It reads net stop, sc stop, sc config with start disabled, Stop-Service, Set-Service with startup disabled, Stop-Process and taskkill, and counts the different names of each kind: five or more of at least two kinds is Medium, ten or more of at least three kinds is High. A database administrator script stopping only its own SQL services, services set to start automatically, and a few programs closed are left alone. Measured: 2533 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; the 35 scripts on the test PC in Program Files, Program Files x86, Downloads, Desktop and Documents that stop or close anything were scanned and none is flagged by the new check.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.85.0/defs.zip",
-  "defsSha256": "9805a8d18001caf8e846f08a92113f14d0269f49c0cee02a6fab920f6f5a0630",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.85.0/AzScan.exe",
-  "programSha256": "CA0F178ECCA08025D72D220AD0BE66D9204243F2ECC55C2733F89E8730A70776",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.85.0/AzScan-Demo.exe",
-  "programSha256Demo": "CB3519D6D1262916017DE280A5CCFF06C8168185F7F375DB1246A29161E649E7",
+  "programVersion": "2.86.0",
+  "defsVersion": "2026.12.08.42",
+  "notes": "The one attack the inert benchmark still missed, a ransom note, is now caught as Heur.RansomNote (Medium). A short file that says all four things a ransom note says is a note: files were encrypted, locked or stolen; pay, in a coin, an amount or to a wallet; a way to reach the senders (mail, an onion site, Tox, Telegram, Session); and a warning (do not rename or decrypt, deleted or published if unpaid, a discount within so many hours). Each alone is in articles and product pages, so the word rule alone stays a low note. A note written as a web page is read by its body text, not only its scripts. Measured: 2540 tests pass twice, including three notes in other styles and three texts that are not notes (an article, a donation request, a product page about its own encryption); the inert benchmark now catches 59 of 59 (was 58), 40 of 40 and 40 of 40 with 0 of 81 false alarms; the 40 text files and pages on the test PC that say files were encrypted, locked or stolen were scanned and none is flagged by the new check.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.86.0/defs.zip",
+  "defsSha256": "4a988606b86c8bcd7d02cdf99610bcd0f5223f6b55c290bd8ec885b9c3744a32",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.86.0/AzScan.exe",
+  "programSha256": "90318AE5F7E093E2991AFAA28C3F06BC08C2E367D7E7D82E86B853640F5FD099",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.86.0/AzScan-Demo.exe",
+  "programSha256Demo": "A658411C5138C9BD65A32ADD88EE0DFD95DE600F4F37BC509302387DED2EC7F6",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "vKUm2VN5zrLLpn8uSQ8F7mDn2QA5n4Vk3OnciaR870B4MKuutcszFUbouK0dcwnrKWjYKY/j0OMqI1P91BAYKQ==",
-  "databaseSignature": "0ckJlNs29cJkn3yyQhycULDS2P6SlgM4jmd9Xw8aXmDyapsGR4FUQyLNF7mcyXDpNo9xXHDueMWY8PUaFnsJqw=="
+  "signature": "Mhs4qJE1ONt8bv/k240E09mtQLnh7\u002B2DRVa9DYFohKLoBgoUt7PrTaxZULhlG75lPaHrHA7ai\u002BLHYTetbOLzig==",
+  "databaseSignature": "\u002BF4rJDDkjiVg6TH\u002BJnDNV5fze59DqA60JWLDaRugni8aqt1Y4IYnSHa6y60tBFS5oxv5ZOSLNSQfMgI3IgLhkg=="
 }
