@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.84.0",
-  "defsVersion": "2026.12.08.40",
-  "notes": "Two steps ransomware takes right before it encrypts (BlackCat, LockBit, Conti) are now caught: a whole drive given to everyone with full control, every folder down (icacls on a drive root with grant Everyone F and /T), and links allowed to reach network folders (fsutil behavior set SymlinkEvaluation R2L:1 or R2R:1). In scripts each is Heur.Script.RansomPrep at Medium, and both together High. As the command starts, WARDEN stops the whole drive grant (High) and reports the link setting (Medium); the PowerShell event log reader reports both, and the attack chain view counts the link setting. A folder of its own, read access, one level only, and links kept local are left alone. Measured: 2528 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; the 3 files on the test PC that run icacls with Everyone (read access to one file, or test code that denies writing) scan clean, and nothing there sets SymlinkEvaluation.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.84.0/defs.zip",
-  "defsSha256": "7a5a5b0801a4d221f4815afac2f928d0bcc59d7cade74c243e668f1d217c5df2",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.84.0/AzScan.exe",
-  "programSha256": "F2ED8C6608652C9AFB967613F30B7AE20B04FC543B4FF486A13A035BE5CE218C",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.84.0/AzScan-Demo.exe",
-  "programSha256Demo": "EC66381049F73D6DC673778063F9147AAE452C875B792A318267B7E33E714329",
+  "programVersion": "2.85.0",
+  "defsVersion": "2026.12.08.41",
+  "notes": "A script that stops or closes many databases, backups, mail and office programs or security tools together, of several kinds, is now caught as Heur.Script.StopsForEncryption, as ransomware batches (Conti, LockBit, Ryuk) do so the files these hold open can be encrypted. It reads net stop, sc stop, sc config with start disabled, Stop-Service, Set-Service with startup disabled, Stop-Process and taskkill, and counts the different names of each kind: five or more of at least two kinds is Medium, ten or more of at least three kinds is High. A database administrator script stopping only its own SQL services, services set to start automatically, and a few programs closed are left alone. Measured: 2533 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; the 35 scripts on the test PC in Program Files, Program Files x86, Downloads, Desktop and Documents that stop or close anything were scanned and none is flagged by the new check.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.85.0/defs.zip",
+  "defsSha256": "9805a8d18001caf8e846f08a92113f14d0269f49c0cee02a6fab920f6f5a0630",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.85.0/AzScan.exe",
+  "programSha256": "CA0F178ECCA08025D72D220AD0BE66D9204243F2ECC55C2733F89E8730A70776",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.85.0/AzScan-Demo.exe",
+  "programSha256Demo": "CB3519D6D1262916017DE280A5CCFF06C8168185F7F375DB1246A29161E649E7",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "gjk9ToSnwQdHiouwJeeTJo0QhRfTSEsCVNNfVvpsLzoYMYC\u002BuRT7Z/uXk4nJWmqzTOpTeVzR5q0vpaU2dtPacg==",
-  "databaseSignature": "0L4QvgphhU1/t3m0Nf8iczlznQ6KclBVNQN7BFwu0DN52035SpyjRn8Jyvq/hU6ewx4/7G1DRrRhOcErf3M35w=="
+  "signature": "vKUm2VN5zrLLpn8uSQ8F7mDn2QA5n4Vk3OnciaR870B4MKuutcszFUbouK0dcwnrKWjYKY/j0OMqI1P91BAYKQ==",
+  "databaseSignature": "0ckJlNs29cJkn3yyQhycULDS2P6SlgM4jmd9Xw8aXmDyapsGR4FUQyLNF7mcyXDpNo9xXHDueMWY8PUaFnsJqw=="
 }
