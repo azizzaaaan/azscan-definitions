@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.14.0",
-  "defsVersion": "2026.12.08.70",
-  "notes": "AzScan now catches the memory that holds Windows sign-ins (LSASS) being saved by Windows own tools, past the usual dumping tool names. Two diagnostic programs that come with Windows can save the whole memory of a running program: rdrleakdiag with /fullmemdmp and tttracer with -dumpFull. Run that way they are stopped from an unknown program and reported from a console (WARDEN Steal.MemoryDump), are High in scripts (Heur.Script.CredentialDump) and in the PowerShell Windows logs (NIGHTWATCH), and are KILLCHAIN steps (T1003.001). Windows can also be told to save LSASS memory to a folder on a silent exit, with no tool at all: the GlobalFlag setting for lsass.exe and its SilentProcessExit ReportingMode or LocalDumpFolder. Those settings are now High for LSASS (GRAFT, as the registry is changed and in registry files and scripts), while the same flag for any other program stays Medium as before. Other uses of the two tools, and silent-exit settings that save nothing, are left alone. Measured: WARDEN judged all 849 command lines of programs running on the test PC and its 141 scheduled task actions and 340 service command lines, and NIGHTWATCH the 2163 PowerShell script blocks in its log, and none is flagged; the test PC has no LSASS silent-exit settings; no script in Program Files, System32 or Downloads on the test PC matches the new checks; 2895 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.14.0/defs.zip",
-  "defsSha256": "d2740b1eded626d5a814ac2e67e78735784fcf9ee239f1461a2b04c487074e58",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.14.0/AzScan.exe",
-  "programSha256": "A5C37C367A0D8E45CBE152D7FFFCF296D229DC90D8A97FAEAC70DB41A7550CAC",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.14.0/AzScan-Demo.exe",
-  "programSha256Demo": "DAC2A77D33CF0EFC38F5E8A4E751FFCCFB250BBCD3A854C588AFE86369ED6E4A",
+  "programVersion": "3.15.0",
+  "defsVersion": "2026.12.08.71",
+  "notes": "AzScan now catches the Microsoft Defender scheduled tasks being switched off or deleted, a quiet way to stop it scanning on its own that leaves its main switches alone. schtasks with /change and /disable or with /delete on a task under the Windows Defender folder, and Disable-ScheduledTask or Unregister-ScheduledTask aimed at those tasks from PowerShell, are stopped from an unknown program and reported from a console (WARDEN Disable.DefenderTasks), are reported in scripts (Heur.Script.DefenderTasks, Medium, since tweak tools do this too), are High in the PowerShell Windows logs (NIGHTWATCH), and are KILLCHAIN steps (T1562.001). Turning the tasks back on, switching off other Windows tasks, and looking a task up are left alone. Measured: WARDEN judged all 847 command lines of programs running on the test PC and its 481 scheduled task actions and service command lines, and NIGHTWATCH the 2172 PowerShell script blocks in its log, and none is flagged; no script in Program Files, System32 or Downloads on the test PC matches the new checks; 2907 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.15.0/defs.zip",
+  "defsSha256": "8638c02e7804b8f8719b5bb29046364e9c9eecf6550a76d507de6a81de9e44c6",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.15.0/AzScan.exe",
+  "programSha256": "688E29537ED2B7AEE990A947D8D92B1AA2E3748423A7097DA388AE49F424B65B",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.15.0/AzScan-Demo.exe",
+  "programSha256Demo": "A9E23F72576ADB2B4B361ECC9173941122B08015DAF811BF5C20346D229D72E3",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "CBNDaU9sGwCVWUx1u9JkYiRf3mYywa9vG5x6m3KBXP3pysnQLE4X3ip7B4UAUZnJn5BR7P0sMfdhQYuDcIyztQ==",
-  "databaseSignature": "NGFaJ7MAps/EQRuyMU0U3DuZE969Cydf6f61eXUUpqC4bD\u002BLSx\u002B9VFB6WeqQ3tUj\u002BZ6kotQ04cJZ1WiY8woGQw=="
+  "signature": "JfJNjIiieYAEcWDAJgaoOyGezTEldFTfJ2Xpvxw3q7HVqvhKJb3sSap6pXoojg0GnjP4xU/Lb/nha92BugNoQg==",
+  "databaseSignature": "r/z0MUqY9uTGvWDnk94rK8DEPT3Y8HaFaMqC492ts6WeQBeZohB7jGW8gOTG2TukRoVYRgQQLPZv4qWTqDwfrQ=="
 }
