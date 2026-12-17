@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.88.0",
-  "defsVersion": "2026.12.08.44",
-  "notes": "Files taken before encryption are now caught. Ransomware crews copy a company files out to a cloud store with rclone before they encrypt them, to threaten to publish them too, and usually rename it to look like a Windows program. WARDEN now reads what any program (not a shell) is told: copy, sync or move to a cloud store (a name: remote such as mega:, not a drive letter or a web address) with settings only rclone has (multi-thread-streams, transfers, checkers, ignore-existing, auto-confirm and others). Under another name it is stopped as Ransom.StealsFiles (High); by its own name, choosing files (max-age, include) and told not to ask, it is reported (Medium), as it may be someone own backup. Scripts get the same check as Heur.Script.StealsFiles (High when the script never names rclone, Medium otherwise). Before this only the attack chain view noticed rclone, and only by its name. Measured: WARDEN judged all 852 command lines of programs running on the test PC as if each were starting now, and none is flagged by any rule; no script in Program Files or Downloads uses rclone settings, and the 2 library files in Documents that do are Clean; 2565 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.88.0/defs.zip",
-  "defsSha256": "fa9d81d070c91e2b2c53f9d3c6d84802276b7873d256c1a8ac0cb60cd25e303f",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.88.0/AzScan.exe",
-  "programSha256": "B734DD3F7C6A07DCEA43838FE81481ADADC7EFF3E71941366B1DB5AEB44A2850",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.88.0/AzScan-Demo.exe",
-  "programSha256Demo": "FE69D4C3F7FF7DDE1FB226657653D1B81CFD4904B77B5B1C10014950CD549977",
+  "programVersion": "2.89.0",
+  "defsVersion": "2026.12.08.45",
+  "notes": "Files sent to a chat bot, a webhook or an anonymous file drop are now caught as they go. Stealers deliver the passwords, cookies and files they took to a Discord webhook, a Telegram bot or a webhook site, often with the curl that comes with Windows or one PowerShell line. WARDEN now reads curl when it starts, and PowerShell and cmd commands: a file sent (curl -T, --upload-file, -F name=@file, --data-binary @file, PowerShell -InFile, or -Form with a file) to a chat bot or webhook is stopped as Steal.SendsFiles (High); to an anonymous file-sharing site (transfer.sh, gofile, file.io, 0x0.st, catbox and others) it is reported (Medium), as people share files there too. A text message posted to a webhook, as build bots do, is not a file and is left alone. NIGHTWATCH reads the same in PowerShell logs. Measured: WARDEN judged all 859 command lines of programs running on the test PC as if each were starting now, and NIGHTWATCH judged all 3274 PowerShell script blocks the test PC logged today (most of them from this work session), and none is flagged by any rule; 2572 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.89.0/defs.zip",
+  "defsSha256": "1230b3427c9c32b8c4d1254a1704b09a1bd310ce209aedca4e6f1f062c681c7a",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.89.0/AzScan.exe",
+  "programSha256": "FA3BFA3521FE6ABC3F5C59602584E787D714BEEECD843AFBF116335260BF832A",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.89.0/AzScan-Demo.exe",
+  "programSha256Demo": "DEB2559C446EB3E683067CB624D57DCDBE1A0E0EF80FB23A2684225B6495D52C",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "rCqgwf0E2neUgWRZjQ9NyMhkMdNtUtJvjGLFE3YYf\u002BF7yVo7tn/YgHXGH2OCvYrTp/16zXXouoQzNQtE0X/SRQ==",
-  "databaseSignature": "nJ44Bbygpj/Xl/TREcaC4BcSBnbWO4P0sLs56x81/sxtEQicJr7foK6ghHOgbeQcTvZKG9b8WsN2LTTJG8tX6w=="
+  "signature": "advpCyRFBLq2vfgJD/U5BIoDNW0kDPBpKcgE5b3mM3ydizFN5f8iYq\u002BcJVTkL1OxeH8Y3eUUIRMpLmLsLIt8aw==",
+  "databaseSignature": "qffq2SenMy\u002BNMzqQp7dROJPPa8JKS2AThkIMuit//ssYQvZK8YBjXhApyGlp7db64maJJMkWrNRezjjM1kisUw=="
 }
