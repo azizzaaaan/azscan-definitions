@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.89.0",
-  "defsVersion": "2026.12.08.45",
-  "notes": "Files sent to a chat bot, a webhook or an anonymous file drop are now caught as they go. Stealers deliver the passwords, cookies and files they took to a Discord webhook, a Telegram bot or a webhook site, often with the curl that comes with Windows or one PowerShell line. WARDEN now reads curl when it starts, and PowerShell and cmd commands: a file sent (curl -T, --upload-file, -F name=@file, --data-binary @file, PowerShell -InFile, or -Form with a file) to a chat bot or webhook is stopped as Steal.SendsFiles (High); to an anonymous file-sharing site (transfer.sh, gofile, file.io, 0x0.st, catbox and others) it is reported (Medium), as people share files there too. A text message posted to a webhook, as build bots do, is not a file and is left alone. NIGHTWATCH reads the same in PowerShell logs. Measured: WARDEN judged all 859 command lines of programs running on the test PC as if each were starting now, and NIGHTWATCH judged all 3274 PowerShell script blocks the test PC logged today (most of them from this work session), and none is flagged by any rule; 2572 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.89.0/defs.zip",
-  "defsSha256": "1230b3427c9c32b8c4d1254a1704b09a1bd310ce209aedca4e6f1f062c681c7a",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.89.0/AzScan.exe",
-  "programSha256": "FA3BFA3521FE6ABC3F5C59602584E787D714BEEECD843AFBF116335260BF832A",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.89.0/AzScan-Demo.exe",
-  "programSha256Demo": "DEB2559C446EB3E683067CB624D57DCDBE1A0E0EF80FB23A2684225B6495D52C",
+  "programVersion": "2.90.0",
+  "defsVersion": "2026.12.08.46",
+  "notes": "Windows passwords and browser passwords taken by a command are now stopped as the command starts. Attackers take the passwords of everyone signed in by writing out the memory of LSASS (comsvcs MiniDump, procdump -ma lsass, createdump), by saving the SAM or SECURITY part of the registry, or by copying the password files or the domain database while they are in use (esentutl /y, a shadow copy path, ntdsutil ifm). Stealers copy a browser saved passwords, cookies or the key that unlocks them by name. WARDEN now stops all of these, whichever program or shell runs them: LSASS written out is Critical, the rest High. The same tools on other targets (a dump of another program, another registry key saved, a database tool on other files, a folder listed) are left alone. The script check for stolen Windows passwords also knows the in-use copies now, and NIGHTWATCH reads the same in PowerShell logs. Measured: WARDEN judged all 859 command lines of programs running on the test PC as if each were starting now, and NIGHTWATCH judged all 3307 PowerShell script blocks the test PC logged today (most of them from this work session), and none is flagged by any rule; no script in Program Files, System32 or the Downloads folder uses these targets; 2588 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.90.0/defs.zip",
+  "defsSha256": "24b82035d700bddc7312f850c99db0a0a2de10a57b9fa475f46e5dde9f4f70e0",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.90.0/AzScan.exe",
+  "programSha256": "0E8FEDAE6FE827AD57E4BE5DE947C2C89A9A43AADF70AA302B74B2A01FD04403",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.90.0/AzScan-Demo.exe",
+  "programSha256Demo": "026FB812DB44B134DB897715906520C349C8EDC3ED082F96F950889E617869E9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "advpCyRFBLq2vfgJD/U5BIoDNW0kDPBpKcgE5b3mM3ydizFN5f8iYq\u002BcJVTkL1OxeH8Y3eUUIRMpLmLsLIt8aw==",
-  "databaseSignature": "qffq2SenMy\u002BNMzqQp7dROJPPa8JKS2AThkIMuit//ssYQvZK8YBjXhApyGlp7db64maJJMkWrNRezjjM1kisUw=="
+  "signature": "bLS9S93rMVKXKU1RTFoVPu52yJNfYmjQLZqEDzbojEOgXKco\u002Bev187CDgY9HZPDSSfX/M7YgAo6W/T\u002BAy4W6dw==",
+  "databaseSignature": "8FNrcXFJeS4oJkiHx3KJO1K9vYNigg\u002BdcZxV8zcCFanh8yhR2DjDZaN7hxO\u002BgUmveZCYGC8zud6h64U8Iv2dUw=="
 }
