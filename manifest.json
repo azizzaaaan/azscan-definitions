@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.90.0",
-  "defsVersion": "2026.12.08.46",
-  "notes": "Windows passwords and browser passwords taken by a command are now stopped as the command starts. Attackers take the passwords of everyone signed in by writing out the memory of LSASS (comsvcs MiniDump, procdump -ma lsass, createdump), by saving the SAM or SECURITY part of the registry, or by copying the password files or the domain database while they are in use (esentutl /y, a shadow copy path, ntdsutil ifm). Stealers copy a browser saved passwords, cookies or the key that unlocks them by name. WARDEN now stops all of these, whichever program or shell runs them: LSASS written out is Critical, the rest High. The same tools on other targets (a dump of another program, another registry key saved, a database tool on other files, a folder listed) are left alone. The script check for stolen Windows passwords also knows the in-use copies now, and NIGHTWATCH reads the same in PowerShell logs. Measured: WARDEN judged all 859 command lines of programs running on the test PC as if each were starting now, and NIGHTWATCH judged all 3307 PowerShell script blocks the test PC logged today (most of them from this work session), and none is flagged by any rule; no script in Program Files, System32 or the Downloads folder uses these targets; 2588 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.90.0/defs.zip",
-  "defsSha256": "24b82035d700bddc7312f850c99db0a0a2de10a57b9fa475f46e5dde9f4f70e0",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.90.0/AzScan.exe",
-  "programSha256": "0E8FEDAE6FE827AD57E4BE5DE947C2C89A9A43AADF70AA302B74B2A01FD04403",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.90.0/AzScan-Demo.exe",
-  "programSha256Demo": "026FB812DB44B134DB897715906520C349C8EDC3ED082F96F950889E617869E9",
+  "programVersion": "2.91.0",
+  "defsVersion": "2026.12.08.47",
+  "notes": "Saved Wi-Fi passwords read in clear text are now caught as the command starts. Stealers collect every saved Wi-Fi password with netsh wlan and key=clear. People also look up their own network password the same way, so WARDEN judges who asks: an unsigned program from a folder anyone can write to (Temp, Public, Downloads and the like) that runs netsh, or cmd or PowerShell with it, to read Wi-Fi passwords in clear text is stopped (Steal.WifiPasswords, High); reading every network at once from a console (an export without a name, or a loop over the list) is reported (Medium); one network looked up from a console, listing the networks, and a signed or installed Wi-Fi manager are left alone. Measured: WARDEN judged all 851 command lines of programs running on the test PC as if each were starting now, and none is flagged by any rule; the one script on the test PC that reads a Wi-Fi password looks up a single network and is run by cmd, so it is not flagged; 2596 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.91.0/defs.zip",
+  "defsSha256": "f1996b7b99048d355ab82a52732ab5601799e324e72200379c7d933a8e64635a",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.91.0/AzScan.exe",
+  "programSha256": "57CA8DDEC711840D8EF819C6F1A5A8D61E2FE368E31B7768F7674DC7F7203F7E",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.91.0/AzScan-Demo.exe",
+  "programSha256Demo": "E55D086DF05B134ECB8DB10EFB469DE5EF40588CEA0235D07FE0BCB62A80EDD9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "bLS9S93rMVKXKU1RTFoVPu52yJNfYmjQLZqEDzbojEOgXKco\u002Bev187CDgY9HZPDSSfX/M7YgAo6W/T\u002BAy4W6dw==",
-  "databaseSignature": "8FNrcXFJeS4oJkiHx3KJO1K9vYNigg\u002BdcZxV8zcCFanh8yhR2DjDZaN7hxO\u002BgUmveZCYGC8zud6h64U8Iv2dUw=="
+  "signature": "IpdqGPmRRaQiu6rBO/v3eZoPPPxQx/nNxKTQS9WXICp850IVtACCzQGk/nIBE0/93HVlKx3NwIU663w8dmkymg==",
+  "databaseSignature": "eJO0fdcxZp2w6Ggz2Ae2HGkVwn/MK7lhumRVaeZxLD0LC6H/pgVNbH/fr9fiihXdhmQRu5fQ2LwuraW/8lgdPg=="
 }
