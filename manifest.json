@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.20.0",
-  "defsVersion": "2026.12.08.76",
-  "notes": "AzScan now catches the tools used to move through a Windows network once inside it. Commands run on another computer with a stolen password or password hash: the Impacket tools psexec.py, wmiexec, smbexec, atexec and dcomexec aimed at user@computer or given -hashes, and Invoke-TheHash in PowerShell. Sign-ins caught or passed on: Responder, Inveigh and Invoke-Inveigh, and ntlmrelayx. A domain controller forced to sign in to a computer of the attacker: PetitPotam, the printer bug (SpoolSample, printerbug.py, dementor.py) and Coercer. A group policy changed so every computer it reaches adds an administrator or runs a program: the options only SharpGPOAbuse has. WARDEN flags these High and stops them from an unsigned program in a folder anyone can write to (Behavior.Spread.RemoteShell, Behavior.Steal.Relay, Behavior.Steal.Coercion, Behavior.Spread.GroupPolicy), PowerShell forms are seen in encoded commands too, scripts are flagged High (Heur.Script.Lateral), NIGHTWATCH finds Invoke-TheHash, Inveigh and the group policy change in logged PowerShell, and KILLCHAIN counts them (T1021.002, T1557.001, T1187, T1484.001). The PsExec of Sysinternals is not the Impacket psexec.py and is judged as before; an ordinary ssh to user@computer is left alone. Measured: WARDEN judged all 854 command lines of programs running on the test PC and its 481 scheduled task actions and service command lines, and NIGHTWATCH the 2202 PowerShell script blocks in its log, and none is flagged; no script or text file in Program Files, System32 or Downloads on the test PC matches the new checks; 2997 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.20.0/defs.zip",
-  "defsSha256": "75fac88c88e2969061e675bdc072b5a29569d6657015eb971cb9e0fa1fa155a6",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.20.0/AzScan.exe",
-  "programSha256": "5803BF565F49DD6D6994DD7AD47C65F999E0F02C5EE98CA0EE3BF18701A7EBEE",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.20.0/AzScan-Demo.exe",
-  "programSha256Demo": "FDDB804DCE32A1295EE86A1BD76501DD1C4A9C6EC0183F3AEA9A681288BC03DA",
+  "programVersion": "3.21.0",
+  "defsVersion": "2026.12.08.77",
+  "notes": "AzScan now catches scripts that send away the keys developers and admins keep, not only browser passwords, wallets, chat sessions and Wi-Fi keys: SSH private keys, cloud sign-ins (AWS credentials, Azure token caches, Google Cloud credentials), Kubernetes and Docker settings with their tokens, saved git passwords, the saved servers of FileZilla and WinSCP, and VPN profiles. They are recognised written as a path or as its parts, as Python joins them. A script that reads them and sends them away is flagged High (Heur.Script.DataTheft); one that only reads them, or copies them to a backup on the PC, is left alone. VIPER, which judges the Python code that runs by itself (setup.py when pip installs a package, .pth files and sitecustomize at every start), now also flags code there that reaches for these keys, which is what malicious packages go for first; it already flagged AWS credentials. Measured: WARDEN judged all 847 command lines of programs running on the test PC and its 481 scheduled task actions and service command lines, and NIGHTWATCH the 2182 PowerShell script blocks in its log, and none is flagged; the script engine judged the 4103 script files in the folders on the test PC where these key names appear (installed Python libraries, Node packages, editor and app bundles) and flagged none; 3003 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.21.0/defs.zip",
+  "defsSha256": "fbe00de1ed6750e4f12bbac858ac59cda188fbe68b2a15e588ac4f42a38a2fa4",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.21.0/AzScan.exe",
+  "programSha256": "A6911013B46D82521CB2CDD5F78FB2C4497BCF337236ADC71F24E4D06AB0A956",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.21.0/AzScan-Demo.exe",
+  "programSha256Demo": "51633D08D36E2E81DAC0AF449759958582F1127A3C545B2C8D72FA47EDBEC9D2",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "dNMQyqMF0ipUXwCFCiabS7tUYn8eBISn5KtgE5xXLsx1zS3F5vJpdNP42gu50KcQizRyT6g55ojpxGv9nqURpQ==",
-  "databaseSignature": "CsT/9F2Zfr7UmJF9bCJv3u6uP3oKQhQAPmCn7qqZZWKG0\u002BEcRKX4hk5/i9p1fPkJb8kh/fxed\u002BcvUexgVfRwaQ=="
+  "signature": "Lvw9KlSFame02iyo6HSt293NoUWs1ep6ZqAoOgElvrM9zaF11UOcIcICd7aoO1GviRIISRh\u002BBYW7OYORwQYBBw==",
+  "databaseSignature": "nCueS/J0YCDholrhWPujhgLA6MFXq3uzKJA5HdpZ64IBbjbzZTVTnWdlEaIfjy5c3feZEZn0d9MNDFQsoaA1tA=="
 }
