@@ -1,13 +1,13 @@
 {
-  "programVersion": "2.79.0",
-  "defsVersion": "2026.12.08.35",
-  "notes": "Covering tracks is now caught in three more forms, everywhere log clearing was: an event log switched off (wevtutil sl or set-log with /e:false), a log cleared the .NET way (EventLogSession ClearLog), and the audit policy wiped (auditpol /clear), after which the security log records nothing. In scripts, the security log or the audit policy is Medium and other logs a note; command lines are stopped as they start, the PowerShell event log reader reports it, and the attack chain view counts it as hiding (T1562). Setting a log size, switching a log on, reading the audit policy, and a script function that happens to be called ClearLog are left alone. Measured: 2483 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; the one installed program script on the test PC that sets log options (log sizes only) scans clean.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.79.0/defs.zip",
-  "defsSha256": "1aa2509565b4d060115aa221278c90e82e03a8e4895660ed936e4915902b8e7a",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.79.0/AzScan.exe",
-  "programSha256": "DCF206E242393E1DE9CA6806C0EEB98F4AC32B150C08534E8D35CCFB55C078CD",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.79.0/AzScan-Demo.exe",
-  "programSha256Demo": "1988670183D0483FBFA0EEF080F315BBB6525B41D99910A771E6A101C247CFB1",
+  "programVersion": "2.80.0",
+  "defsVersion": "2026.12.08.36",
+  "notes": "Two more ways of covering tracks are caught in scripts as Heur.Script.WipesTraces: the file system change journal deleted (fsutil usn deletejournal), which records what files were changed, is Medium; PowerShell command history deleted (ConsoleHost_history.txt or the PSReadLine history path removed or overwritten) or switched off (HistorySaveStyle SaveNothing) is a note. The attack chain view counts both as hiding (T1070). Reading or showing the history, and asking about the journal, are left alone. Measured: 2490 tests pass twice; the inert benchmark is unchanged at 58 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms; the 3 installed program files on the test PC that name the history file only read it, and all scan clean.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.80.0/defs.zip",
+  "defsSha256": "2e9314241a18db94ffa38edd899755d2e3edbd1980085ed11e2b140b5881f968",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.80.0/AzScan.exe",
+  "programSha256": "91B2866599EE0E564CCCECCA16E471439E6950E04BC0BD51E81B17AFD5882985",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v2.80.0/AzScan-Demo.exe",
+  "programSha256Demo": "DEB17809F3D027A99BF68C10454F210B6EB87D335DD3559B5B7807B754AD9B25",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "n7qaf4Wq5uvYNYYbj5x\u002BZWtUb4zH7M4Nwp\u002BTGU6EEjP8S1ALuBzfKWBQXNjbVsQ8CVWzST4YPbBLkJ/crdcscA==",
-  "databaseSignature": "HfS01zs9wYVCZAAThm5S0XEBq5hX8GXMOPzHYSb8NbmjxzffMk1BMoOWjid8w1hoByRqp1H0jdQhM\u002Bs0mxNWFQ=="
+  "signature": "v75V1In\u002BoGXXhhf6MnlBO9dJWALTiRuD272sWwVu4XJa6mH6P8kup7HaDinZQtVVr6M2SQnDa8Xoe8HPck54lw==",
+  "databaseSignature": "YF9EIcY6DuCWMFtAUdzEB9OA6b1Ct6uH6T52liBzO0ZGGFKaCHugjztUnGKu7dVZxhwnHCqdZXZH48iPrF\u002BCUA=="
 }
