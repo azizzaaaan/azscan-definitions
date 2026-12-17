@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.0.0",
-  "defsVersion": "2026.12.08.56",
-  "notes": "AzScan 3.0 follows 2.99. Since 2.89 WARDEN judges these as they start: files sent to chat bots, Windows passwords and Wi-Fi keys taken, Windows tools used as a front, tunnels into the PC, remote control set up for nobody at the keyboard, and accounts made to come back with. This release adds the last piece: an account whose name ends in a dollar sign, which net user does not list, is now caught in scripts (Heur.Script.DollarAccount, High) and in the PowerShell Windows logs (NIGHTWATCH), as WARDEN already catches it when net runs. An ordinary account and accounts named from a variable are left alone. Measured: NIGHTWATCH judged the 2573 PowerShell script blocks now in the test PC log and flagged none; no script in Program Files, System32 or Downloads on the test PC matches the new script check; 2714 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.0.0/defs.zip",
-  "defsSha256": "d7a098b607c5687076ebbfb9cbd7a32f14d0c6cd4278ab3671d757bd61bd5e81",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.0.0/AzScan.exe",
-  "programSha256": "43DE398FFD9F18392245B8DF2E961126E5C4E397F0FD2986F5C861106680ADF1",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.0.0/AzScan-Demo.exe",
-  "programSha256Demo": "D280A9DC26FBBE70378663AE59D81EA17102FF27AA143ADA311550C277E431C7",
+  "programVersion": "3.1.0",
+  "defsVersion": "2026.12.08.57",
+  "notes": "NIGHTWATCH, which reads the PowerShell that Windows logs, now catches Windows own tools used as a front, as WARDEN does when they start: mavinject injecting into a running program, odbcconf registering a DLL, App-V sync script running a command of its own, msdt given the Follina path, the help viewer opening a file from the internet, Windows Update client loading a DLL, MSBuild building a project out of Temp or the public folder, and a control panel item loaded from a user folder. The same tools doing their own jobs are left alone. The script check now also reports a script that sets up ScreenConnect for unattended access (Heur.Script.RemoteDoor, Medium) with the scam warning; a one-time support session is left alone. Measured: NIGHTWATCH judged the 2583 PowerShell script blocks now in the test PC log and flagged none; no script in Program Files, System32 or Downloads on the test PC matches the new patterns; 2716 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.1.0/defs.zip",
+  "defsSha256": "8b18dfa9f09e65bbd3f4264576e6bd7d32a1b604b92f7d16bd58a10fea34c9ad",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.1.0/AzScan.exe",
+  "programSha256": "54D26CC62E300C018E7EADB4F1E5DB6609125A467D6A7CF55DAE75C205BF3E49",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.1.0/AzScan-Demo.exe",
+  "programSha256Demo": "697F04CF0D69FEB7605317F54B1CE4CEDFB7148BE90FD3441CDA1DDD22E3728B",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "tUKN0XpXD6f\u002BqIaN2pBvPIphaKQsnLvoBiEzafBP70rwFpQA\u002B2NSiHu5E4XaARmXXeSi/u1qj1cxZJhvQSByfw==",
-  "databaseSignature": "yWSlU1EVR/vx1hZSlnpe0s37AZNxEuSJlLY5yhS7Wimq0K3LDlN1IJvxwxip512uF6aAioF8IN6XgYjxn46auw=="
+  "signature": "xRVHa4ssM0E9Wec0v2cYm7No284JQMNsLTDj0f9lDjsXgxRjq1uhoDI4gJxWYtms9M0i/DEOAonDTPcPw/D2Sg==",
+  "databaseSignature": "mO2c5dGUv/ctyKwarRmgorliRcC6iri4DzBUuNLw7\u002BoJl\u002B2PFsTdq8M3ehNxUdXFasazhw7DFueP1/b1UNKZNQ=="
 }
