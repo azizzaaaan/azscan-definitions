@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.31.0",
-  "defsVersion": "2026.12.08.87",
-  "notes": "The in-memory checks for keyloggers and unlocked browser passwords now read more forms: a Python pynput Listener counts as a key hook when the key itself is kept (written, appended, added up or logged), so hotkey tools that only wait for one key stay clear; Node DPAPI modules (unprotectData) count as unlocking with the Windows key; the cookie file counts when named with forward slashes or as quoted path parts; and both checks now know every way of sending the script checks know (mail through smtplib, FTP, file-drop sites, posts with axios, httpx, fetch or XMLHttpRequest), read only when a key hook or an unlocked browser secret is present. Measured: of five inert test scripts, the 3.30 checks found nothing in four (two pynput keyloggers, a Node Login Data unlock, a Python cookie unlock posted with httpx) and rated the fifth (a keyboard library logger mailing its keys) Medium, now High; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.30 (21 and 12 Low notes, nothing higher), and in alternating runs its judging took 136.6 and 136.8 s against 136.2 and 137.7 s for 3.30; WARDEN judged all 791 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 1118 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3057 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.31.0/defs.zip",
-  "defsSha256": "4f6fcb44a9e5c42b801346367099be5d3b5db1ee7bda31f981baaf1aab8ed693",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.31.0/AzScan.exe",
-  "programSha256": "7A5EB7F053CD9403405CFFA683F9097EB7548A69EE1D6D6734242032710EEE7F",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.31.0/AzScan-Demo.exe",
-  "programSha256Demo": "5951340D9E5F8FD63D73A4B43681FD8747FF426BD22A69464C5E78A4D366E994",
+  "programVersion": "3.32.0",
+  "defsVersion": "2026.12.08.88",
+  "notes": "The stealer check now finds the Firefox and Thunderbird profile folders written as quoted parts (Mozilla, Firefox) or as a path inside quotes (Mozilla/Firefox, Thunderbird/Profiles), and Google and Microsoft folders the same way, so a script that sends their saved logins away is High; and the keylogger check now reads Node iohook and uiohook (a key hook whose key code is pushed to a list or appended to a file) and the keyboard library recording (record, start_recording, read_event, with the typed text taken by get_typed_strings or the key names appended), Medium, or High when the script also sends. A macro recorder that plays its keys back, a push-to-talk key and a profile copied to a backup drive stay clear, and the new forms are not read inside the own folders of the key libraries, whose code and documents describe these calls. Measured: the 3.31 patterns found no browser folder in either of two inert stealer scripts and no kept key hook in any of three inert recorders; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.31 (21 and 12 Low notes, nothing higher), after a first build had 4 more Low notes, all in the own files of such a library; WARDEN judged all 795 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 1824 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3058 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.32.0/defs.zip",
+  "defsSha256": "ea83abff0863350f1983f8b9712329e88db5d88d91bb0900ccb967072dac4d17",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.32.0/AzScan.exe",
+  "programSha256": "3EA022E5539A3C347F72608A28464F3B172DBBA670CF7241AF5C12C3EBCFCC53",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.32.0/AzScan-Demo.exe",
+  "programSha256Demo": "7C275E2C50F7EDC5D2343F4C3717D1463DB135A3E69E7FCEDB799E59E1181968",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "p5ruZrT7OVolvfzs0T1f4/gfjMgYPB0VG06\u002BCrqb4oyoymB5MQZ6jevD0wk4uc0hGxPaMKrIKxPGaKMWGm0SzA==",
-  "databaseSignature": "2ZT/lrEsBYUmufTgf5APr8aJmxRiQaKszV7H2DzuCOZZ4T\u002BnTKbQ2Vjn7avezamWLO/YWzJjNmkTjBkdI7nznw=="
+  "signature": "wCJ9kJDcitUEUtz\u002B0se02Fx3cIWI7mtR3l1ZEXL1i50bbH5HDVQuz\u002Bs6QwKbjFGtWzkHpPJo1iKdTgeYG1isCQ==",
+  "databaseSignature": "zjaMU2kyR8Etoyr0wfGhV9BBS5Q09TmlI7R9YAW\u002BdKAo0/BCVEvFk3uF3r6OEAK3p\u002BzS844muMzmxyHOubSe1A=="
 }
