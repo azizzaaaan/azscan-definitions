@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.37.0",
-  "defsVersion": "2026.12.08.93",
-  "notes": "The file grabber check (3.33) and the clipboard sender check (3.36) now read VBScript and batch as well: VBScript SpecialFolders MyDocuments as the user own folder, VBScript GetFolder and batch for /r as a folder listed, an ADODB stream loaded from a file or its bytes sent as a file sent, and an htmlfile ClipboardData GetData as a clipboard read (SetData as a write, for the Clipper check). The checks and their severities are unchanged: the grabber is High and the clipboard sender Medium. A VBScript backup of documents to a drive and a VBScript that posts only a count of them stay clear. Measured: a harness ran the released 3.36 engine over a VBScript grabber, a batch grabber and a VBScript clipboard sender, all inert, and two honest VBScript scripts, and it gave the VBScript grabber only a Low general note and the rest nothing; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.36 (21 and 12 Low notes, nothing higher); WARDEN judged all 789 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3575 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3063 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.37.0/defs.zip",
-  "defsSha256": "39b58aa2eee2a19322523aca23d4234dc2e9a47c3cae3aed7b83d27140477e9e",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.37.0/AzScan.exe",
-  "programSha256": "5E2FB636EB3215C1E45A2FDFDAFEEFE1942EC271B8080C39C98EB8A1552C7F23",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.37.0/AzScan-Demo.exe",
-  "programSha256Demo": "7E355ABB815E5C4B3CAB45881834C3F13AF5E6265017A1DF219D9D0F07A55777",
+  "programVersion": "3.38.0",
+  "defsVersion": "2026.12.08.94",
+  "notes": "The screen check (Heur.Script.Screenshots, 3.34) now knows five more ways to take a picture of the screen: the ffmpeg gdigrab desktop input, NirCmd savescreenshot, Python pyscreenshot, dxcam and d3dshot, and a screen capture call as robotjs makes. The check is otherwise unchanged: Medium, and only when a file is sent near the address of a chat or file-drop service; a screen recording kept in the Videos folder and a colour picker that posts only the colour stay clear. Measured: a harness ran the released 3.37 engine over five inert scripts that send a screenshot taken these ways, from batch, Python and Node, and two honest ones, and it found nothing in any of them; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.37 (21 and 12 Low notes, nothing higher); WARDEN judged all 774 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3350 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3064 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.38.0/defs.zip",
+  "defsSha256": "41df5e433e31d4a38b6ace58ae9348e4e9f3fffba6206f9943dbbb0d6c3e0bee",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.38.0/AzScan.exe",
+  "programSha256": "85385F4839662826151365C671B4BFC9EC45C4FBA96C068041211ED1EB0D83C9",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.38.0/AzScan-Demo.exe",
+  "programSha256Demo": "13130F392AAA55D2BC62BD4E7469B8902DA4BE24A5CF0FD6098DCB53B3B09AC9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "nbN6VSTDxracyG/sA6eg8mjF5xBwmCQzIOIvMrya3cnISgbIf6Spg6V\u002BS07PkZDfXccCrXzbo3nh\u002BZaDrup9RA==",
-  "databaseSignature": "PKzz6C\u002B/bUj6YWiI93OEjwTBr775XT4Iw\u002B2sx4UlkJKZhy7ljFC86TVDk8fuUdd3AzaYbFb/rQC71rBFSQKm9g=="
+  "signature": "7SqbRfKcoe2i4nQ0q86UIYyv6xWmGSg/M6WdG\u002BkIB7Y8a88Rti2Vih5xckE1/RdSZ7SO0rtRytBa6YZd4K108g==",
+  "databaseSignature": "xdaWTQnqtOMYc9OpaO2zgkGLrYkdJ6aOmlqyvPwt/EA7JMQUQuHFpbrJ0xZWhO49iX15xoSzCPYHQUTnOhD/oA=="
 }
