@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.32.0",
-  "defsVersion": "2026.12.08.88",
-  "notes": "The stealer check now finds the Firefox and Thunderbird profile folders written as quoted parts (Mozilla, Firefox) or as a path inside quotes (Mozilla/Firefox, Thunderbird/Profiles), and Google and Microsoft folders the same way, so a script that sends their saved logins away is High; and the keylogger check now reads Node iohook and uiohook (a key hook whose key code is pushed to a list or appended to a file) and the keyboard library recording (record, start_recording, read_event, with the typed text taken by get_typed_strings or the key names appended), Medium, or High when the script also sends. A macro recorder that plays its keys back, a push-to-talk key and a profile copied to a backup drive stay clear, and the new forms are not read inside the own folders of the key libraries, whose code and documents describe these calls. Measured: the 3.31 patterns found no browser folder in either of two inert stealer scripts and no kept key hook in any of three inert recorders; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.31 (21 and 12 Low notes, nothing higher), after a first build had 4 more Low notes, all in the own files of such a library; WARDEN judged all 795 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 1824 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3058 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.32.0/defs.zip",
-  "defsSha256": "ea83abff0863350f1983f8b9712329e88db5d88d91bb0900ccb967072dac4d17",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.32.0/AzScan.exe",
-  "programSha256": "3EA022E5539A3C347F72608A28464F3B172DBBA670CF7241AF5C12C3EBCFCC53",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.32.0/AzScan-Demo.exe",
-  "programSha256Demo": "7C275E2C50F7EDC5D2343F4C3717D1463DB135A3E69E7FCEDB799E59E1181968",
+  "programVersion": "3.33.0",
+  "defsVersion": "2026.12.08.89",
+  "notes": "A new script check finds a stealer file grabber: a script that names the user own folders (Documents, Desktop, Downloads), lists a folder, asks for documents of three kinds or more by their extension, and sends a file itself (a form or multipart upload, a file read whole or a stream) to a chat or file-drop service is High, as Heur.Script.StealsFiles. Before, that finding came only from files copied out with rclone settings. A backup to a drive, a build report posted to a webhook and a backup that only posts a message that it is done stay clear, and inside an installed code library the finding is a Low note. Measured: a new harness ran the released 3.32 engine over three inert grabber scripts in Python, PowerShell and Node and three honest scripts, and it found nothing in any of them; a first draft flagged the honest PowerShell backup as High (a variable named files read as an upload form), which was fixed before release; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.32 (21 and 12 Low notes, nothing higher); WARDEN judged all 784 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 2100 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; of 3059 tests, the second full run passed all and the first failed one, a scan cache test whose locked read saw the change journal move by one record, unchanged code that passed five of five runs alone; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.33.0/defs.zip",
+  "defsSha256": "c1def7dd0dcc94f4ea038a31125318292fea109f9bb0ce4fc5d11b7ba3caf07d",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.33.0/AzScan.exe",
+  "programSha256": "8D374A906BF7D8CF39D3F242623C932B47901B81D4B4227942EDFA731A0A6FD5",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.33.0/AzScan-Demo.exe",
+  "programSha256Demo": "240B3CE86EA85771FF215AC2E4BDEAD1AC054689B53A5924AE30E5347D86DCB2",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "wCJ9kJDcitUEUtz\u002B0se02Fx3cIWI7mtR3l1ZEXL1i50bbH5HDVQuz\u002Bs6QwKbjFGtWzkHpPJo1iKdTgeYG1isCQ==",
-  "databaseSignature": "zjaMU2kyR8Etoyr0wfGhV9BBS5Q09TmlI7R9YAW\u002BdKAo0/BCVEvFk3uF3r6OEAK3p\u002BzS844muMzmxyHOubSe1A=="
+  "signature": "\u002BCfhb48E4w10QzfbpjFVPkB8UZwCJhe3ggQcrZLNgk5GXbFYmKIItjUCYZaC8mToSYMjiOl5tjvZavlk1LC3Ig==",
+  "databaseSignature": "9tgQdK0/rLGq6SxdWLrXYhBKhbXP2PyLXI2XkqS4qk1F6A7gB0yjwgONcLn4EY\u002BsQNe2mRr7up\u002BoAn7GJYfxaw=="
 }
