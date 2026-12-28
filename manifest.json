@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.28.0",
-  "defsVersion": "2026.12.08.84",
-  "notes": "The download-and-start check (a program fetched to disk and then started) now also knows downloads that fetch the bytes first and write them in a second step, and more spellings: Node async writeFile or fs.promises.writeFile of a response body or arrayBuffer, PowerShell WebClient DownloadData, IO.File WriteAllBytes of Invoke-WebRequest, DownloadFileAsync and DownloadFileTaskAsync, HttpClient GetByteArrayAsync, and Invoke-WebRequest or Invoke-RestMethod with -OutFile shortened to -o. It reads the name the file is written under from these, so a start that names it counts; a plain writeFile of other data is not taken for a download, and the verdict is still set by where the file comes from (an address of digits, plain http or a file-drop site High, an unknown site a note, a trusted one nothing). The release script now uploads the fixed download links one file at a time with retries. Measured: the six new test forms were all missed by the 3.27 download pattern; the script engine was run over 75469 Python, JavaScript, VBScript, batch and PowerShell files in the code libraries and the Windows own PowerShell folders of the test PC with the same result as the released 3.27 (21 Low notes, nothing higher); WARDEN judged all 807 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH its 2456 PowerShell script blocks, and the shortcut check its 1434 shortcuts, and none is flagged; 3054 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.28.0/defs.zip",
-  "defsSha256": "83f8260585e2d92ee3de8edbc62d038014de50b0f7f7777ba4810979c0fd1dd8",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.28.0/AzScan.exe",
-  "programSha256": "B633B684BA6DFDE05B966B9D5BD5CA5BA1DCBE10F25FE0AB8C4F154E99382B60",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.28.0/AzScan-Demo.exe",
-  "programSha256Demo": "BD578D0AD900C6A79FE3E38D3CF2751081B71572076C39FF56E9623C0D781107",
+  "programVersion": "3.29.0",
+  "defsVersion": "2026.12.08.85",
+  "notes": "The download-and-start check now knows four more ways a downloaded file is started: regsvr32 (a DLL), mshta (an HTA), powershell or pwsh with -File or -f (a script), and java or javaw with -jar (a Java program); as before, the start must name the file the download wrote or follow it on its line, and the verdict is set by where the file comes from (an address of digits, plain http or a file-drop site High, an unknown site a note, a trusted one nothing). A download saved under a harmless name and renamed before it is started is now also followed through VBScript MoveFile and CopyFile and Node renameSync and copyFileSync. Measured: the 3.28 start list found no start in any of the four new runner tests, and the 3.28 rename pattern matched neither new rename form; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders, and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.28 (21 and 12 Low notes, nothing higher); WARDEN judged all 798 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH its 2493 PowerShell script blocks, and the shortcut check its 1434 shortcuts, and none is flagged; 3055 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.29.0/defs.zip",
+  "defsSha256": "0140029236023572aa8936a6097a2fa9eda09ae285ec7b41c0cb7d540648ee0a",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.29.0/AzScan.exe",
+  "programSha256": "2CF69CD08B08A8E2B291B777F2DFD1FC83B20D70DCE7CA002D464DDCCEE8D52C",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.29.0/AzScan-Demo.exe",
+  "programSha256Demo": "FFF6855B2711699002FE5721894249DEDFAE1E8EAF08305A47763AC5C7194B5F",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "qcQzne\u002B5dKEymnN5CTfpPe3/f6NQ2TUYX8z7X7ofdBU1m/YWTT1mcpC/15GbUFU6l8WVxVfCLlZZm74k0W/CiA==",
-  "databaseSignature": "XBdH07Lft7f0UUPXapVHEL\u002BJjNPYjbsXwf2W\u002BNB4bOAdFNn4QjumJby7zQFi68L\u002Bf9O6wfWTQsPJIhPHV79cKA=="
+  "signature": "NTGANnObw4flK/PaKIj6P/ABcTIMQyNA4beIeJRb94MUFcpWwb3bJt/6QMuULTV71WIa8P6OsU45vUeVhmdJYw==",
+  "databaseSignature": "AsaKx02XV86VQcFqBib1MFGm3o5TqYCtd2cPmirkImepOMK4QvdizJdpwqHuaUG5AjNKXaXi2vAitiovDG03Hg=="
 }
