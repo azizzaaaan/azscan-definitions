@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.47.0",
-  "defsVersion": "2026.12.08.103",
-  "notes": "Five script checks (PC details, clipboard, screen pictures, camera and microphone, and the document grabber) look for data sent to a chat or file-drop service. They now also count the addresses made for catching data that the bundled rule exfil_collector lists: webhook-test.com, RequestBin, Pipedream, Beeceptor, RequestCatcher, Hookbin, interact.sh with its oast.pro and oast.fun domains, Burp Collaborator, PTSV, webhook.cool and typedwebhook.tools. They are a pattern of their own, tried only when one of their names is in the script, so the drop-site pattern searched in every script does not grow. A ping to an out-of-band test address, a build status posted to Pipedream and PC details kept in a file stay clear. Measured: a harness ran the released 3.46 engine over six inert scripts that send PC details, the clipboard, a screen picture, accounts, documents or a camera picture to such an address, and three honest ones, and it gave the screen script only a Low general note and the rest nothing; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.46 (21 and 12 Low notes, nothing higher); in alternating library runs judging took 139.8 and 137.7 seconds against 138.9 and 139.4 for the released 3.46; WARDEN judged all 787 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 4725 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3073 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.47.0/defs.zip",
-  "defsSha256": "62d672dec7205efd0dc9fa65ef8b0149b50b1372520d11f7ff24d8fcbb226a0c",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.47.0/AzScan.exe",
-  "programSha256": "271C801D5003F8B520D67A75E03B49024AE78C201C60B0FE730FAA87D16ADA1A",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.47.0/AzScan-Demo.exe",
-  "programSha256Demo": "0EB86E8AA75977B72FE566B9F60BC88F78AB631A6B3636219105CBF88B6A6C7D",
+  "programVersion": "3.48.0",
+  "defsVersion": "2026.12.08.104",
+  "notes": "New check Heur.Script.AvoidsAnalysis (Medium): a script that names six or more of the 24 analysis tools and virtual machines the bundled rule hide_analysis_tools lists, lists the running programs, and has an exit, quit or kill near where it lists them, as stealers and loaders do to hide from analysts. A check whether one runs in a virtual machine, a list of analysis tools to install and a report of the tools running stay clear. The word gates of the script checks (this one, the saved stores, the data-catching addresses and the key listeners) now look for all their words in one pass with SearchValues; over 75379 library scripts (1.09 billion characters) the three larger gates took 729, 967 and 811 ms one word after another and 260, 270 and 243 ms in one pass, with the same answer for every script. Measured: a harness ran the released 3.47 engine over five inert scripts in Python, PowerShell, Node and batch that do this, and three honest ones, and it found nothing in any of them; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.47 (21 and 12 Low notes, nothing higher); in alternating library runs judging took 138.9 and 139.8 seconds against 136.7 and 139.5 for the released 3.47, inside the spread between runs; WARDEN judged all 791 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 4386 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3074 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.48.0/defs.zip",
+  "defsSha256": "2d3eb2a8a22ef2eae477638647d6b2cc24dbab90254db666b1ebe1454729e7ca",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.48.0/AzScan.exe",
+  "programSha256": "DF3FF1FB7F5828C4F6DB6A6AE81BE81E838393C98039155C9DCF4268FC46D341",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.48.0/AzScan-Demo.exe",
+  "programSha256Demo": "6258B1CF6F073124F6EA3CC3E7F30306FF6063289859218566F158689DE73A3E",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "TrBWP3VMkveYAgMC4THNwE5KJg7texbrqs3C3pwg3VuKGiwEDVFMclbDjP2w4MAQ/zl9UAZOTiEg7vAm\u002B66axQ==",
-  "databaseSignature": "Hkty2auLA5Tu6AnqBXlad4l2uFHW9QG3p\u002B1Oov7ltdygmP9iFKNfkMYNLQd3po72RgzKX\u002B2bIEh3FkBie1COHQ=="
+  "signature": "5fYX8Vd1XGTcDI7GTGsAzkWeym1g1ntluwMY5eLKq1EXkkUcAYmcTx5SKb3mrNOsMA/UqPv2krwJZJJcT9qR6w==",
+  "databaseSignature": "GHjUAutgu8TrChJLpupzYEEP1rkp6zZ/eeCxfjZI/FoD5xqKVx\u002BvEJlsgPzn/rvBqX7Js7A34wm3eOn\u002BkucB/g=="
 }
