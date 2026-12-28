@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.50.0",
-  "defsVersion": "2026.12.08.106",
-  "notes": "New check Heur.Script.WipesSystem (High): a script that deletes Windows, its System32 or SysWOW64 folder, the Users, Program Files or ProgramData folder or all of drive C (with rd, rmdir, del, erase, Remove-Item, shutil.rmtree, fs.rmSync or rimraf, also through the windir, SystemRoot and SystemDrive variables), formats the system drive (format C: with options, Format-Volume -DriveLetter C) or clears disk 0 or every disk with Clear-Disk -RemoveData. Only the folder itself or all of it counts: Windows Temp, the update cache, a program folder, an app folder in ProgramData, Windows.old, temporary files across the drive, a USB stick formatted and a build folder removed stay clear. Measured: a harness ran the released 3.49 engine over eight inert wipes in batch, PowerShell and Python and four honest scripts; it gave a Low note for two wipes and nothing for the other six; a prototype found that 613 of the 75379 library scripts name one of the gate words and none matches; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.49 (21 and 12 Low notes, nothing higher), and judging the libraries took 139.8 seconds against 140.8; WARDEN judged all 772 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 4721 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3076 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.50.0/defs.zip",
-  "defsSha256": "9a0195699ceca0e99a8af480f907b1ae283e3fcacb2eb94d4b81768599704185",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.50.0/AzScan.exe",
-  "programSha256": "C1D70836678E9CB86E2D8FB18FACC6376F7B474DFE058F0680D25E97B2B212C8",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.50.0/AzScan-Demo.exe",
-  "programSha256Demo": "5548527A554C8517416AF8F3C7A3D92700E3A39EEC2C0393833D59259B657BBB",
+  "programVersion": "3.51.0",
+  "defsVersion": "2026.12.08.107",
+  "notes": "PASTEBAIT (Phish.HTML.ClickFix) now also reads text between tags that starts with a program name, with its entities decoded, so a ClickFix page that holds its command in a textarea moved off the screen and copies it with execCommand is found; the rest of the check is unchanged and an install page showing the same kind of command in a pre with a copy button stays clear. New check Heur.Script.RansomNoteDrop (High): a script that walks through folders (os.walk, Get-ChildItem -Recurse, for /r, readdirSync, recursive glob and the like), writes a file, and whose text says the files were encrypted and asks for payment in a coin, as ransomware leaves its note in every folder; a README written into every folder, a backup encrypted with its owner key and a backup script warning about ransomware stay clear. The Format-Volume -DriveLetter C form of Heur.Script.WipesSystem now needs another setting, a line end, a pipe or a semicolon after the drive letter, as a command has; NIGHTWATCH had flagged one block in the test PC PowerShell log with the released 3.50, one of the commands run for these releases whose text named the form in prose, and 3.51 does not. Measured: a harness ran the released 3.49 engine over four ClickFix pages and one lure script, and PASTEBAIT found three pages, all but the textarea one; the released 3.50 found all four more encodings tried (atob, fromCharCode, a command split across variables, a hidden input value) and nothing in four inert note-writing scripts in Python, PowerShell, batch and Node; PASTEBAIT was run over 19896 web pages in the code libraries and program folders and the released 3.50 and 3.51 flag none; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.50 (21 and 12 Low notes, nothing higher), and judging the libraries took 141.2 seconds against 140.3; WARDEN judged all 799 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3842 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3078 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.51.0/defs.zip",
+  "defsSha256": "c8f92c5fedd72707ddcf28b53cddf4cb152c08f66b427df0886bbe759ce89bbc",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.51.0/AzScan.exe",
+  "programSha256": "354D3ADAC95560F7BC1B92AC594330844F41FB97B86A0870B1589695F493A238",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.51.0/AzScan-Demo.exe",
+  "programSha256Demo": "B1A36BBD053AD0DDA991BD86A5CEC40D2ABFA6D4B468D68231EE8826C4C83666",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "ZCtAvBocEh77/uJCk9tGMlj8V4riqdsU6x1Q68SLdmKzwnAL2G\u002BuSDY3c18ZcDdWpsT3O6eWvmjvFksSbB51Dw==",
-  "databaseSignature": "2tODhfUHFEQP8lo2lE2oaV8hXcqY49agu34NBI8we6MOTfR4XxUsQ7E1Wfn0Onoeg61PnlYE7W\u002BqdWJ5ZLGpEA=="
+  "signature": "/G3fxLzNgNg/CHWNuKJDqi3/OjcD1DlYpE0qsAtRE81BlH7O7WS2t25y/whvqGmGHs2PRyprhLnAPkd3h7zp7A==",
+  "databaseSignature": "oFjfOmG3im1CjBxrqGFtikV3hRdkNZoCUVxXSQAubSIKd5LpG7f\u002BpfOqwAlE5V1dndQd8Vuvs5xDWYIUBgJ2yg=="
 }
