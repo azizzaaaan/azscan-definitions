@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.52.0",
-  "defsVersion": "2026.12.08.108",
-  "notes": "Speed: fifteen more word gates of the script checks (the download, LOLBin proxy, remote access, credential dumping, Defender, scheduled task and service, netcat and other gates, 4 to 18 words each) now look for all their words in one pass with SearchValues instead of one after another, as four gates have since 3.48; the checks behind them are unchanged. One gate keeps its two-letter word apart, since a two-letter word makes the one pass slower. Measured: a harness ran every gate both ways over 75379 library scripts (1.09 billion characters) and both ways gave the same answer for every script and gate; the fifteen gates took 8679 ms one word after another and 3450 ms in the new form. The script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.51 (21 and 12 Low notes, nothing higher); judging the libraries took 128.6 seconds against 139.3 in the survey, and in alternating runs 129.2 and 130.0 seconds against 139.9 and 138.2 for the released 3.51, about 7 percent less; WARDEN judged all 791 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3676 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3078 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.52.0/defs.zip",
-  "defsSha256": "5e852dda82d146fa8ca80f2aabbda7c302bed0ed87aad07b56be2d2f9493c02f",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.52.0/AzScan.exe",
-  "programSha256": "8A89E33285046D7939C7F48C843FD862CB00C6F79D411BFCA6F9D1474FC61F4B",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.52.0/AzScan-Demo.exe",
-  "programSha256Demo": "F83DF74E5AF6F5B5A0D31B7FB6B2A95FDD198080972602CE0AE8305534C07440",
+  "programVersion": "3.53.0",
+  "defsVersion": "2026.12.08.109",
+  "notes": "Speed, from a sampling profile of the released 3.52 engine. HIDINGPLACE (where a file sits) now asks Windows itself for the attributes of a file and whether a folder has a desktop.ini, instead of the .NET calls that first make the path full and, when the path holds a tilde, expand it name by name as a short name; not there is the same answer, and for any other failure or a path of 250 characters or more the .NET call answers as before. The command idiom table and the script idiom table now look for one key word per entry, eight at a time with SearchValues, and check only the entries whose key word is in the text; an entry without its key word could not match. Measured: in the profile, HIDINGPLACE was 15.6 percent of the engine time on its thread; over the 75469 script paths of the library survey, 2230 of which hold a tilde, it took 8.6 to 9.1 seconds against 15.2 to 17.3 for the released 3.52 in alternating runs, with the same answers and no path flagged by either; over 75440 library texts the command idioms took 1.60 and 1.64 seconds against 3.88 and 3.84, and the script idioms 3.14 and 3.28 against 4.80 and 4.71, with the same answer for every text; one SearchValues over all the key words was tried first and was slower for the script table, so groups of eight were kept. The script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.52 (21 and 12 Low notes, nothing higher); judging the libraries took 117.9 seconds against 131.0 in the survey, and 118.2 and 120.3 against 129.8 and 129.5 in alternating runs, about 8 percent less, while the slowest single file took a little longer (393 and 396 ms against 350 and 366); WARDEN judged all 819 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3572 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3083 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.53.0/defs.zip",
+  "defsSha256": "16947145323ef088cb78a017b6d8d7cecf80f212d1be562ecfc68b99ef6c1c94",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.53.0/AzScan.exe",
+  "programSha256": "0052763FD60F4DCC6EE875B14BC2B5A647C58655266AFFAD0B0E43C02FFE1A9D",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.53.0/AzScan-Demo.exe",
+  "programSha256Demo": "DC908C2B433C13F7E30B84DB103C3CE6EBA1A8B9A68783FBBB3C3C25B801A070",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "Y0h8ZdZS1o9JmtAPlwkNEXxYbCz8aR/iGls9SpL9OmF65ZpnI8xjdRQsP2uQig5897DnQNXxGKLZv8xeM4ba7g==",
-  "databaseSignature": "UZ5pMBLaUdZfjG2/FXaN5hPlTbru\u002BwCgaja1TthWjD3u\u002B4wrYAlmekycTgdGQjk8pE\u002BDXbGiOftvZrvwFOPJIA=="
+  "signature": "qxNQRmA1aXxbOcmBrlBwpHa0EGdFn7lnZ5VxO4qRtuHfuPaYK1qowWcmj3ZEoxzcIi\u002Bp4hbkvNLueO1RnBgzJA==",
+  "databaseSignature": "XoQ2Qv\u002BNMEqklXMXeufU\u002BdnkS6tCQ8TcbLiiqlz1onomKNzsuJ5lt3Fpyylt4dtlw/pHYbj7pS3Y2cyiKmPzmg=="
 }
