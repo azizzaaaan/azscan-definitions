@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.46.0",
-  "defsVersion": "2026.12.08.102",
-  "notes": "AzScan has two checks for wallet theft, the bundled YARA rule for wallet collection and the script data-theft check (Heur.Script.DataTheft, High), and they listed different wallets. The script check now also knows the wallets the rule lists: Jaxx Liberty, Zcash and Bytecoin, and the TronLink, Binance Wallet, Exodus Web3 and Edge MetaMask extensions by their IDs, and a game launcher saved accounts file, when sent away within the same 4000 characters. Zcash and Bytecoin count only as folders under AppData, so a script that merely names the coins is not caught. The new names are tried only when one of them is in a script that sends something. A coin price bot that names the coins and posts to a webhook, and a game backup to a drive, stay clear. Measured: a harness ran the released 3.45 engine over six inert scripts that send one of these stores to a webhook or a Telegram bot, and two honest ones, and it found nothing in any of them; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.45 (21 and 12 Low notes, nothing higher); WARDEN judged all 785 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 4801 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3072 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.46.0/defs.zip",
-  "defsSha256": "72afd53e07fd8a01d065af61fb538d2503a8f9e78b93ec9f7214bbc9fbd1f830",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.46.0/AzScan.exe",
-  "programSha256": "F7A1B0FDB5805FD73419E0A8762F56DD87FAF5815EAEB8388A54AB51478BC6E2",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.46.0/AzScan-Demo.exe",
-  "programSha256Demo": "AD92E2CA4E5BD2D45FD4279A425741FC51DD497E2EF31627434468E2AF5A78F9",
+  "programVersion": "3.47.0",
+  "defsVersion": "2026.12.08.103",
+  "notes": "Five script checks (PC details, clipboard, screen pictures, camera and microphone, and the document grabber) look for data sent to a chat or file-drop service. They now also count the addresses made for catching data that the bundled rule exfil_collector lists: webhook-test.com, RequestBin, Pipedream, Beeceptor, RequestCatcher, Hookbin, interact.sh with its oast.pro and oast.fun domains, Burp Collaborator, PTSV, webhook.cool and typedwebhook.tools. They are a pattern of their own, tried only when one of their names is in the script, so the drop-site pattern searched in every script does not grow. A ping to an out-of-band test address, a build status posted to Pipedream and PC details kept in a file stay clear. Measured: a harness ran the released 3.46 engine over six inert scripts that send PC details, the clipboard, a screen picture, accounts, documents or a camera picture to such an address, and three honest ones, and it gave the screen script only a Low general note and the rest nothing; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.46 (21 and 12 Low notes, nothing higher); in alternating library runs judging took 139.8 and 137.7 seconds against 138.9 and 139.4 for the released 3.46; WARDEN judged all 787 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 4725 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3073 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.47.0/defs.zip",
+  "defsSha256": "62d672dec7205efd0dc9fa65ef8b0149b50b1372520d11f7ff24d8fcbb226a0c",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.47.0/AzScan.exe",
+  "programSha256": "271C801D5003F8B520D67A75E03B49024AE78C201C60B0FE730FAA87D16ADA1A",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.47.0/AzScan-Demo.exe",
+  "programSha256Demo": "0EB86E8AA75977B72FE566B9F60BC88F78AB631A6B3636219105CBF88B6A6C7D",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "Ok6hftr5sZTV8JWT1UKix6ham2cuQcHHVS6FhINLpavx00A\u002BldZO6VrFeJqIulc3Kt84UoFJx7gTxiowt\u002BDY7A==",
-  "databaseSignature": "sjDSVx7L1yoYrFEDpSNwTWUDkaDvyAOi9g\u002B7/9vpbagORhcJRxjjP1KGKt5wzM2feiGZfpaGNezb/AlQGHA99A=="
+  "signature": "TrBWP3VMkveYAgMC4THNwE5KJg7texbrqs3C3pwg3VuKGiwEDVFMclbDjP2w4MAQ/zl9UAZOTiEg7vAm\u002B66axQ==",
+  "databaseSignature": "Hkty2auLA5Tu6AnqBXlad4l2uFHW9QG3p\u002B1Oov7ltdygmP9iFKNfkMYNLQd3po72RgzKX\u002B2bIEh3FkBie1COHQ=="
 }
