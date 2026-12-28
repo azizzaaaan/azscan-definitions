@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.34.0",
-  "defsVersion": "2026.12.08.90",
-  "notes": "A new script check, Heur.Script.Screenshots (Medium), finds a picture of the screen sent away: a script that takes a screenshot (Python ImageGrab, pyautogui or mss, the .NET CopyFromScreen, Node screenshot-desktop) and sends a file (a form or multipart upload, a file read whole or a stream) to a chat or file-drop service. It is Medium because a tool of your own may do this; a screenshot kept on the PC and a game helper that posts only a message stay clear, and inside an installed code library it is a Low note. The scan cache test that failed once in the first 3.33 full run now lets the change journal number of a locked file move on between two reads, and still fails if it goes back or anything else differs. Measured: a harness ran the released 3.33 engine over three inert scripts that send a screenshot, in Python, PowerShell and Node, and it gave the Python one only a Low general note and the other two nothing; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.33 (21 and 12 Low notes, nothing higher); WARDEN judged all 780 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 2219 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; of 3060 tests, the first full run passed all and the second failed one, the WARDEN timing test at 50.1 ms per look against 25 with the processor 65 percent busy with other programs in a reading just after, a test whose scanner holds none of the script checks, for unchanged code that passed one of three runs alone; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.34.0/defs.zip",
-  "defsSha256": "cd0163af3da232a7279a7818a73663beb267495da6d36e2624a3b37292d42258",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.34.0/AzScan.exe",
-  "programSha256": "20DE398CC176A7B9E9CCAE907DAEE051667B4BE9D236C20E20AE9FA2363280C4",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.34.0/AzScan-Demo.exe",
-  "programSha256Demo": "4817C6489C530BFBCBBCB916724AF2E4FE8C42B67E52E8FEF9A03DBF2EC58312",
+  "programVersion": "3.35.0",
+  "defsVersion": "2026.12.08.91",
+  "notes": "A new script check, Heur.Script.CameraMic (Medium), finds the camera or microphone recorded and sent away: a script that records with OpenCV VideoCapture, the pygame camera, node-webcam, the ffmpeg dshow input, sounddevice, PyAudio, a Microphone or waveInOpen, and sends a file to a chat or file-drop service. It is Medium because a home camera of your own may do the same; a camera preview kept on the screen and a voice helper that posts only the words it heard stay clear, and inside an installed code library it is a Low note. The curl form upload of a file (-F name=@file) now counts as a file sent, for the file grabber, the screen check and this one. Whether a chat or file-drop service is named is now asked once, first, for the four checks that need it. The WARDEN timing test keeps the best of up to three tries, as it is timed by the clock and the clock counts time given to other programs. Measured: a harness ran the released 3.34 engine over four inert recorders in Python, PowerShell and Node and two honest scripts, and it found nothing in any of them; a first build took 141.3 s of judging over the libraries against 134.8 s for the released 3.34, and after the drop site was asked first and once, alternating runs took 134.2 and 133.0 s against 134.1 and 134.9 s; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.34 (21 and 12 Low notes, nothing higher); WARDEN judged all 779 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3257 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3061 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.35.0/defs.zip",
+  "defsSha256": "6bfd8eb1f30756b0ebdb7c2ecb5e6507a569496e0907d3d2d33bb0cb3543e896",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.35.0/AzScan.exe",
+  "programSha256": "1C1CA66763F53CBABC483AD609801ECB943BC2B19D1C6C68AA6F1DD11C82276C",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.35.0/AzScan-Demo.exe",
+  "programSha256Demo": "B9AF2BE66776EAFB1EAB2A8129B3EBA37A3E5AFF4F5F98A5608A056E35D24C14",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "Lk4rnV15Jd/\u002BxoN1TaYigf/NcS0ZRmk1/myQAIzURSXLuX4r8y7z941f9X5F8NSSu3fCJtHUx5A26NQcG\u002BJbsA==",
-  "databaseSignature": "mGGUz8z0TJTkVRYmOfl1cr7NF66FyboIdPwVEic2ZOIUv8pkmeFQ6gDEce1TqD6YqkKNX8fVe0WKcEDHdIffoQ=="
+  "signature": "epPUTBjz2b7FX6/Kbin8ta1N\u002Bc9fSzuoFtNolPwJ8oYSFnkoAE/e2whl34SE6kEAFMZFkuIeR4VsGhJlyox7Iw==",
+  "databaseSignature": "SUCr7DH/U4IeQbXpl\u002BIOZAE35Qi48aV7JZygD0\u002BZmt55\u002BURcyeTUkAkeonKdwO7SLQvygU91RL0EN2Slm3Wfsg=="
 }
