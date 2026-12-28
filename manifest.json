@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.38.0",
-  "defsVersion": "2026.12.08.94",
-  "notes": "The screen check (Heur.Script.Screenshots, 3.34) now knows five more ways to take a picture of the screen: the ffmpeg gdigrab desktop input, NirCmd savescreenshot, Python pyscreenshot, dxcam and d3dshot, and a screen capture call as robotjs makes. The check is otherwise unchanged: Medium, and only when a file is sent near the address of a chat or file-drop service; a screen recording kept in the Videos folder and a colour picker that posts only the colour stay clear. Measured: a harness ran the released 3.37 engine over five inert scripts that send a screenshot taken these ways, from batch, Python and Node, and two honest ones, and it found nothing in any of them; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.37 (21 and 12 Low notes, nothing higher); WARDEN judged all 774 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3350 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3064 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.38.0/defs.zip",
-  "defsSha256": "41df5e433e31d4a38b6ace58ae9348e4e9f3fffba6206f9943dbbb0d6c3e0bee",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.38.0/AzScan.exe",
-  "programSha256": "85385F4839662826151365C671B4BFC9EC45C4FBA96C068041211ED1EB0D83C9",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.38.0/AzScan-Demo.exe",
-  "programSha256Demo": "13130F392AAA55D2BC62BD4E7469B8902DA4BE24A5CF0FD6098DCB53B3B09AC9",
+  "programVersion": "3.39.0",
+  "defsVersion": "2026.12.08.95",
+  "notes": "The camera and microphone check (Heur.Script.CameraMic, 3.35) now knows five more ways to record: Python soundcard on the default microphone, SoX recording from the default device, CommandCam, the Windows MediaCapture class, and the imageio video0 camera device. The check is otherwise unchanged: Medium, and only when a file is sent near the address of a chat or file-drop service; a voice memo kept in the Music folder and a level meter that posts only a word stay clear. Measured: a harness ran the released 3.38 engine over five inert scripts that send a recording made these ways, from Python, batch and PowerShell, and two honest ones, and it found nothing in any of them; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.38 (21 and 12 Low notes, nothing higher); WARDEN judged all 785 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3658 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; the 3065 tests all passed in the second of two full runs, and one failed in the first: a memory test of the text-lowering step that measured 1055912 bytes against a limit of 1049600 and passed 4 of 4 times when run alone afterwards; that step was not changed in this release; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.39.0/defs.zip",
+  "defsSha256": "62f6c68a5070b99f19094d1193238d72d2d04d83a5f36e2b7fbab2d99226e54a",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.39.0/AzScan.exe",
+  "programSha256": "0A14BE6AD0F7C3DD53CC18E801C5A2FD0AE19E6701CE41F54D52A2B2D2071A19",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.39.0/AzScan-Demo.exe",
+  "programSha256Demo": "B00872035BCB4D78B2F3CEE872F26BEDFACC89A635AA8D1A6B7AA3A51E2F7E49",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "7SqbRfKcoe2i4nQ0q86UIYyv6xWmGSg/M6WdG\u002BkIB7Y8a88Rti2Vih5xckE1/RdSZ7SO0rtRytBa6YZd4K108g==",
-  "databaseSignature": "xdaWTQnqtOMYc9OpaO2zgkGLrYkdJ6aOmlqyvPwt/EA7JMQUQuHFpbrJ0xZWhO49iX15xoSzCPYHQUTnOhD/oA=="
+  "signature": "6r2dDFBpKPHQMfds0SxHQDFJ39otg6P4E/PJR7MzC0f8DHP0u1z5at5iNT83lZ\u002BuOuEeQJj89M9AtQQWKn2ZtQ==",
+  "databaseSignature": "vrE2x2Ts/WucUNPpMlpx0xgMWUEUJGRfThvJHbmYqIhYoxW\u002B4ILydssc2ie\u002BwIk\u002ByAhR075WZZibfVm3IGs8uQ=="
 }
