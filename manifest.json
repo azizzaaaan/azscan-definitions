@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.51.0",
-  "defsVersion": "2026.12.08.107",
-  "notes": "PASTEBAIT (Phish.HTML.ClickFix) now also reads text between tags that starts with a program name, with its entities decoded, so a ClickFix page that holds its command in a textarea moved off the screen and copies it with execCommand is found; the rest of the check is unchanged and an install page showing the same kind of command in a pre with a copy button stays clear. New check Heur.Script.RansomNoteDrop (High): a script that walks through folders (os.walk, Get-ChildItem -Recurse, for /r, readdirSync, recursive glob and the like), writes a file, and whose text says the files were encrypted and asks for payment in a coin, as ransomware leaves its note in every folder; a README written into every folder, a backup encrypted with its owner key and a backup script warning about ransomware stay clear. The Format-Volume -DriveLetter C form of Heur.Script.WipesSystem now needs another setting, a line end, a pipe or a semicolon after the drive letter, as a command has; NIGHTWATCH had flagged one block in the test PC PowerShell log with the released 3.50, one of the commands run for these releases whose text named the form in prose, and 3.51 does not. Measured: a harness ran the released 3.49 engine over four ClickFix pages and one lure script, and PASTEBAIT found three pages, all but the textarea one; the released 3.50 found all four more encodings tried (atob, fromCharCode, a command split across variables, a hidden input value) and nothing in four inert note-writing scripts in Python, PowerShell, batch and Node; PASTEBAIT was run over 19896 web pages in the code libraries and program folders and the released 3.50 and 3.51 flag none; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.50 (21 and 12 Low notes, nothing higher), and judging the libraries took 141.2 seconds against 140.3; WARDEN judged all 799 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3842 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3078 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.51.0/defs.zip",
-  "defsSha256": "c8f92c5fedd72707ddcf28b53cddf4cb152c08f66b427df0886bbe759ce89bbc",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.51.0/AzScan.exe",
-  "programSha256": "354D3ADAC95560F7BC1B92AC594330844F41FB97B86A0870B1589695F493A238",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.51.0/AzScan-Demo.exe",
-  "programSha256Demo": "B1A36BBD053AD0DDA991BD86A5CEC40D2ABFA6D4B468D68231EE8826C4C83666",
+  "programVersion": "3.52.0",
+  "defsVersion": "2026.12.08.108",
+  "notes": "Speed: fifteen more word gates of the script checks (the download, LOLBin proxy, remote access, credential dumping, Defender, scheduled task and service, netcat and other gates, 4 to 18 words each) now look for all their words in one pass with SearchValues instead of one after another, as four gates have since 3.48; the checks behind them are unchanged. One gate keeps its two-letter word apart, since a two-letter word makes the one pass slower. Measured: a harness ran every gate both ways over 75379 library scripts (1.09 billion characters) and both ways gave the same answer for every script and gate; the fifteen gates took 8679 ms one word after another and 3450 ms in the new form. The script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.51 (21 and 12 Low notes, nothing higher); judging the libraries took 128.6 seconds against 139.3 in the survey, and in alternating runs 129.2 and 130.0 seconds against 139.9 and 138.2 for the released 3.51, about 7 percent less; WARDEN judged all 791 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3676 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3078 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.52.0/defs.zip",
+  "defsSha256": "5e852dda82d146fa8ca80f2aabbda7c302bed0ed87aad07b56be2d2f9493c02f",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.52.0/AzScan.exe",
+  "programSha256": "8A89E33285046D7939C7F48C843FD862CB00C6F79D411BFCA6F9D1474FC61F4B",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.52.0/AzScan-Demo.exe",
+  "programSha256Demo": "F83DF74E5AF6F5B5A0D31B7FB6B2A95FDD198080972602CE0AE8305534C07440",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "/G3fxLzNgNg/CHWNuKJDqi3/OjcD1DlYpE0qsAtRE81BlH7O7WS2t25y/whvqGmGHs2PRyprhLnAPkd3h7zp7A==",
-  "databaseSignature": "oFjfOmG3im1CjBxrqGFtikV3hRdkNZoCUVxXSQAubSIKd5LpG7f\u002BpfOqwAlE5V1dndQd8Vuvs5xDWYIUBgJ2yg=="
+  "signature": "Y0h8ZdZS1o9JmtAPlwkNEXxYbCz8aR/iGls9SpL9OmF65ZpnI8xjdRQsP2uQig5897DnQNXxGKLZv8xeM4ba7g==",
+  "databaseSignature": "UZ5pMBLaUdZfjG2/FXaN5hPlTbru\u002BwCgaja1TthWjD3u\u002B4wrYAlmekycTgdGQjk8pE\u002BDXbGiOftvZrvwFOPJIA=="
 }
