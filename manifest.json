@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.43.0",
-  "defsVersion": "2026.12.08.99",
-  "notes": "The data-theft check (Heur.Script.DataTheft, High) now knows four more stores of saved sign-ins that stealers take: mRemoteNG saved connections, Pidgin accounts (passwords in plain text), HeidiSQL saved database servers and PuTTY saved sessions, when sent away within the same 4000 characters. They are a pattern of their own, tried only when one of their names is in a script that sends something; the check message now names remote-desktop and database sign-ins. A backup of the connections to a drive and the sessions exported to a local file stay clear. Measured: a harness ran the released 3.42 engine over four inert scripts, one for each tool, that send that store to a webhook or a Telegram bot, and two honest ones, and it found nothing in any of them; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.42 (21 and 12 Low notes, nothing higher; judging 137.5 seconds against 138.1 for the libraries); WARDEN judged all 790 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 4363 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3069 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.43.0/defs.zip",
-  "defsSha256": "bc4e3e8bb9556a6437cf53f004d37e062e8196e6d8677f488134870f61449b67",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.43.0/AzScan.exe",
-  "programSha256": "0FC37742F4464E0FF1BDA835F02FF3449FD17FC80E3E00C80909D3AB5B47997C",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.43.0/AzScan-Demo.exe",
-  "programSha256Demo": "B1F65E65FEE4C2C76F7C7B56EC9D8352AE061F6EF769A5C88B0EDB8ABEB81561",
+  "programVersion": "3.44.0",
+  "defsVersion": "2026.12.08.100",
+  "notes": "The data-theft check (Heur.Script.DataTheft, High) now knows the folders of more browsers built on the Chromium and Firefox engines, which keep the same password, cookie and key files and which stealers also list: Cent, Epic Privacy, Comodo Dragon, Slimjet, Coc Coc, 360 Chrome, Maxthon, Orbitum, Kometa, 7Star and Chedot; Waterfox, LibreWolf, Pale Moon and SeaMonkey. Vivaldi and Chromium now count as quoted folder names too. Browser names that are also common words are left out. A Waterfox profile backup to a drive and a cache cleaner stay clear. Measured: a harness ran the released 3.43 engine over five inert scripts that send such a file from Cent Browser, Epic Privacy Browser, Waterfox, Pale Moon and Comodo Dragon to a webhook or a Telegram bot, and two honest ones, and it gave the Cent Browser script only a Low general note and the rest nothing; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.43 (21 and 12 Low notes, nothing higher); WARDEN judged all 798 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 4364 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3070 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.44.0/defs.zip",
+  "defsSha256": "f9412aafcf7a9fbe589ec378ae8ab33c822887f79f83084c5f1e19a4100ce491",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.44.0/AzScan.exe",
+  "programSha256": "FCF91D090F124F610937E1AD1BE5E99E99931721786143CDCB3CD900C9C300C0",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.44.0/AzScan-Demo.exe",
+  "programSha256Demo": "0699A4F36147619EC8F9EB7B5B35019B948F727A5D515F00E2FB7ED7AC1C7ED9",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "dQ0k05t7JS\u002BZ2wIjdif7fMkhiwgXddZcET6mQkNQdqhwz8xg3V553SgR5YSxjN8IwqRNBGgt6Ysnb1k5Zh000w==",
-  "databaseSignature": "IATJaRY0xBci4P2aPnL5LFCiMo1DpeDlxmVa5mfZNWMOE5ZpsCy\u002B9Ohnz9SNC4Q\u002B5bCYYSKhcrzRDdIZGVQRxQ=="
+  "signature": "9zTMiUn8IzeW6SiUC8mIuwEu/62AtNX48FRrCxyUcaSqIhs6dVC1IaooKgOMW7rR39EQX63WILQ5lEkzvOp4HA==",
+  "databaseSignature": "zb0rIYElmnlNDrCFkLJ9tnxdjwPUZ/gzuzRiESjRqbNMQy/HvhYoXorAUlkP7HFiSZvawP\u002BOYfNoIeCRCR5kyA=="
 }
