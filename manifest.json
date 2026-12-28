@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.54.0",
-  "defsVersion": "2026.12.08.110",
-  "notes": "Speed, from sampling profiles of the script engine. The unmasker, which puts disguised scripts back into readable form, asked whether a script holds each of the words its steps need with a search of its own; these words (the 44 it names of three characters or more, the 15 that mean a script decodes something and the 19 telling words written backwards) and the 39 telling words it counts in what was revealed are now looked for eight at a time with the key word table of 3.53, once per script, ordinal in the lower case copy or ignoring case in the script itself as before; any other word is looked for alone as before. The key word table now takes the comparison to use. The script technique checks look for 28 rarer first words the same way; a harness counted the library scripts holding each of their 32 first words, and the four in more than 2000 of them are left as they were. Measured: over 75440 library texts the unmasker took 15.5 and 15.4 seconds against 21.2 and 21.4 for the released 3.53, with the same result for every text; the whole heuristic engine over 75097 script files gave the same findings for every file, with names, levels and reasons, in 106.6 seconds against 116.2. The script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.53 (21 and 12 Low notes, nothing higher); judging the libraries took 110.6 seconds against 118.5 in the survey, and 110.2 and 111.2 against 120.3 and 120.0 in alternating runs, about 8 percent less; WARDEN judged all 798 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 2868 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3085 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.54.0/defs.zip",
-  "defsSha256": "6a80ea72a197014b3b2bc32f265f0a06b1f4131f66a5da19236deca81479999d",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.54.0/AzScan.exe",
-  "programSha256": "0927227F283A10D5BE2EF310D740B393DC2EC51D940527144211127F0404170A",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.54.0/AzScan-Demo.exe",
-  "programSha256Demo": "5C603DB23608DB691E683E80577436E14DC8507C310EE99D126A045A45D52A20",
+  "programVersion": "3.55.0",
+  "defsVersion": "2026.12.08.111",
+  "notes": "Speed, from sampling profiles of the script engine. The 18 memory patterns (code loaded into memory, keys recorded, logs cleared and the like) now look first for the words every match of them holds, found from the pattern itself as the linear patterns have done since 2.44, all at once with the multi word search of .NET and ignoring case; without one of them a pattern cannot match and is not run; 17 of the 18 have such words, and the check for wiped command history is now asked only when a script holds one of the four words every match of it holds, not the word history alone. The linear patterns now need a word of each set every match holds, found as the rule engine has found them since 2.23, now also from a pattern text before it is built; before, one word of the first set was enough to run a pattern; of the 195 linear patterns, 49 have such further sets, 73 in all. Measured: each memory pattern over 75405 library texts gave the same answer both ways, and all 18 took 41.0 seconds with their words first against 70.3 alone; the whole heuristic engine over 75097 script files gave the same findings for every file, with names, levels and reasons, in 83.2 seconds against 99.5 for the released 3.54. The script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.54 (21 and 12 Low notes, nothing higher); judging the libraries took 84.9 seconds against 100.0 in the survey, and 81.2 and 83.8 against 95.5 and 95.3 in alternating runs, about 14 percent less; WARDEN judged all 771 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 2564 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3089 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.55.0/defs.zip",
+  "defsSha256": "96cdaccd5a1a7856c30dce6a1d1d4ef0a00af387209a1a881cc6a5117cb6247e",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.55.0/AzScan.exe",
+  "programSha256": "B9A27044FCC581DEB5ED5FD376367214FB4167566B3909944FBBF1D7BB70976C",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.55.0/AzScan-Demo.exe",
+  "programSha256Demo": "4DE87B5D3E1D3044AA37E8B81AFC99D1837F87877DB0BB6471EAEB67C2B9A264",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "ccpMsCQGYlQr2/\u002Bqy/4SxwzJxzLh1I0EeGvt9adIO4v4tL2NjXtU2p3KyTDsa8ux/BOb3FBxuVVR8NY0vik9BQ==",
-  "databaseSignature": "HD3CJCA\u002B4\u002BGpFYn60FZlc/7bfqn9\u002BHLTZ9I73cmGr/JNTXIzqB8OmMvEXrRsBITBx7OaP3AgQr6Z6Hv416/JmA=="
+  "signature": "YJGZRXiIIK49ZIIkeKsAJYyAWjahdK5pHsQ9yUDYdL3XejBt93kisdEqg/tQFd4IzF8v/opp5IgpL5RUeMKtPQ==",
+  "databaseSignature": "Rp5\u002BHRPSg0gI2s89NLKzvJBP4KEDXuGF2qdDhW/hEzCR7XVRi/RzfobjAqcADOvXdaIDHeDx8Ri6\u002BsSTpfmFLA=="
 }
