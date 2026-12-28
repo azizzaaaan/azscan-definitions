@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.42.0",
-  "defsVersion": "2026.12.08.98",
-  "notes": "The keylogger check (Heur.Script.Keylogger) now knows four more key listeners: the pyHook and pyWinhook HookManager, Node node-global-key-listener, the AutoHotkey one-key Input and InputHook, and Linux evdev key events. As before a listener counts only when the keys are kept: written, appended, pushed or added up. The libraries own folders are left out, and a hotkey, a hotstring and a key remapper stay clear. The new listener forms are a pattern of their own, tried only when one of their words is in the script: in a first build they were part of the old pattern, and its library survey judged 2.3 to 4.4 seconds slower than the released 3.41 in each of three alternating pairs of runs; with the split, three more pairs gave about a second more on average, inside the spread of the runs. Measured: a harness ran the released 3.41 engine over four inert scripts that keep the keys in a file through these libraries, with no hook started, and three honest ones, and it found nothing in any of them; the script engine was run on the final build over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.41 (21 and 12 Low notes, nothing higher); WARDEN judged all 791 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 4113 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3068 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.42.0/defs.zip",
-  "defsSha256": "338f9f04a6079f84eb1796b3056a1da88c0d3017fd4c260d8e2fcc49f24eff15",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.42.0/AzScan.exe",
-  "programSha256": "73C2C2B7DFE8F4B6A32C62456DF654A6B92EE75FB3B36B4855B40F4FEC2DEFA8",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.42.0/AzScan-Demo.exe",
-  "programSha256Demo": "1CC5FFCC1B3936F2CD3E27FB27F1DC4F4E1BACB9BAE0DAA6D73C2812D97CA898",
+  "programVersion": "3.43.0",
+  "defsVersion": "2026.12.08.99",
+  "notes": "The data-theft check (Heur.Script.DataTheft, High) now knows four more stores of saved sign-ins that stealers take: mRemoteNG saved connections, Pidgin accounts (passwords in plain text), HeidiSQL saved database servers and PuTTY saved sessions, when sent away within the same 4000 characters. They are a pattern of their own, tried only when one of their names is in a script that sends something; the check message now names remote-desktop and database sign-ins. A backup of the connections to a drive and the sessions exported to a local file stay clear. Measured: a harness ran the released 3.42 engine over four inert scripts, one for each tool, that send that store to a webhook or a Telegram bot, and two honest ones, and it found nothing in any of them; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.42 (21 and 12 Low notes, nothing higher; judging 137.5 seconds against 138.1 for the libraries); WARDEN judged all 790 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 4363 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3069 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.43.0/defs.zip",
+  "defsSha256": "bc4e3e8bb9556a6437cf53f004d37e062e8196e6d8677f488134870f61449b67",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.43.0/AzScan.exe",
+  "programSha256": "0FC37742F4464E0FF1BDA835F02FF3449FD17FC80E3E00C80909D3AB5B47997C",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.43.0/AzScan-Demo.exe",
+  "programSha256Demo": "B1F65E65FEE4C2C76F7C7B56EC9D8352AE061F6EF769A5C88B0EDB8ABEB81561",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "3FlHgKh1fxD8PXUYAIOWYQiAjhoB2wiegY\u002BPXuQaPcoPvtbCZazYsh8HwDBjqazbUm7ikEq4NGkzkra0Si1HTA==",
-  "databaseSignature": "fiIrlyiYhvFg1GTTiw/HB/pUfFkAJ6LDusHSHEW/UM5iMvAQ\u002BlvmJ51AHV1pwyKPt9QZyDL2Md2ojQgpnjhV7w=="
+  "signature": "dQ0k05t7JS\u002BZ2wIjdif7fMkhiwgXddZcET6mQkNQdqhwz8xg3V553SgR5YSxjN8IwqRNBGgt6Ysnb1k5Zh000w==",
+  "databaseSignature": "IATJaRY0xBci4P2aPnL5LFCiMo1DpeDlxmVa5mfZNWMOE5ZpsCy\u002B9Ohnz9SNC4Q\u002B5bCYYSKhcrzRDdIZGVQRxQ=="
 }
