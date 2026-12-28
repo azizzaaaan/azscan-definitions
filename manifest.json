@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.30.0",
-  "defsVersion": "2026.12.08.86",
-  "notes": "The ransomware check (a script that encrypts a folder tree and deletes or overwrites the originals) now reads more of the forms scripts use: walking a tree with .NET AllDirectories, glob.sync with two stars, Node async readdir with recursive, VBScript SubFolders and forfiles /s; encrypting with the Python cryptography package encryptor objects, encryptFile and AesCryptoServiceProvider; removing the original with Node rmSync or fs.rm; overwriting in place with Node async readFile and writeFile or Python pathlib read_bytes and write_bytes on the same file; and the user own folders written as Path.home() or as a Documents, Desktop or Pictures path part with forward slashes. Encrypted copies written to another folder with the originals left alone are still not a finding. Measured: five inert test scripts (Python pathlib, Python cryptography, PowerShell AllDirectories, Node async, Node rmSync) were each missed by the 3.29 check, each for the part now added; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.29 (21 and 12 Low notes, nothing higher); WARDEN judged all 810 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH its 2549 PowerShell script blocks, and the shortcut check its 1434 shortcuts, and none is flagged; 3055 of 3056 tests pass in both full runs, and the one that fails is the timing test of the process watcher (under 25 ms per look), which measured 33.3 ms with the test PC busy; the watcher code is unchanged since 3.29, which passed it; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.30.0/defs.zip",
-  "defsSha256": "a552107e2b363fcb1ab4724b4240a877a5b030dedc88a03b4ea6671210203ca3",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.30.0/AzScan.exe",
-  "programSha256": "3175B2A66DC2AD9D0DDE68C04DCAB3F411A24CA11D36711812C8A0EF2DC2D00C",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.30.0/AzScan-Demo.exe",
-  "programSha256Demo": "1BB45843B3F945CBAA777549F58512C606DD2E1E6763455AFE43BFD278CF103D",
+  "programVersion": "3.31.0",
+  "defsVersion": "2026.12.08.87",
+  "notes": "The in-memory checks for keyloggers and unlocked browser passwords now read more forms: a Python pynput Listener counts as a key hook when the key itself is kept (written, appended, added up or logged), so hotkey tools that only wait for one key stay clear; Node DPAPI modules (unprotectData) count as unlocking with the Windows key; the cookie file counts when named with forward slashes or as quoted path parts; and both checks now know every way of sending the script checks know (mail through smtplib, FTP, file-drop sites, posts with axios, httpx, fetch or XMLHttpRequest), read only when a key hook or an unlocked browser secret is present. Measured: of five inert test scripts, the 3.30 checks found nothing in four (two pynput keyloggers, a Node Login Data unlock, a Python cookie unlock posted with httpx) and rated the fifth (a keyboard library logger mailing its keys) Medium, now High; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.30 (21 and 12 Low notes, nothing higher), and in alternating runs its judging took 136.6 and 136.8 s against 136.2 and 137.7 s for 3.30; WARDEN judged all 791 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 1118 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3057 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.31.0/defs.zip",
+  "defsSha256": "4f6fcb44a9e5c42b801346367099be5d3b5db1ee7bda31f981baaf1aab8ed693",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.31.0/AzScan.exe",
+  "programSha256": "7A5EB7F053CD9403405CFFA683F9097EB7548A69EE1D6D6734242032710EEE7F",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.31.0/AzScan-Demo.exe",
+  "programSha256Demo": "5951340D9E5F8FD63D73A4B43681FD8747FF426BD22A69464C5E78A4D366E994",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "ZEWb15xIMbnRgB5YwolZELBYaqBP\u002BvrP2/Q\u002BIF1B9nA15SDtYXP8or3tIGIhXW8p9IhncruSICf3LoanX77NKw==",
-  "databaseSignature": "BQ0MnQSDq\u002BGvT\u002BXajwxUObJhPk9rQmTeUmsh9UXReLLhGbgX3GdwstglFIjWSzJZPPNTFMgI6\u002B6Mf0Mrg58gxw=="
+  "signature": "p5ruZrT7OVolvfzs0T1f4/gfjMgYPB0VG06\u002BCrqb4oyoymB5MQZ6jevD0wk4uc0hGxPaMKrIKxPGaKMWGm0SzA==",
+  "databaseSignature": "2ZT/lrEsBYUmufTgf5APr8aJmxRiQaKszV7H2DzuCOZZ4T\u002BnTKbQ2Vjn7avezamWLO/YWzJjNmkTjBkdI7nznw=="
 }
