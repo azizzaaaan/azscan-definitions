@@ -1,13 +1,13 @@
 {
-  "programVersion": "3.39.0",
-  "defsVersion": "2026.12.08.95",
-  "notes": "The camera and microphone check (Heur.Script.CameraMic, 3.35) now knows five more ways to record: Python soundcard on the default microphone, SoX recording from the default device, CommandCam, the Windows MediaCapture class, and the imageio video0 camera device. The check is otherwise unchanged: Medium, and only when a file is sent near the address of a chat or file-drop service; a voice memo kept in the Music folder and a level meter that posts only a word stay clear. Measured: a harness ran the released 3.38 engine over five inert scripts that send a recording made these ways, from Python, batch and PowerShell, and two honest ones, and it found nothing in any of them; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.38 (21 and 12 Low notes, nothing higher); WARDEN judged all 785 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 3658 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; the 3065 tests all passed in the second of two full runs, and one failed in the first: a memory test of the text-lowering step that measured 1055912 bytes against a limit of 1049600 and passed 4 of 4 times when run alone afterwards; that step was not changed in this release; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
-  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.39.0/defs.zip",
-  "defsSha256": "62f6c68a5070b99f19094d1193238d72d2d04d83a5f36e2b7fbab2d99226e54a",
-  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.39.0/AzScan.exe",
-  "programSha256": "0A14BE6AD0F7C3DD53CC18E801C5A2FD0AE19E6701CE41F54D52A2B2D2071A19",
-  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.39.0/AzScan-Demo.exe",
-  "programSha256Demo": "B00872035BCB4D78B2F3CEE872F26BEDFACC89A635AA8D1A6B7AA3A51E2F7E49",
+  "programVersion": "3.40.0",
+  "defsVersion": "2026.12.08.96",
+  "notes": "The script checks that need data sent to a chat or file-drop service (the PC details, the user documents, a screenshot, the clipboard, a camera or microphone recording) now know the five file-drop services that WARDEN command-line rules already knew: catbox.moe, bashupload, temp.sh, tmpfiles.org and oshi.at, the last two only as a web address. The checks and their severities are otherwise unchanged; an image uploader and a build log shared through the same services stay clear. A memory test of the text-lowering step, which failed once in a full run of 3.39 by about 6 KB on a limit of about 1 MB, now keeps the least of up to three tries, with the same limit. Measured: a harness ran the released 3.39 engine over five inert scripts, one for each check, sending to these services, and two honest ones, and it found nothing in any of them; the script engine was run over 75469 files in the code libraries and Windows own PowerShell folders and over 875 batch, PowerShell and VBScript files of installed programs, with the same results as the released 3.39 (21 and 12 Low notes, nothing higher); WARDEN judged all 772 command lines of programs running on the test PC and its 487 scheduled task actions and service command lines, NIGHTWATCH the 4183 PowerShell script blocks in its log, and the shortcut check its 1434 shortcuts, and none is flagged; 3066 tests pass twice; the inert benchmark stays at 59 of 59, 40 of 40 and 40 of 40 caught with 0 of 81 false alarms.",
+  "defsUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.40.0/defs.zip",
+  "defsSha256": "b9830f9cd7ebd7e5ea32c5b87cd248ce849c45ca3a348d106c835f4b62ab5ad7",
+  "programUrl": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.40.0/AzScan.exe",
+  "programSha256": "F8F630A57CFFBEE6B8A39E706EEDC00968BF49070E6137AC75BE25AD73E12683",
+  "programUrlDemo": "https://github.com/azizzaaaan/azscan-definitions/releases/download/v3.40.0/AzScan-Demo.exe",
+  "programSha256Demo": "114027ABE6A9472C37C85101403BFBB52F48B9EFEE7233FA9E32E8BF248A39E2",
   "telemetryUrl": "https://azscan-telemetry.3ziz.workers.dev/ingest",
   "telemetryKey": "azscan-fleet-key-01",
   "database": {
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "signature": "6r2dDFBpKPHQMfds0SxHQDFJ39otg6P4E/PJR7MzC0f8DHP0u1z5at5iNT83lZ\u002BuOuEeQJj89M9AtQQWKn2ZtQ==",
-  "databaseSignature": "vrE2x2Ts/WucUNPpMlpx0xgMWUEUJGRfThvJHbmYqIhYoxW\u002B4ILydssc2ie\u002BwIk\u002ByAhR075WZZibfVm3IGs8uQ=="
+  "signature": "tWfQdetFgqxypvydhkDErpQE2pLDQkeXTWM7mkaaMnTbOIo9a2VUsNTmXfjb/rHLx5q64HIrpW/kUMP1GDwbIA==",
+  "databaseSignature": "5Q\u002BjHnzYEfQriaeKNaWDoSZyRHfqzRD6WT/QRedVIOfQHETjNJWuPil9dbPNH55fu3rXmKWjt7GcapPa0KeTZA=="
 }
